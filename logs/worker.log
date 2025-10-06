@@ -48529,3 +48529,33 @@ ModuleNotFoundError: No module named 'erpnext.support'
 2025-10-06 07:46:44,473 Result is kept for 600 seconds
 2025-10-06 07:46:44,521 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
 2025-10-06 07:46:44,521 Result is kept for 600 seconds
+2025-10-06 07:50:55,765 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-06 07:50:55,771 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.monitor.flush)
+2025-10-06 07:50:55,931 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.monitor.flush)
+2025-10-06 07:50:55,931 Result is kept for 600 seconds
+2025-10-06 07:50:55,937 Cleaning registries for queue: home-skylabs-frappe-bench-new:long
+2025-10-06 07:50:55,939 Cleaning registries for queue: home-skylabs-frappe-bench-new:default
+2025-10-06 07:50:55,940 Cleaning registries for queue: home-skylabs-frappe-bench-new:short
+2025-10-06 07:50:55,943 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.email.queue.flush)
+2025-10-06 07:50:55,948 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-06 07:50:55,948 Result is kept for 600 seconds
+2025-10-06 07:50:55,954 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-06 07:50:56,176 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.email.queue.flush)
+2025-10-06 07:50:56,177 Result is kept for 600 seconds
+2025-10-06 07:50:56,183 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.pull'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-06 07:50:56,201 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-06 07:50:56,201 Result is kept for 600 seconds
+2025-10-06 07:50:56,438 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-06 07:50:56,438 Result is kept for 600 seconds
+2025-10-06 07:54:04,875 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-06 07:54:04,881 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-06 07:54:05,010 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-06 07:54:05,010 Result is kept for 600 seconds
+2025-10-06 07:54:05,017 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.email.queue.flush)
+2025-10-06 07:54:05,101 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-06 07:54:05,101 Result is kept for 600 seconds
+2025-10-06 07:54:05,106 home-skylabs-frappe-bench-new:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='site1.local', user='Administrator') (site1.local::scheduled_job::frappe.monitor.flush)
+2025-10-06 07:54:05,230 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.monitor.flush)
+2025-10-06 07:54:05,231 Result is kept for 600 seconds
+2025-10-06 07:54:05,283 home-skylabs-frappe-bench-new:default: Job OK (site1.local::scheduled_job::frappe.email.queue.flush)
+2025-10-06 07:54:05,283 Result is kept for 600 seconds
