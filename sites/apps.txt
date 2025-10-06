@@ -1,0 +1,8 @@
+frappe
+education
+erpnext
+payments
+hrms
+custom_theme
+bookings
+healthcare

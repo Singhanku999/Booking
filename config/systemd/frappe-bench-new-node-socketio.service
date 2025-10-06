@@ -1,0 +1,13 @@
+[Unit]
+After=frappe-bench-new-frappe-web.service
+Description="frappe-bench-new-node-socketio"
+PartOf=frappe-bench-new-web.target
+
+[Service]
+User=skylabs
+Group=skylabs
+Restart=always
+ExecStart=/usr/bin/node /home/skylabs/frappe-bench-new/apps/frappe/socketio.js
+StandardOutput=file:/home/skylabs/frappe-bench-new/logs/node-socketio.log
+StandardError=file:/home/skylabs/frappe-bench-new/logs/node-socketio.error.log
+WorkingDirectory=/home/skylabs/frappe-bench-new

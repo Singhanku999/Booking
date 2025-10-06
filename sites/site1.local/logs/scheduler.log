@@ -1,0 +1,4 @@
+2025-10-04 12:03:17,543 ERROR scheduler Skipped queueing frappe.monitor.flush because it was found in queue for site1.local
+2025-10-04 12:03:28,246 ERROR scheduler Skipped queueing frappe.email.queue.retry_sending_emails because it was found in queue for site1.local
+2025-10-06 06:11:49,722 ERROR scheduler Skipped queueing frappe.email.queue.retry_sending_emails because it was found in queue for site1.local
+2025-10-06 06:11:55,834 ERROR scheduler Skipped queueing frappe.email.doctype.email_account.email_account.pull because it was found in queue for site1.local

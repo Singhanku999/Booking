@@ -1,0 +1,6 @@
+[Unit]
+After=network.target
+Requires=frappe-bench-new-web.target frappe-bench-new-workers.target frappe-bench-new-redis.target
+
+[Install]
+WantedBy=multi-user.target

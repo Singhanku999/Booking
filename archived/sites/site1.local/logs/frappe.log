@@ -1,0 +1,6 @@
+2025-08-27 17:11:32,456 ERROR frappe New Exception collected in error log
+Site: site1.local
+Form Dict: {'app_path': 'home'}
+2025-08-27 17:17:33,806 ERROR frappe New Exception collected in error log
+Site: site1.local
+Form Dict: {'app_path': 'home'}

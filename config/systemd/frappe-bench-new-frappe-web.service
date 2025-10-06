@@ -1,0 +1,12 @@
+[Unit]
+Description="frappe-bench-new-frappe-web"
+PartOf=frappe-bench-new-web.target
+
+[Service]
+User=skylabs
+Group=skylabs
+Restart=always
+ExecStart=/home/skylabs/frappe-bench-new/env/bin/gunicorn -b 127.0.0.1:8001 -w 9 -t 120 --max-requests 5000 --max-requests-jitter 500 frappe.app:application --preload
+StandardOutput=file:/home/skylabs/frappe-bench-new/logs/web.log
+StandardError=file:/home/skylabs/frappe-bench-new/logs/web.error.log
+WorkingDirectory=/home/skylabs/frappe-bench-new/sites

@@ -1,0 +1,753 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250819_173004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-19 17:30:06.301755
+Config  : ./site1.local/private/backups/20250819_173004-site1_local-site_config_backup.json 94.0B
+Database: ./site1.local/private/backups/20250819_173004-site1_local-database.sql.gz         223.6KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250819_173006-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-19 17:30:11.342813
+Config  : ./site1.localhost/private/backups/20250819_173006-site1_localhost-site_config_backup.json 94.0B
+Database: ./site1.localhost/private/backups/20250819_173006-site1_localhost-database.sql.gz         775.8KiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250820_113004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-20 11:30:07.938762
+Config  : ./site1.local/private/backups/20250820_113004-site1_local-site_config_backup.json 94.0B
+Database: ./site1.local/private/backups/20250820_113004-site1_local-database.sql.gz         880.3KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250819_173006-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250819_173006-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250820_103100-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250820_103100-site1_localhost-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250820_113007-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-20 11:30:11.689429
+Config  : ./site1.localhost/private/backups/20250820_113007-site1_localhost-site_config_backup.json 94.0B
+Database: ./site1.localhost/private/backups/20250820_113007-site1_localhost-database.sql.gz         813.1KiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250820_233007-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-20 23:30:20.265872
+Config  : ./site1.local/private/backups/20250820_233007-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250820_233007-site1_local-database.sql.gz         906.1KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250819_173006-site1_localhost-site_config_backup.json is older than 24 hours
+File ./site1.localhost/private/backups/20250819_173006-site1_localhost-database.sql.gz is older than 24 hours
+File ./site1.localhost/private/backups/20250820_113007-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250820_103100-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250820_113007-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250820_103100-site1_localhost-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250820_233020-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-20 23:30:36.529424
+Config  : ./site1.localhost/private/backups/20250820_233020-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250820_233020-site1_localhost-database.sql.gz         1.1MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250821_113004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-21 11:30:10.058808
+Config  : ./site1.local/private/backups/20250821_113004-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250821_113004-site1_local-database.sql.gz         906.1KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250820_233020-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250820_113007-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250820_103100-site1_localhost-site_config_backup.json is older than 24 hours
+File ./site1.localhost/private/backups/20250820_113007-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250820_233020-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250820_103100-site1_localhost-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250821_113010-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-21 11:30:16.202494
+Config  : ./site1.localhost/private/backups/20250821_113010-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250821_113010-site1_localhost-database.sql.gz         1.1MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250821_173006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-21 17:30:13.487269
+Config  : ./site1.local/private/backups/20250821_173006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250821_173006-site1_local-database.sql.gz         906.1KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250820_233020-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250820_113007-site1_localhost-site_config_backup.json is older than 24 hours
+File ./site1.localhost/private/backups/20250821_113010-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250821_113010-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250820_113007-site1_localhost-database.sql.gz is older than 24 hours
+File ./site1.localhost/private/backups/20250820_233020-site1_localhost-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250821_173013-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-21 17:30:18.080457
+Config  : ./site1.localhost/private/backups/20250821_173013-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250821_173013-site1_localhost-database.sql.gz         1.1MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250821_233008-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-21 23:30:13.207307
+Config  : ./site1.local/private/backups/20250821_233008-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250821_233008-site1_local-database.sql.gz         906.1KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250820_233020-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_113010-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250821_173013-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_113010-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_173013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250820_233020-site1_localhost-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250821_233013-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-21 23:30:19.697726
+Config  : ./site1.localhost/private/backups/20250821_233013-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250821_233013-site1_localhost-database.sql.gz         1.1MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250822_113006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-22 11:30:11.377349
+Config  : ./site1.local/private/backups/20250822_113006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250822_113006-site1_local-database.sql.gz         906.1KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250821_233013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250821_113010-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250821_173013-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_113010-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_233013-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_173013-site1_localhost-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250822_113011-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-22 11:30:15.886601
+Config  : ./site1.localhost/private/backups/20250822_113011-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250822_113011-site1_localhost-database.sql.gz         1.1MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250822_173006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-22 17:30:13.877986
+Config  : ./site1.local/private/backups/20250822_173006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250822_173006-site1_local-database.sql.gz         906.2KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250822_113011-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_233013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250821_173013-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_233013-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_173013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_113011-site1_localhost-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250822_173013-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-22 17:30:20.928930
+Config  : ./site1.localhost/private/backups/20250822_173013-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250822_173013-site1_localhost-database.sql.gz         1.1MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250822_233009-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-22 23:30:14.862096
+Config  : ./site1.local/private/backups/20250822_233009-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250822_233009-site1_local-database.sql.gz         906.2KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250822_173013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_113011-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250821_233013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250821_233013-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250822_113011-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_173013-site1_localhost-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250822_233014-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-22 23:30:20.132054
+Config  : ./site1.localhost/private/backups/20250822_233014-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250822_233014-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250823_113004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-23 11:30:09.245436
+Config  : ./site1.local/private/backups/20250823_113004-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250823_113004-site1_local-database.sql.gz         906.2KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250822_173013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_113011-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250822_233014-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250822_113011-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_233014-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_173013-site1_localhost-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250823_113009-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-23 11:30:13.523385
+Config  : ./site1.localhost/private/backups/20250823_113009-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250823_113009-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250823_173004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-23 17:30:08.206264
+Config  : ./site1.local/private/backups/20250823_173004-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250823_173004-site1_local-database.sql.gz         906.2KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250822_173013-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_233014-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250823_113009-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_233014-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250823_113009-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250822_173013-site1_localhost-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250823_173008-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-23 17:30:12.942997
+Config  : ./site1.localhost/private/backups/20250823_173008-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250823_173008-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250823_233004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-23 23:30:08.528723
+Config  : ./site1.local/private/backups/20250823_233004-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250823_233004-site1_local-database.sql.gz         906.2KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250823_173008-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250822_233014-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250823_113009-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250823_173008-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250822_233014-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250823_113009-site1_localhost-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250823_233008-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-23 23:30:13.944385
+Config  : ./site1.localhost/private/backups/20250823_233008-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250823_233008-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250824_113006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-24 11:30:12.736888
+Config  : ./site1.local/private/backups/20250824_113006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250824_113006-site1_local-database.sql.gz         906.2KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250823_233008-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250823_233008-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250823_173008-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250823_113009-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250823_173008-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250823_113009-site1_localhost-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250824_113012-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-24 11:30:19.266099
+Config  : ./site1.localhost/private/backups/20250824_113012-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250824_113012-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250825_173006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-25 17:30:15.676319
+Config  : ./site1.local/private/backups/20250825_173006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250825_173006-site1_local-database.sql.gz         906.2KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250823_233008-site1_localhost-database.sql.gz is older than 24 hours
+File ./site1.localhost/private/backups/20250823_233008-site1_localhost-site_config_backup.json is older than 24 hours
+File ./site1.localhost/private/backups/20250823_173008-site1_localhost-site_config_backup.json is older than 24 hours
+File ./site1.localhost/private/backups/20250824_113012-site1_localhost-database.sql.gz is older than 24 hours
+File ./site1.localhost/private/backups/20250824_113012-site1_localhost-site_config_backup.json is older than 24 hours
+File ./site1.localhost/private/backups/20250823_173008-site1_localhost-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250825_173015-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-25 17:30:24.180709
+Config  : ./site1.localhost/private/backups/20250825_173015-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250825_173015-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+Traceback (most recent call last):
+  File "/home/skylabs/frappe-bench-new/apps/frappe/frappe/utils/bench_helper.py", line 75, in get_app_commands
+    app_command_module = importlib.import_module(f"{app}.commands")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'erpnext'
+Could not find app "erpnext": 
+No module named 'erpnext'
+Backup failed for Site site1.local. Database or site_config.json may be corrupted
+Traceback with variables (most recent call last):
+  File "apps/frappe/frappe/commands/site.py", line 843, in backup
+    odb = scheduled_backup(
+      context = {'sites': ['site1.local', 'site1.localhost'], 'force': False, 'verbose': True, 'profile': False}
+      with_files = False
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_backup_conf = False
+      verbose = True
+      compress = False
+      include = ''
+      exclude = ''
+      old_backup_metadata = False
+      scheduled_backup = <function scheduled_backup at 0x74fb35471ee0>
+      exit_code = 0
+      rollback_callback = None
+      site = 'site1.local'
+  File "apps/frappe/frappe/utils/backups.py", line 568, in scheduled_backup
+    return new_backup(
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x74fb34261ed0>
+  File "apps/frappe/frappe/utils/backups.py", line 626, in new_backup
+    odb.get_backup(older_than, ignore_files, force=force)
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x74fb34261ed0>
+      odb = <frappe.utils.backups.BackupGenerator object at 0x74fb34261f70>
+  File "apps/frappe/frappe/utils/backups.py", line 192, in get_backup
+    self.set_backup_file_name()
+      self = <frappe.utils.backups.BackupGenerator object at 0x74fb34261f70>
+      older_than = 6
+      ignore_files = True
+      force = True
+      last_db = False
+      last_file = False
+      last_private_file = False
+      site_config_backup_path = False
+  File "apps/frappe/frappe/utils/backups.py", line 214, in set_backup_file_name
+    enc = "-enc" if frappe.get_system_settings("encrypt_backup") else ""
+      self = <frappe.utils.backups.BackupGenerator object at 0x74fb34261f70>
+      partial = ''
+      ext = 'tar'
+  File "apps/frappe/frappe/__init__.py", line 2341, in get_system_settings
+    local.system_settings = system_settings = get_cached_doc("System Settings")
+      key = ********
+      system_settings = None
+  File "apps/frappe/frappe/__init__.py", line 1182, in get_cached_doc
+    doc = get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      key = ********
+      doc = None
+  File "apps/frappe/frappe/__init__.py", line 1308, in get_doc
+    return frappe.model.document.get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      frappe = <module 'frappe' from 'apps/frappe/frappe/__init__.py'>
+  File "apps/frappe/frappe/model/document.py", line 83, in get_doc
+    controller = get_controller(doctype)
+      args = ('System Settings',)
+      kwargs = {}
+      doctype = 'System Settings'
+  File "apps/frappe/frappe/model/base_document.py", line 71, in get_controller
+    site_controllers[doctype] = import_controller(doctype)
+      doctype = 'System Settings'
+      site_controllers = {}
+  File "apps/frappe/frappe/model/base_document.py", line 89, in import_controller
+    class_overrides = frappe.get_hooks("override_doctype_class")
+      doctype = 'System Settings'
+      Document = <class 'frappe.model.document.Document'>
+      NestedSet = <class 'frappe.utils.nestedset.NestedSet'>
+      module_name = 'Core'
+      doctype_info = {'module': 'Core', 'custom': 0, 'is_tree': 0}
+      module_path = None
+  File "apps/frappe/frappe/__init__.py", line 1619, in get_hooks
+    hooks = _dict(_load_app_hooks())
+      hook = 'override_doctype_class'
+      default = '_KEEP_DEFAULT_LIST'
+      app_name = None
+  File "apps/frappe/frappe/utils/caching.py", line 59, in wrapper
+    return_val = func(*args, **kwargs)
+      args = ()
+      kwargs = {}
+      args_key = ********
+      func = <function _load_app_hooks at 0x74fb35328d60>
+  File "apps/frappe/frappe/__init__.py", line 1588, in _load_app_hooks
+    app_hooks = get_module(f"{app}.hooks")
+      app_name = None
+      hooks = {'after_install': ['frappe.utils.install.after_install'], 'after_job': ['frappe.recorder.dump', 'frappe.monitor.stop', 'frappe.utils.file_lock.release_document_locks'], 'after_migrate': ['frappe.website.doctype.website_theme.website_theme.after_migrate'], 'after_request': ['frappe.monitor.stop'], 'app_description': ['Full stack web framework with Python, Javascript, MariaDB, Redis, Node'], 'app_email': ['developers@frappe.io'], 'app_include_css': ['desk.bundle.css', 'report.bundle.css'], 'app_include_icons': ['frappe/icons/timeless/icons.svg', 'frappe/icons/espresso/icons.svg'], 'app_include_js': ['libs.bundle.js', 'desk.bundle.js', 'list.bundle.js', 'form.bundle.js', 'controls.bundle.js', 'report.bundle.js', 'telemetry.bundle.js', 'billing.bundle.js'], 'app_license': ['MIT'], 'app_logo_url': ['/assets/frappe/images/frappe-framework-logo.svg'], 'app_name': ['frappe'], 'app_publisher': ['Frappe Technologies'], 'app_title': ['Frappe Framework'], 'app_version': ['15.78.0'], 'base_template...
+      apps = ['frappe', 'erpnext', 'education', 'healthcare', 'tally_bridge']
+      app = 'erpnext'
+      app_hooks = <module 'frappe.hooks' from 'apps/frappe/frappe/hooks.py'>
+      _is_valid_hook = <function _load_app_hooks.<locals>._is_valid_hook at 0x74fb33bdff60>
+      key = ********
+      value = ['file_url', 'file_name']
+      types = <module 'types' from '/usr/lib/python3.12/types.py'>
+  File "apps/frappe/frappe/__init__.py", line 1454, in get_module
+    return importlib.import_module(modulename)
+      modulename = 'erpnext.hooks'
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+      name = 'erpnext.hooks'
+      package = None
+      level = 0
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+      name = 'erpnext.hooks'
+      package = None
+      level = 0
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+      name = 'erpnext.hooks'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      module = <exception while printing> Traceback (most recent call last):
+          File "env/lib/python3.12/site-packages/traceback_with_variables/core.py", line 222, in _to_cropped_str
+            raw = print_(obj)
+                  ^^^^^^^^^^^
+          File "apps/frappe/frappe/utils/__init__.py", line 331, in dict_printer
+            if key in v:
+               ^^^^^^^^
+        TypeError: argument of type 'object' is not iterable
+        
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+      name = 'erpnext.hooks'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      path = None
+      parent = 'erpnext'
+      parent_spec = None
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+      f = <function _gcd_import at 0x74fb36da40e0>
+      args = ('erpnext',)
+      kwds = {}
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+      name = 'erpnext'
+      package = None
+      level = 0
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+      name = 'erpnext'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      module = <exception while printing> Traceback (most recent call last):
+          File "env/lib/python3.12/site-packages/traceback_with_variables/core.py", line 222, in _to_cropped_str
+            raw = print_(obj)
+                  ^^^^^^^^^^^
+          File "apps/frappe/frappe/utils/__init__.py", line 331, in dict_printer
+            if key in v:
+               ^^^^^^^^
+        TypeError: argument of type 'object' is not iterable
+        
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+      name = 'erpnext'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      path = None
+      parent = ''
+      parent_spec = None
+      spec = None
+builtins.ModuleNotFoundError: No module named 'erpnext'
+File ./site1.local/private/backups/20250825_173006-site1_local-site_config_backup.json is recent
+File ./site1.local/private/backups/20250826_111522-site1_local-site_config_backup.json is recent
+File ./site1.local/private/backups/20250826_111522-site1_local-database.sql.gz is recent
+File ./site1.local/private/backups/20250825_173006-site1_local-database.sql.gz is recent
+File ./site1.local/private/backups/20250826_111847-site1_local-site_config_backup.json is recent
+File ./site1.local/private/backups/20250826_111847-site1_local-database.sql.gz is recent
+Could not find app "erpnext": 
+No module named 'erpnext'
+Backup failed for Site site1.localhost. Database or site_config.json may be corrupted
+Traceback with variables (most recent call last):
+  File "apps/frappe/frappe/commands/site.py", line 843, in backup
+    odb = scheduled_backup(
+      context = {'sites': ['site1.local', 'site1.localhost'], 'force': False, 'verbose': True, 'profile': False}
+      with_files = False
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_backup_conf = False
+      verbose = True
+      compress = False
+      include = ''
+      exclude = ''
+      old_backup_metadata = False
+      scheduled_backup = <function scheduled_backup at 0x74fb35471ee0>
+      exit_code = 1
+      rollback_callback = None
+      site = 'site1.localhost'
+  File "apps/frappe/frappe/utils/backups.py", line 568, in scheduled_backup
+    return new_backup(
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x74fb33b8ec20>
+  File "apps/frappe/frappe/utils/backups.py", line 626, in new_backup
+    odb.get_backup(older_than, ignore_files, force=force)
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x74fb33b8ec20>
+      odb = <frappe.utils.backups.BackupGenerator object at 0x74fb344d0260>
+  File "apps/frappe/frappe/utils/backups.py", line 192, in get_backup
+    self.set_backup_file_name()
+      self = <frappe.utils.backups.BackupGenerator object at 0x74fb344d0260>
+      older_than = 6
+      ignore_files = True
+      force = True
+      last_db = False
+      last_file = False
+      last_private_file = False
+      site_config_backup_path = False
+  File "apps/frappe/frappe/utils/backups.py", line 214, in set_backup_file_name
+    enc = "-enc" if frappe.get_system_settings("encrypt_backup") else ""
+      self = <frappe.utils.backups.BackupGenerator object at 0x74fb344d0260>
+      partial = ''
+      ext = 'tar'
+  File "apps/frappe/frappe/__init__.py", line 2341, in get_system_settings
+    local.system_settings = system_settings = get_cached_doc("System Settings")
+      key = ********
+      system_settings = None
+  File "apps/frappe/frappe/__init__.py", line 1182, in get_cached_doc
+    doc = get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      key = ********
+      doc = None
+  File "apps/frappe/frappe/__init__.py", line 1308, in get_doc
+    return frappe.model.document.get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      frappe = <module 'frappe' from 'apps/frappe/frappe/__init__.py'>
+  File "apps/frappe/frappe/model/document.py", line 83, in get_doc
+    controller = get_controller(doctype)
+      args = ('System Settings',)
+      kwargs = {}
+      doctype = 'System Settings'
+  File "apps/frappe/frappe/model/base_document.py", line 71, in get_controller
+    site_controllers[doctype] = import_controller(doctype)
+      doctype = 'System Settings'
+      site_controllers = {}
+  File "apps/frappe/frappe/model/base_document.py", line 89, in import_controller
+    class_overrides = frappe.get_hooks("override_doctype_class")
+      doctype = 'System Settings'
+      Document = <class 'frappe.model.document.Document'>
+      NestedSet = <class 'frappe.utils.nestedset.NestedSet'>
+      module_name = 'Core'
+      doctype_info = {'module': 'Core', 'custom': 0, 'is_tree': 0}
+      module_path = None
+  File "apps/frappe/frappe/__init__.py", line 1619, in get_hooks
+    hooks = _dict(_load_app_hooks())
+      hook = 'override_doctype_class'
+      default = '_KEEP_DEFAULT_LIST'
+      app_name = None
+  File "apps/frappe/frappe/utils/caching.py", line 59, in wrapper
+    return_val = func(*args, **kwargs)
+      args = ()
+      kwargs = {}
+      args_key = ********
+      func = <function _load_app_hooks at 0x74fb35328d60>
+  File "apps/frappe/frappe/__init__.py", line 1588, in _load_app_hooks
+    app_hooks = get_module(f"{app}.hooks")
+      app_name = None
+      hooks = {'after_install': ['frappe.utils.install.after_install'], 'after_job': ['frappe.recorder.dump', 'frappe.monitor.stop', 'frappe.utils.file_lock.release_document_locks'], 'after_migrate': ['frappe.website.doctype.website_theme.website_theme.after_migrate'], 'after_request': ['frappe.monitor.stop'], 'app_description': ['Full stack web framework with Python, Javascript, MariaDB, Redis, Node'], 'app_email': ['developers@frappe.io'], 'app_include_css': ['desk.bundle.css', 'report.bundle.css'], 'app_include_icons': ['frappe/icons/timeless/icons.svg', 'frappe/icons/espresso/icons.svg'], 'app_include_js': ['libs.bundle.js', 'desk.bundle.js', 'list.bundle.js', 'form.bundle.js', 'controls.bundle.js', 'report.bundle.js', 'telemetry.bundle.js', 'billing.bundle.js'], 'app_license': ['MIT'], 'app_logo_url': ['/assets/frappe/images/frappe-framework-logo.svg'], 'app_name': ['frappe'], 'app_publisher': ['Frappe Technologies'], 'app_title': ['Frappe Framework'], 'app_version': ['15.78.0'], 'base_template...
+      apps = ['frappe', 'erpnext', 'education', 'healthcare', 'tally_bridge']
+      app = 'erpnext'
+      app_hooks = <module 'frappe.hooks' from 'apps/frappe/frappe/hooks.py'>
+      _is_valid_hook = <function _load_app_hooks.<locals>._is_valid_hook at 0x74fb33bdff60>
+      key = ********
+      value = ['file_url', 'file_name']
+      types = <module 'types' from '/usr/lib/python3.12/types.py'>
+  File "apps/frappe/frappe/__init__.py", line 1454, in get_module
+    return importlib.import_module(modulename)
+      modulename = 'erpnext.hooks'
+  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+      name = 'erpnext.hooks'
+      package = None
+      level = 0
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+      name = 'erpnext.hooks'
+      package = None
+      level = 0
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+      name = 'erpnext.hooks'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      module = <exception while printing> Traceback (most recent call last):
+          File "env/lib/python3.12/site-packages/traceback_with_variables/core.py", line 222, in _to_cropped_str
+            raw = print_(obj)
+                  ^^^^^^^^^^^
+          File "apps/frappe/frappe/utils/__init__.py", line 331, in dict_printer
+            if key in v:
+               ^^^^^^^^
+        TypeError: argument of type 'object' is not iterable
+        
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+      name = 'erpnext.hooks'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      path = None
+      parent = 'erpnext'
+      parent_spec = None
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+      f = <function _gcd_import at 0x74fb36da40e0>
+      args = ('erpnext',)
+      kwds = {}
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+      name = 'erpnext'
+      package = None
+      level = 0
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+      name = 'erpnext'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      module = <exception while printing> Traceback (most recent call last):
+          File "env/lib/python3.12/site-packages/traceback_with_variables/core.py", line 222, in _to_cropped_str
+            raw = print_(obj)
+                  ^^^^^^^^^^^
+          File "apps/frappe/frappe/utils/__init__.py", line 331, in dict_printer
+            if key in v:
+               ^^^^^^^^
+        TypeError: argument of type 'object' is not iterable
+        
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+      name = 'erpnext'
+      import_ = <function _gcd_import at 0x74fb36da40e0>
+      path = None
+      parent = ''
+      parent_spec = None
+      spec = None
+builtins.ModuleNotFoundError: No module named 'erpnext'
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250826_173005-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-26 17:30:10.204424
+Config  : ./site1.local/private/backups/20250826_173005-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250826_173005-site1_local-database.sql.gz         912.8KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250825_173015-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250825_173015-site1_localhost-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250826_173010-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-26 17:30:14.681546
+Config  : ./site1.localhost/private/backups/20250826_173010-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250826_173010-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250827_113002-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-27 11:30:06.263619
+Config  : ./site1.local/private/backups/20250827_113002-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250827_113002-site1_local-database.sql.gz         912.8KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250826_173010-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250826_173010-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250825_173015-site1_localhost-database.sql.gz is older than 24 hours
+File ./site1.localhost/private/backups/20250825_173015-site1_localhost-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250827_113006-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-27 11:30:09.752050
+Config  : ./site1.localhost/private/backups/20250827_113006-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250827_113006-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250827_173007-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-27 17:30:12.851404
+Config  : ./site1.local/private/backups/20250827_173007-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250827_173007-site1_local-database.sql.gz         917.0KiB
+Backup for Site site1.local has been successfully completed
+File ./site1.localhost/private/backups/20250827_113006-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250826_173010-site1_localhost-database.sql.gz is recent
+File ./site1.localhost/private/backups/20250826_173010-site1_localhost-site_config_backup.json is recent
+File ./site1.localhost/private/backups/20250827_113006-site1_localhost-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_ade6f2ccb92d631d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _ade6f2ccb92d631d | /usr/bin/gzip >> ./site1.localhost/private/backups/20250827_173012-site1_localhost-database.sql.gz
+
+Backup Summary for site1.localhost at 2025-08-27 17:30:17.120486
+Config  : ./site1.localhost/private/backups/20250827_173012-site1_localhost-site_config_backup.json 158.0B
+Database: ./site1.localhost/private/backups/20250827_173012-site1_localhost-database.sql.gz         1.2MiB
+Backup for Site site1.localhost has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250828_113003-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-28 11:30:13.435093
+Config  : ./site1.local/private/backups/20250828_113003-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250828_113003-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250828_173005-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-28 17:30:10.167261
+Config  : ./site1.local/private/backups/20250828_173005-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250828_173005-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250829_113006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-29 11:30:10.166442
+Config  : ./site1.local/private/backups/20250829_113006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250829_113006-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250829_173006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-29 17:30:10.995356
+Config  : ./site1.local/private/backups/20250829_173006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250829_173006-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250829_233004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-29 23:30:11.049293
+Config  : ./site1.local/private/backups/20250829_233004-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250829_233004-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250831_173006-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-08-31 17:30:12.035162
+Config  : ./site1.local/private/backups/20250831_173006-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250831_173006-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20250930_173012-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-09-30 17:30:30.417380
+Config  : ./site1.local/private/backups/20250930_173012-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20250930_173012-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20251001_113002-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-01 11:30:12.216508
+Config  : ./site1.local/private/backups/20251001_113002-site1_local-site_config_backup.json 116.0B
+Database: ./site1.local/private/backups/20251001_113002-site1_local-database.sql.gz         917.3KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20251003_173005-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-03 17:30:16.087079
+Config  : ./site1.local/private/backups/20251003_173005-site1_local-site_config_backup.json 94.0B
+Database: ./site1.local/private/backups/20251003_173005-site1_local-database.sql.gz         241.8KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20251004_113004-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-04 11:30:16.234977
+Config  : ./site1.local/private/backups/20251004_113004-site1_local-site_config_backup.json 118.0B
+Database: ./site1.local/private/backups/20251004_113004-site1_local-database.sql.gz         250.8KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20251004_173035-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-04 17:33:48.379718
+Config  : ./site1.local/private/backups/20251004_173035-site1_local-site_config_backup.json 118.0B
+Database: ./site1.local/private/backups/20251004_173035-site1_local-database.sql.gz         256.0KiB
+Backup for Site site1.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_27c4fb82f91a3a61 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _27c4fb82f91a3a61 | /usr/bin/gzip >> ./site1.local/private/backups/20251006_113005-site1_local-database.sql.gz
+
+Backup Summary for site1.local at 2025-10-06 11:30:15.580861
+Config  : ./site1.local/private/backups/20251006_113005-site1_local-site_config_backup.json 118.0B
+Database: ./site1.local/private/backups/20251006_113005-site1_local-database.sql.gz         264.1KiB
+Backup for Site site1.local has been successfully completed

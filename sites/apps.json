@@ -1,0 +1,81 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.77.0"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "aaeb3ab06cc3666ca56ed6b7a069f6dba8966a57",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "15.75.1"
+    },
+    "education": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "8e8c1f77205e192946971c1f8da2e48211764e0a",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "15.5.3"
+    },
+    "healthcare": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "b7de70105a13948da1ef6589c6898cf03859b966",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "15.1.6"
+    },
+    "hrms": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "7c69a83fa0bd8d13a2bdfa9788fb75dad16d973d",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 5,
+        "version": "16.0.0-dev"
+    },
+    "payments": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "08da2b2fc390e235949c1c2ee70af7962c5420b6",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 7,
+        "version": "0.0.1"
+    },
+    "custom_theme": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "46e1ef54f6b8eca8b24e3defd27a618caad567fb",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 7,
+        "version": "0.0.1"
+    },
+    "bookings": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "8ae47d3d0564b8f4dd791f30cff1014ac3c2a50a",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 8,
+        "version": "0.0.1"
+    }
+}

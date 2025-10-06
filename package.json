@@ -1,0 +1,25 @@
+{
+  "name": "frappe",
+  "version": "14.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "esbuild --bundle frappe/public/js/index.js --outfile=frappe/public/js/dist/index.js",
+    "production": "esbuild --bundle frappe/public/js/index.js --outfile=frappe/public/js/dist/index.js --minify"
+  },
+  "dependencies": {
+    "esbuild": "0.18.15",
+    "jquery": "3.7.0",
+    "moment": "^2.29.4",
+    "moment-timezone": "^0.5.35",
+    "onscan.js": "^1.5.2",
+    "pinia": "^2.0.23",
+    "socket.io": "^4.7.1",
+    "socket.io-client": "^4.7.1",
+    "vue": "^3.3.0",
+    "vuex": "4.0.2"
+  },
+  "optionalDependencies": {
+    "bufferutil": "^4.0.8",
+    "utf-8-validate": "^6.0.3"
+  }
+}

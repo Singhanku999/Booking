@@ -1,0 +1,12 @@
+[Unit]
+Description="frappe-bench-new-redis-cache"
+PartOf=frappe-bench-new-redis.target
+
+[Service]
+User=skylabs
+Group=skylabs
+Restart=always
+ExecStart=/usr/bin/redis-server /home/skylabs/frappe-bench-new/config/redis_cache.conf
+StandardOutput=file:/home/skylabs/frappe-bench-new/logs/redis-cache.log
+StandardError=file:/home/skylabs/frappe-bench-new/logs/redis-cache.error.log
+WorkingDirectory=/home/skylabs/frappe-bench-new/sites

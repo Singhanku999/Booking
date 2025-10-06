@@ -1,0 +1,12 @@
+[Unit]
+Description="frappe-bench-new-frappe-schedule"
+PartOf=frappe-bench-new-workers.target
+
+[Service]
+User=skylabs
+Group=skylabs
+Restart=always
+ExecStart=/home/skylabs/.local/bin/bench schedule
+StandardOutput=file:/home/skylabs/frappe-bench-new/logs/schedule.log
+StandardError=file:/home/skylabs/frappe-bench-new/logs/schedule.error.log
+WorkingDirectory=/home/skylabs/frappe-bench-new

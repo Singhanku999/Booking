@@ -1,0 +1,1513 @@
+[2025-08-19 06:12:53 +0000] [17862] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:12:53 +0000] [17862] [INFO] Listening at: http://127.0.0.1:8001 (17862)
+[2025-08-19 06:12:53 +0000] [17862] [INFO] Using worker: sync
+[2025-08-19 06:12:53 +0000] [17889] [INFO] Booting worker with pid: 17889
+[2025-08-19 06:12:53 +0000] [17890] [INFO] Booting worker with pid: 17890
+[2025-08-19 06:12:53 +0000] [17891] [INFO] Booting worker with pid: 17891
+[2025-08-19 06:12:53 +0000] [17892] [INFO] Booting worker with pid: 17892
+[2025-08-19 06:12:53 +0000] [17893] [INFO] Booting worker with pid: 17893
+[2025-08-19 06:12:53 +0000] [17894] [INFO] Booting worker with pid: 17894
+[2025-08-19 06:12:53 +0000] [17895] [INFO] Booting worker with pid: 17895
+[2025-08-19 06:12:53 +0000] [17896] [INFO] Booting worker with pid: 17896
+[2025-08-19 06:12:53 +0000] [17897] [INFO] Booting worker with pid: 17897
+[2025-08-19 06:12:59 +0000] [17862] [INFO] Handling signal: term
+[2025-08-19 06:12:59 +0000] [17895] [INFO] Worker exiting (pid: 17895)
+[2025-08-19 06:12:59 +0000] [17889] [INFO] Worker exiting (pid: 17889)
+[2025-08-19 06:12:59 +0000] [17890] [INFO] Worker exiting (pid: 17890)
+[2025-08-19 06:12:59 +0000] [17891] [INFO] Worker exiting (pid: 17891)
+[2025-08-19 06:12:59 +0000] [17892] [INFO] Worker exiting (pid: 17892)
+[2025-08-19 06:12:59 +0000] [17893] [INFO] Worker exiting (pid: 17893)
+[2025-08-19 06:12:59 +0000] [17894] [INFO] Worker exiting (pid: 17894)
+[2025-08-19 06:12:59 +0000] [17896] [INFO] Worker exiting (pid: 17896)
+[2025-08-19 06:12:59 +0000] [17897] [INFO] Worker exiting (pid: 17897)
+[2025-08-19 06:13:01 +0000] [17862] [INFO] Shutting down: Master
+[2025-08-19 06:13:06 +0000] [17923] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:13:06 +0000] [17923] [INFO] Listening at: http://127.0.0.1:8001 (17923)
+[2025-08-19 06:13:06 +0000] [17923] [INFO] Using worker: sync
+[2025-08-19 06:13:06 +0000] [17957] [INFO] Booting worker with pid: 17957
+[2025-08-19 06:13:06 +0000] [17958] [INFO] Booting worker with pid: 17958
+[2025-08-19 06:13:06 +0000] [17959] [INFO] Booting worker with pid: 17959
+[2025-08-19 06:13:06 +0000] [17960] [INFO] Booting worker with pid: 17960
+[2025-08-19 06:13:06 +0000] [17961] [INFO] Booting worker with pid: 17961
+[2025-08-19 06:13:06 +0000] [17962] [INFO] Booting worker with pid: 17962
+[2025-08-19 06:13:06 +0000] [17963] [INFO] Booting worker with pid: 17963
+[2025-08-19 06:13:06 +0000] [17964] [INFO] Booting worker with pid: 17964
+[2025-08-19 06:13:06 +0000] [17965] [INFO] Booting worker with pid: 17965
+[2025-08-19 06:13:09 +0000] [17923] [INFO] Handling signal: term
+[2025-08-19 06:13:09 +0000] [17963] [INFO] Worker exiting (pid: 17963)
+[2025-08-19 06:13:09 +0000] [17958] [INFO] Worker exiting (pid: 17958)
+[2025-08-19 06:13:09 +0000] [17957] [INFO] Worker exiting (pid: 17957)
+[2025-08-19 06:13:09 +0000] [17964] [INFO] Worker exiting (pid: 17964)
+[2025-08-19 06:13:09 +0000] [17960] [INFO] Worker exiting (pid: 17960)
+[2025-08-19 06:13:09 +0000] [17962] [INFO] Worker exiting (pid: 17962)
+[2025-08-19 06:13:09 +0000] [17961] [INFO] Worker exiting (pid: 17961)
+[2025-08-19 06:13:09 +0000] [17965] [INFO] Worker exiting (pid: 17965)
+[2025-08-19 06:13:09 +0000] [17959] [INFO] Worker exiting (pid: 17959)
+[2025-08-19 06:13:10 +0000] [17923] [INFO] Shutting down: Master
+[2025-08-19 06:13:10 +0000] [17989] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:13:10 +0000] [17989] [INFO] Listening at: http://127.0.0.1:8001 (17989)
+[2025-08-19 06:13:10 +0000] [17989] [INFO] Using worker: sync
+[2025-08-19 06:13:10 +0000] [17997] [INFO] Booting worker with pid: 17997
+[2025-08-19 06:13:10 +0000] [17998] [INFO] Booting worker with pid: 17998
+[2025-08-19 06:13:10 +0000] [17999] [INFO] Booting worker with pid: 17999
+[2025-08-19 06:13:11 +0000] [18000] [INFO] Booting worker with pid: 18000
+[2025-08-19 06:13:11 +0000] [18002] [INFO] Booting worker with pid: 18002
+[2025-08-19 06:13:11 +0000] [18005] [INFO] Booting worker with pid: 18005
+[2025-08-19 06:13:11 +0000] [18006] [INFO] Booting worker with pid: 18006
+[2025-08-19 06:13:11 +0000] [18007] [INFO] Booting worker with pid: 18007
+[2025-08-19 06:13:11 +0000] [18008] [INFO] Booting worker with pid: 18008
+[2025-08-19 06:16:04 +0000] [17989] [INFO] Handling signal: term
+[2025-08-19 06:16:04 +0000] [17998] [INFO] Worker exiting (pid: 17998)
+[2025-08-19 06:16:04 +0000] [18002] [INFO] Worker exiting (pid: 18002)
+[2025-08-19 06:16:04 +0000] [17997] [INFO] Worker exiting (pid: 17997)
+[2025-08-19 06:16:04 +0000] [18000] [INFO] Worker exiting (pid: 18000)
+[2025-08-19 06:16:04 +0000] [18007] [INFO] Worker exiting (pid: 18007)
+[2025-08-19 06:16:04 +0000] [17999] [INFO] Worker exiting (pid: 17999)
+[2025-08-19 06:16:04 +0000] [18006] [INFO] Worker exiting (pid: 18006)
+[2025-08-19 06:16:04 +0000] [18008] [INFO] Worker exiting (pid: 18008)
+[2025-08-19 06:16:04 +0000] [18005] [INFO] Worker exiting (pid: 18005)
+[2025-08-19 06:16:04 +0000] [17989] [INFO] Shutting down: Master
+[2025-08-19 06:16:05 +0000] [18071] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:16:05 +0000] [18071] [INFO] Listening at: http://127.0.0.1:8001 (18071)
+[2025-08-19 06:16:05 +0000] [18071] [INFO] Using worker: sync
+[2025-08-19 06:16:05 +0000] [18079] [INFO] Booting worker with pid: 18079
+[2025-08-19 06:16:05 +0000] [18080] [INFO] Booting worker with pid: 18080
+[2025-08-19 06:16:05 +0000] [18081] [INFO] Booting worker with pid: 18081
+[2025-08-19 06:16:05 +0000] [18082] [INFO] Booting worker with pid: 18082
+[2025-08-19 06:16:05 +0000] [18083] [INFO] Booting worker with pid: 18083
+[2025-08-19 06:16:05 +0000] [18087] [INFO] Booting worker with pid: 18087
+[2025-08-19 06:16:05 +0000] [18088] [INFO] Booting worker with pid: 18088
+[2025-08-19 06:16:05 +0000] [18089] [INFO] Booting worker with pid: 18089
+[2025-08-19 06:16:05 +0000] [18090] [INFO] Booting worker with pid: 18090
+[2025-08-19 06:19:01 +0000] [18071] [INFO] Handling signal: term
+[2025-08-19 06:19:01 +0000] [18079] [INFO] Worker exiting (pid: 18079)
+[2025-08-19 06:19:01 +0000] [18083] [INFO] Worker exiting (pid: 18083)
+[2025-08-19 06:19:01 +0000] [18080] [INFO] Worker exiting (pid: 18080)
+[2025-08-19 06:19:01 +0000] [18087] [INFO] Worker exiting (pid: 18087)
+[2025-08-19 06:19:01 +0000] [18081] [INFO] Worker exiting (pid: 18081)
+[2025-08-19 06:19:01 +0000] [18082] [INFO] Worker exiting (pid: 18082)
+[2025-08-19 06:19:01 +0000] [18088] [INFO] Worker exiting (pid: 18088)
+[2025-08-19 06:19:01 +0000] [18089] [INFO] Worker exiting (pid: 18089)
+[2025-08-19 06:19:01 +0000] [18090] [INFO] Worker exiting (pid: 18090)
+[2025-08-19 06:19:02 +0000] [18071] [INFO] Shutting down: Master
+[2025-08-19 06:19:05 +0000] [18175] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:19:05 +0000] [18175] [INFO] Listening at: http://127.0.0.1:8001 (18175)
+[2025-08-19 06:19:05 +0000] [18175] [INFO] Using worker: sync
+[2025-08-19 06:19:05 +0000] [18211] [INFO] Booting worker with pid: 18211
+[2025-08-19 06:19:05 +0000] [18212] [INFO] Booting worker with pid: 18212
+[2025-08-19 06:19:05 +0000] [18214] [INFO] Booting worker with pid: 18214
+[2025-08-19 06:19:05 +0000] [18215] [INFO] Booting worker with pid: 18215
+[2025-08-19 06:19:05 +0000] [18218] [INFO] Booting worker with pid: 18218
+[2025-08-19 06:19:05 +0000] [18221] [INFO] Booting worker with pid: 18221
+[2025-08-19 06:19:05 +0000] [18223] [INFO] Booting worker with pid: 18223
+[2025-08-19 06:19:05 +0000] [18224] [INFO] Booting worker with pid: 18224
+[2025-08-19 06:19:05 +0000] [18225] [INFO] Booting worker with pid: 18225
+[2025-08-19 06:21:01 +0000] [18175] [INFO] Handling signal: term
+[2025-08-19 06:21:01 +0000] [18212] [INFO] Worker exiting (pid: 18212)
+[2025-08-19 06:21:01 +0000] [18215] [INFO] Worker exiting (pid: 18215)
+[2025-08-19 06:21:01 +0000] [18218] [INFO] Worker exiting (pid: 18218)
+[2025-08-19 06:21:01 +0000] [18221] [INFO] Worker exiting (pid: 18221)
+[2025-08-19 06:21:01 +0000] [18211] [INFO] Worker exiting (pid: 18211)
+[2025-08-19 06:21:01 +0000] [18223] [INFO] Worker exiting (pid: 18223)
+[2025-08-19 06:21:01 +0000] [18214] [INFO] Worker exiting (pid: 18214)
+[2025-08-19 06:21:01 +0000] [18225] [INFO] Worker exiting (pid: 18225)
+[2025-08-19 06:21:01 +0000] [18224] [INFO] Worker exiting (pid: 18224)
+[2025-08-19 06:21:01 +0000] [18175] [INFO] Shutting down: Master
+[2025-08-19 06:21:02 +0000] [18249] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:21:02 +0000] [18249] [INFO] Listening at: http://127.0.0.1:8001 (18249)
+[2025-08-19 06:21:02 +0000] [18249] [INFO] Using worker: sync
+[2025-08-19 06:21:02 +0000] [18257] [INFO] Booting worker with pid: 18257
+[2025-08-19 06:21:02 +0000] [18258] [INFO] Booting worker with pid: 18258
+[2025-08-19 06:21:03 +0000] [18259] [INFO] Booting worker with pid: 18259
+[2025-08-19 06:21:03 +0000] [18263] [INFO] Booting worker with pid: 18263
+[2025-08-19 06:21:03 +0000] [18264] [INFO] Booting worker with pid: 18264
+[2025-08-19 06:21:03 +0000] [18265] [INFO] Booting worker with pid: 18265
+[2025-08-19 06:21:03 +0000] [18266] [INFO] Booting worker with pid: 18266
+[2025-08-19 06:21:03 +0000] [18270] [INFO] Booting worker with pid: 18270
+[2025-08-19 06:21:03 +0000] [18271] [INFO] Booting worker with pid: 18271
+[2025-08-19 06:27:14 +0000] [18257] [INFO] Worker exiting (pid: 18257)
+[2025-08-19 06:27:14 +0000] [18259] [INFO] Worker exiting (pid: 18259)
+[2025-08-19 06:27:14 +0000] [18263] [INFO] Worker exiting (pid: 18263)
+[2025-08-19 06:27:14 +0000] [18264] [INFO] Worker exiting (pid: 18264)
+[2025-08-19 06:27:14 +0000] [18265] [INFO] Worker exiting (pid: 18265)
+[2025-08-19 06:27:14 +0000] [18249] [INFO] Handling signal: term
+[2025-08-19 06:27:14 +0000] [18258] [INFO] Worker exiting (pid: 18258)
+[2025-08-19 06:27:14 +0000] [18270] [INFO] Worker exiting (pid: 18270)
+[2025-08-19 06:27:14 +0000] [18266] [INFO] Worker exiting (pid: 18266)
+[2025-08-19 06:27:14 +0000] [18271] [INFO] Worker exiting (pid: 18271)
+[2025-08-19 06:27:14 +0000] [18249] [ERROR] Worker (pid:18265) was sent SIGTERM!
+[2025-08-19 06:27:14 +0000] [18249] [ERROR] Worker (pid:18257) was sent SIGTERM!
+[2025-08-19 06:27:14 +0000] [18249] [ERROR] Worker (pid:18259) was sent SIGTERM!
+[2025-08-19 06:27:14 +0000] [18249] [ERROR] Worker (pid:18264) was sent SIGTERM!
+[2025-08-19 06:27:14 +0000] [18249] [ERROR] Worker (pid:18263) was sent SIGTERM!
+[2025-08-19 06:27:15 +0000] [18249] [INFO] Shutting down: Master
+[2025-08-19 06:27:17 +0000] [18600] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:27:17 +0000] [18600] [INFO] Listening at: http://127.0.0.1:8001 (18600)
+[2025-08-19 06:27:17 +0000] [18600] [INFO] Using worker: sync
+[2025-08-19 06:27:17 +0000] [18605] [INFO] Booting worker with pid: 18605
+[2025-08-19 06:27:17 +0000] [18607] [INFO] Booting worker with pid: 18607
+[2025-08-19 06:27:18 +0000] [18610] [INFO] Booting worker with pid: 18610
+[2025-08-19 06:27:18 +0000] [18611] [INFO] Booting worker with pid: 18611
+[2025-08-19 06:27:18 +0000] [18612] [INFO] Booting worker with pid: 18612
+[2025-08-19 06:27:18 +0000] [18614] [INFO] Booting worker with pid: 18614
+[2025-08-19 06:27:18 +0000] [18615] [INFO] Booting worker with pid: 18615
+[2025-08-19 06:27:18 +0000] [18617] [INFO] Booting worker with pid: 18617
+[2025-08-19 06:27:18 +0000] [18618] [INFO] Booting worker with pid: 18618
+[2025-08-19 06:51:32 +0000] [18618] [INFO] Worker exiting (pid: 18618)
+[2025-08-19 06:51:32 +0000] [18605] [INFO] Worker exiting (pid: 18605)
+[2025-08-19 06:51:32 +0000] [18610] [INFO] Worker exiting (pid: 18610)
+[2025-08-19 06:51:32 +0000] [18614] [INFO] Worker exiting (pid: 18614)
+[2025-08-19 06:51:32 +0000] [18611] [INFO] Worker exiting (pid: 18611)
+[2025-08-19 06:51:32 +0000] [18617] [INFO] Worker exiting (pid: 18617)
+[2025-08-19 06:51:32 +0000] [18600] [INFO] Handling signal: term
+[2025-08-19 06:51:32 +0000] [18612] [INFO] Worker exiting (pid: 18612)
+[2025-08-19 06:51:32 +0000] [18600] [ERROR] Worker (pid:18614) was sent SIGTERM!
+[2025-08-19 06:51:32 +0000] [18600] [ERROR] Worker (pid:18605) was sent SIGTERM!
+[2025-08-19 06:51:32 +0000] [18600] [ERROR] Worker (pid:18618) was sent SIGTERM!
+[2025-08-19 06:51:32 +0000] [18607] [INFO] Worker exiting (pid: 18607)
+[2025-08-19 06:51:32 +0000] [18600] [ERROR] Worker (pid:18612) was sent SIGTERM!
+[2025-08-19 06:51:32 +0000] [18600] [ERROR] Worker (pid:18617) was sent SIGTERM!
+[2025-08-19 06:51:32 +0000] [18615] [INFO] Worker exiting (pid: 18615)
+[2025-08-19 06:51:32 +0000] [18600] [ERROR] Worker (pid:18611) was sent SIGTERM!
+[2025-08-19 06:51:33 +0000] [18600] [INFO] Shutting down: Master
+[2025-08-19 06:51:38 +0000] [19271] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:51:38 +0000] [19271] [INFO] Listening at: http://127.0.0.1:8001 (19271)
+[2025-08-19 06:51:38 +0000] [19271] [INFO] Using worker: sync
+[2025-08-19 06:51:38 +0000] [19292] [INFO] Booting worker with pid: 19292
+[2025-08-19 06:51:38 +0000] [19293] [INFO] Booting worker with pid: 19293
+[2025-08-19 06:51:39 +0000] [19295] [INFO] Booting worker with pid: 19295
+[2025-08-19 06:51:39 +0000] [19296] [INFO] Booting worker with pid: 19296
+[2025-08-19 06:51:39 +0000] [19298] [INFO] Booting worker with pid: 19298
+[2025-08-19 06:51:39 +0000] [19300] [INFO] Booting worker with pid: 19300
+[2025-08-19 06:51:39 +0000] [19301] [INFO] Booting worker with pid: 19301
+[2025-08-19 06:51:39 +0000] [19303] [INFO] Booting worker with pid: 19303
+[2025-08-19 06:51:39 +0000] [19304] [INFO] Booting worker with pid: 19304
+[2025-08-19 06:51:51 +0000] [19298] [INFO] Worker exiting (pid: 19298)
+[2025-08-19 06:51:51 +0000] [19271] [INFO] Handling signal: term
+[2025-08-19 06:51:51 +0000] [19292] [INFO] Worker exiting (pid: 19292)
+[2025-08-19 06:51:51 +0000] [19295] [INFO] Worker exiting (pid: 19295)
+[2025-08-19 06:51:51 +0000] [19300] [INFO] Worker exiting (pid: 19300)
+[2025-08-19 06:51:51 +0000] [19293] [INFO] Worker exiting (pid: 19293)
+[2025-08-19 06:51:51 +0000] [19301] [INFO] Worker exiting (pid: 19301)
+[2025-08-19 06:51:51 +0000] [19296] [INFO] Worker exiting (pid: 19296)
+[2025-08-19 06:51:51 +0000] [19303] [INFO] Worker exiting (pid: 19303)
+[2025-08-19 06:51:51 +0000] [19304] [INFO] Worker exiting (pid: 19304)
+[2025-08-19 06:51:51 +0000] [19271] [ERROR] Worker (pid:19298) was sent SIGTERM!
+[2025-08-19 06:51:51 +0000] [19271] [INFO] Shutting down: Master
+[2025-08-19 06:51:53 +0000] [19334] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 06:51:53 +0000] [19334] [INFO] Listening at: http://127.0.0.1:8001 (19334)
+[2025-08-19 06:51:53 +0000] [19334] [INFO] Using worker: sync
+[2025-08-19 06:51:53 +0000] [19350] [INFO] Booting worker with pid: 19350
+[2025-08-19 06:51:54 +0000] [19351] [INFO] Booting worker with pid: 19351
+[2025-08-19 06:51:54 +0000] [19353] [INFO] Booting worker with pid: 19353
+[2025-08-19 06:51:54 +0000] [19354] [INFO] Booting worker with pid: 19354
+[2025-08-19 06:51:54 +0000] [19357] [INFO] Booting worker with pid: 19357
+[2025-08-19 06:51:54 +0000] [19360] [INFO] Booting worker with pid: 19360
+[2025-08-19 06:51:54 +0000] [19362] [INFO] Booting worker with pid: 19362
+[2025-08-19 06:51:54 +0000] [19365] [INFO] Booting worker with pid: 19365
+[2025-08-19 06:51:54 +0000] [19366] [INFO] Booting worker with pid: 19366
+[2025-08-19 07:11:26 +0000] [19351] [INFO] Worker exiting (pid: 19351)
+[2025-08-19 07:11:26 +0000] [19354] [INFO] Worker exiting (pid: 19354)
+[2025-08-19 07:11:26 +0000] [19350] [INFO] Worker exiting (pid: 19350)
+[2025-08-19 07:11:26 +0000] [19353] [INFO] Worker exiting (pid: 19353)
+[2025-08-19 07:11:26 +0000] [19362] [INFO] Worker exiting (pid: 19362)
+[2025-08-19 07:11:26 +0000] [19334] [INFO] Handling signal: term
+[2025-08-19 07:11:26 +0000] [19366] [INFO] Worker exiting (pid: 19366)
+[2025-08-19 07:11:26 +0000] [19360] [INFO] Worker exiting (pid: 19360)
+[2025-08-19 07:11:26 +0000] [19357] [INFO] Worker exiting (pid: 19357)
+[2025-08-19 07:11:26 +0000] [19365] [INFO] Worker exiting (pid: 19365)
+[2025-08-19 07:11:26 +0000] [19334] [ERROR] Worker (pid:19350) was sent SIGTERM!
+[2025-08-19 07:11:26 +0000] [19334] [ERROR] Worker (pid:19351) was sent SIGTERM!
+[2025-08-19 07:11:26 +0000] [19334] [ERROR] Worker (pid:19353) was sent SIGTERM!
+[2025-08-19 07:11:26 +0000] [19334] [ERROR] Worker (pid:19354) was sent SIGTERM!
+[2025-08-19 07:11:26 +0000] [19334] [ERROR] Worker (pid:19362) was sent SIGTERM!
+[2025-08-19 07:11:26 +0000] [19334] [INFO] Shutting down: Master
+[2025-08-19 07:11:29 +0000] [19997] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 07:11:29 +0000] [19997] [INFO] Listening at: http://127.0.0.1:8001 (19997)
+[2025-08-19 07:11:29 +0000] [19997] [INFO] Using worker: sync
+[2025-08-19 07:11:29 +0000] [20000] [INFO] Booting worker with pid: 20000
+[2025-08-19 07:11:29 +0000] [20001] [INFO] Booting worker with pid: 20001
+[2025-08-19 07:11:29 +0000] [20002] [INFO] Booting worker with pid: 20002
+[2025-08-19 07:11:29 +0000] [20003] [INFO] Booting worker with pid: 20003
+[2025-08-19 07:11:29 +0000] [20004] [INFO] Booting worker with pid: 20004
+[2025-08-19 07:11:29 +0000] [20005] [INFO] Booting worker with pid: 20005
+[2025-08-19 07:11:29 +0000] [20006] [INFO] Booting worker with pid: 20006
+[2025-08-19 07:11:30 +0000] [20007] [INFO] Booting worker with pid: 20007
+[2025-08-19 07:11:30 +0000] [20008] [INFO] Booting worker with pid: 20008
+[2025-08-19 07:45:19 +0000] [19997] [INFO] Handling signal: term
+[2025-08-19 07:45:19 +0000] [20001] [INFO] Worker exiting (pid: 20001)
+[2025-08-19 07:45:19 +0000] [20008] [INFO] Worker exiting (pid: 20008)
+[2025-08-19 07:45:19 +0000] [20002] [INFO] Worker exiting (pid: 20002)
+[2025-08-19 07:45:19 +0000] [20005] [INFO] Worker exiting (pid: 20005)
+[2025-08-19 07:45:19 +0000] [20006] [INFO] Worker exiting (pid: 20006)
+[2025-08-19 07:45:19 +0000] [20007] [INFO] Worker exiting (pid: 20007)
+[2025-08-19 07:45:19 +0000] [20003] [INFO] Worker exiting (pid: 20003)
+[2025-08-19 07:45:19 +0000] [20004] [INFO] Worker exiting (pid: 20004)
+[2025-08-19 07:45:19 +0000] [20000] [INFO] Worker exiting (pid: 20000)
+[2025-08-19 07:45:22 +0000] [19997] [INFO] Shutting down: Master
+[2025-08-19 07:45:30 +0000] [21752] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 07:45:30 +0000] [21752] [INFO] Listening at: http://127.0.0.1:8001 (21752)
+[2025-08-19 07:45:30 +0000] [21752] [INFO] Using worker: sync
+[2025-08-19 07:45:30 +0000] [21772] [INFO] Booting worker with pid: 21772
+[2025-08-19 07:45:30 +0000] [21773] [INFO] Booting worker with pid: 21773
+[2025-08-19 07:45:30 +0000] [21774] [INFO] Booting worker with pid: 21774
+[2025-08-19 07:45:30 +0000] [21775] [INFO] Booting worker with pid: 21775
+[2025-08-19 07:45:30 +0000] [21776] [INFO] Booting worker with pid: 21776
+[2025-08-19 07:45:30 +0000] [21777] [INFO] Booting worker with pid: 21777
+[2025-08-19 07:45:30 +0000] [21778] [INFO] Booting worker with pid: 21778
+[2025-08-19 07:45:30 +0000] [21779] [INFO] Booting worker with pid: 21779
+[2025-08-19 07:45:30 +0000] [21780] [INFO] Booting worker with pid: 21780
+[2025-08-19 09:22:42 +0000] [21996] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 09:22:42 +0000] [21996] [INFO] Listening at: http://127.0.0.1:8001 (21996)
+[2025-08-19 09:22:42 +0000] [21996] [INFO] Using worker: sync
+[2025-08-19 09:22:42 +0000] [22050] [INFO] Booting worker with pid: 22050
+[2025-08-19 09:22:42 +0000] [22051] [INFO] Booting worker with pid: 22051
+[2025-08-19 09:22:42 +0000] [22052] [INFO] Booting worker with pid: 22052
+[2025-08-19 09:22:42 +0000] [22055] [INFO] Booting worker with pid: 22055
+[2025-08-19 09:22:42 +0000] [22059] [INFO] Booting worker with pid: 22059
+[2025-08-19 09:22:42 +0000] [22066] [INFO] Booting worker with pid: 22066
+[2025-08-19 09:22:42 +0000] [22067] [INFO] Booting worker with pid: 22067
+[2025-08-19 09:22:42 +0000] [22068] [INFO] Booting worker with pid: 22068
+[2025-08-19 09:22:42 +0000] [22069] [INFO] Booting worker with pid: 22069
+[2025-08-19 09:23:20 +0000] [22077] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 09:23:20 +0000] [22077] [INFO] Listening at: http://127.0.0.1:8001 (22077)
+[2025-08-19 09:23:20 +0000] [22077] [INFO] Using worker: sync
+[2025-08-19 09:23:20 +0000] [22078] [INFO] Booting worker with pid: 22078
+[2025-08-19 09:23:20 +0000] [22079] [INFO] Booting worker with pid: 22079
+[2025-08-19 09:23:20 +0000] [22080] [INFO] Booting worker with pid: 22080
+[2025-08-19 09:23:20 +0000] [22081] [INFO] Booting worker with pid: 22081
+[2025-08-19 09:23:20 +0000] [22082] [INFO] Booting worker with pid: 22082
+[2025-08-19 09:23:20 +0000] [22083] [INFO] Booting worker with pid: 22083
+[2025-08-19 09:23:20 +0000] [22084] [INFO] Booting worker with pid: 22084
+[2025-08-19 09:23:21 +0000] [22085] [INFO] Booting worker with pid: 22085
+[2025-08-19 09:23:21 +0000] [22086] [INFO] Booting worker with pid: 22086
+[2025-08-19 09:24:52 +0000] [22165] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 09:24:52 +0000] [22165] [INFO] Listening at: http://127.0.0.1:8001 (22165)
+[2025-08-19 09:24:52 +0000] [22165] [INFO] Using worker: sync
+[2025-08-19 09:24:52 +0000] [22166] [INFO] Booting worker with pid: 22166
+[2025-08-19 09:24:52 +0000] [22167] [INFO] Booting worker with pid: 22167
+[2025-08-19 09:24:52 +0000] [22168] [INFO] Booting worker with pid: 22168
+[2025-08-19 09:24:52 +0000] [22169] [INFO] Booting worker with pid: 22169
+[2025-08-19 09:24:52 +0000] [22170] [INFO] Booting worker with pid: 22170
+[2025-08-19 09:24:52 +0000] [22171] [INFO] Booting worker with pid: 22171
+[2025-08-19 09:24:52 +0000] [22172] [INFO] Booting worker with pid: 22172
+[2025-08-19 09:24:52 +0000] [22173] [INFO] Booting worker with pid: 22173
+[2025-08-19 09:24:52 +0000] [22174] [INFO] Booting worker with pid: 22174
+[2025-08-19 09:25:44 +0000] [22165] [INFO] Handling signal: term
+[2025-08-19 09:25:44 +0000] [22166] [INFO] Worker exiting (pid: 22166)
+[2025-08-19 09:25:44 +0000] [22167] [INFO] Worker exiting (pid: 22167)
+[2025-08-19 09:25:44 +0000] [22168] [INFO] Worker exiting (pid: 22168)
+[2025-08-19 09:25:44 +0000] [22169] [INFO] Worker exiting (pid: 22169)
+[2025-08-19 09:25:44 +0000] [22170] [INFO] Worker exiting (pid: 22170)
+[2025-08-19 09:25:44 +0000] [22171] [INFO] Worker exiting (pid: 22171)
+[2025-08-19 09:25:44 +0000] [22172] [INFO] Worker exiting (pid: 22172)
+[2025-08-19 09:25:44 +0000] [22173] [INFO] Worker exiting (pid: 22173)
+[2025-08-19 09:25:44 +0000] [22174] [INFO] Worker exiting (pid: 22174)
+[2025-08-19 09:25:45 +0000] [22165] [INFO] Shutting down: Master
+[2025-08-19 09:25:46 +0000] [22181] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 09:25:46 +0000] [22181] [INFO] Listening at: http://127.0.0.1:8001 (22181)
+[2025-08-19 09:25:46 +0000] [22181] [INFO] Using worker: sync
+[2025-08-19 09:25:46 +0000] [22182] [INFO] Booting worker with pid: 22182
+[2025-08-19 09:25:46 +0000] [22183] [INFO] Booting worker with pid: 22183
+[2025-08-19 09:25:46 +0000] [22184] [INFO] Booting worker with pid: 22184
+[2025-08-19 09:25:46 +0000] [22185] [INFO] Booting worker with pid: 22185
+[2025-08-19 09:25:46 +0000] [22186] [INFO] Booting worker with pid: 22186
+[2025-08-19 09:25:46 +0000] [22187] [INFO] Booting worker with pid: 22187
+[2025-08-19 09:25:46 +0000] [22188] [INFO] Booting worker with pid: 22188
+[2025-08-19 09:25:46 +0000] [22189] [INFO] Booting worker with pid: 22189
+[2025-08-19 09:25:46 +0000] [22190] [INFO] Booting worker with pid: 22190
+[2025-08-19 09:37:01 +0000] [22181] [INFO] Handling signal: term
+[2025-08-19 09:37:01 +0000] [22190] [INFO] Worker exiting (pid: 22190)
+[2025-08-19 09:37:01 +0000] [22187] [INFO] Worker exiting (pid: 22187)
+[2025-08-19 09:37:01 +0000] [22188] [INFO] Worker exiting (pid: 22188)
+[2025-08-19 09:37:01 +0000] [22189] [INFO] Worker exiting (pid: 22189)
+[2025-08-19 09:37:01 +0000] [22185] [INFO] Worker exiting (pid: 22185)
+[2025-08-19 09:37:01 +0000] [22182] [INFO] Worker exiting (pid: 22182)
+[2025-08-19 09:37:01 +0000] [22186] [INFO] Worker exiting (pid: 22186)
+[2025-08-19 09:37:01 +0000] [22183] [INFO] Worker exiting (pid: 22183)
+[2025-08-19 09:37:01 +0000] [22184] [INFO] Worker exiting (pid: 22184)
+[2025-08-19 09:37:02 +0000] [22181] [INFO] Shutting down: Master
+[2025-08-19 09:37:03 +0000] [22689] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 09:37:03 +0000] [22689] [INFO] Listening at: http://127.0.0.1:8001 (22689)
+[2025-08-19 09:37:03 +0000] [22689] [INFO] Using worker: sync
+[2025-08-19 09:37:03 +0000] [22697] [INFO] Booting worker with pid: 22697
+[2025-08-19 09:37:03 +0000] [22701] [INFO] Booting worker with pid: 22701
+[2025-08-19 09:37:04 +0000] [22702] [INFO] Booting worker with pid: 22702
+[2025-08-19 09:37:04 +0000] [22703] [INFO] Booting worker with pid: 22703
+[2025-08-19 09:37:04 +0000] [22704] [INFO] Booting worker with pid: 22704
+[2025-08-19 09:37:04 +0000] [22705] [INFO] Booting worker with pid: 22705
+[2025-08-19 09:37:04 +0000] [22706] [INFO] Booting worker with pid: 22706
+[2025-08-19 09:37:04 +0000] [22708] [INFO] Booting worker with pid: 22708
+[2025-08-19 09:37:04 +0000] [22709] [INFO] Booting worker with pid: 22709
+[2025-08-19 09:39:35 +0000] [22689] [INFO] Handling signal: term
+[2025-08-19 09:39:35 +0000] [22701] [INFO] Worker exiting (pid: 22701)
+[2025-08-19 09:39:35 +0000] [22702] [INFO] Worker exiting (pid: 22702)
+[2025-08-19 09:39:35 +0000] [22703] [INFO] Worker exiting (pid: 22703)
+[2025-08-19 09:39:35 +0000] [22697] [INFO] Worker exiting (pid: 22697)
+[2025-08-19 09:39:35 +0000] [22704] [INFO] Worker exiting (pid: 22704)
+[2025-08-19 09:39:35 +0000] [22705] [INFO] Worker exiting (pid: 22705)
+[2025-08-19 09:39:35 +0000] [22706] [INFO] Worker exiting (pid: 22706)
+[2025-08-19 09:39:35 +0000] [22708] [INFO] Worker exiting (pid: 22708)
+[2025-08-19 09:39:35 +0000] [22709] [INFO] Worker exiting (pid: 22709)
+[2025-08-19 09:39:36 +0000] [22689] [INFO] Shutting down: Master
+[2025-08-19 09:39:37 +0000] [22847] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 09:39:37 +0000] [22847] [INFO] Listening at: http://127.0.0.1:8001 (22847)
+[2025-08-19 09:39:37 +0000] [22847] [INFO] Using worker: sync
+[2025-08-19 09:39:37 +0000] [22855] [INFO] Booting worker with pid: 22855
+[2025-08-19 09:39:38 +0000] [22856] [INFO] Booting worker with pid: 22856
+[2025-08-19 09:39:38 +0000] [22857] [INFO] Booting worker with pid: 22857
+[2025-08-19 09:39:38 +0000] [22858] [INFO] Booting worker with pid: 22858
+[2025-08-19 09:39:38 +0000] [22859] [INFO] Booting worker with pid: 22859
+[2025-08-19 09:39:38 +0000] [22860] [INFO] Booting worker with pid: 22860
+[2025-08-19 09:39:38 +0000] [22864] [INFO] Booting worker with pid: 22864
+[2025-08-19 09:39:38 +0000] [22865] [INFO] Booting worker with pid: 22865
+[2025-08-19 09:39:38 +0000] [22866] [INFO] Booting worker with pid: 22866
+[2025-08-19 10:02:34 +0000] [391] [INFO] Starting gunicorn 23.0.0
+[2025-08-19 10:02:34 +0000] [391] [INFO] Listening at: http://127.0.0.1:8001 (391)
+[2025-08-19 10:02:34 +0000] [391] [INFO] Using worker: sync
+[2025-08-19 10:02:34 +0000] [691] [INFO] Booting worker with pid: 691
+[2025-08-19 10:02:35 +0000] [700] [INFO] Booting worker with pid: 700
+[2025-08-19 10:02:35 +0000] [703] [INFO] Booting worker with pid: 703
+[2025-08-19 10:02:35 +0000] [714] [INFO] Booting worker with pid: 714
+[2025-08-19 10:02:35 +0000] [720] [INFO] Booting worker with pid: 720
+[2025-08-19 10:02:35 +0000] [728] [INFO] Booting worker with pid: 728
+[2025-08-19 10:02:35 +0000] [729] [INFO] Booting worker with pid: 729
+[2025-08-19 10:02:35 +0000] [730] [INFO] Booting worker with pid: 730
+[2025-08-19 10:02:35 +0000] [732] [INFO] Booting worker with pid: 732
+[2025-08-20 05:06:34 +0000] [391] [INFO] Handling signal: term
+[2025-08-20 05:06:34 +0000] [700] [INFO] Worker exiting (pid: 700)
+[2025-08-20 05:06:34 +0000] [703] [INFO] Worker exiting (pid: 703)
+[2025-08-20 05:06:34 +0000] [728] [INFO] Worker exiting (pid: 728)
+[2025-08-20 05:06:34 +0000] [730] [INFO] Worker exiting (pid: 730)
+[2025-08-20 05:06:34 +0000] [729] [INFO] Worker exiting (pid: 729)
+[2025-08-20 05:06:34 +0000] [714] [INFO] Worker exiting (pid: 714)
+[2025-08-20 05:06:34 +0000] [720] [INFO] Worker exiting (pid: 720)
+[2025-08-20 05:06:34 +0000] [732] [INFO] Worker exiting (pid: 732)
+[2025-08-20 05:06:34 +0000] [691] [INFO] Worker exiting (pid: 691)
+[2025-08-20 05:06:37 +0000] [391] [INFO] Shutting down: Master
+[2025-08-20 05:06:38 +0000] [6383] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 05:06:38 +0000] [6383] [INFO] Listening at: http://127.0.0.1:8001 (6383)
+[2025-08-20 05:06:38 +0000] [6383] [INFO] Using worker: sync
+[2025-08-20 05:06:38 +0000] [6396] [INFO] Booting worker with pid: 6396
+[2025-08-20 05:06:39 +0000] [6397] [INFO] Booting worker with pid: 6397
+[2025-08-20 05:06:39 +0000] [6398] [INFO] Booting worker with pid: 6398
+[2025-08-20 05:06:39 +0000] [6399] [INFO] Booting worker with pid: 6399
+[2025-08-20 05:06:39 +0000] [6400] [INFO] Booting worker with pid: 6400
+[2025-08-20 05:06:39 +0000] [6401] [INFO] Booting worker with pid: 6401
+[2025-08-20 05:06:39 +0000] [6402] [INFO] Booting worker with pid: 6402
+[2025-08-20 05:06:39 +0000] [6403] [INFO] Booting worker with pid: 6403
+[2025-08-20 05:06:39 +0000] [6404] [INFO] Booting worker with pid: 6404
+[2025-08-20 05:22:52 +0000] [6404] [INFO] Worker exiting (pid: 6404)
+[2025-08-20 05:22:52 +0000] [6397] [INFO] Worker exiting (pid: 6397)
+[2025-08-20 05:22:52 +0000] [6403] [INFO] Worker exiting (pid: 6403)
+[2025-08-20 05:22:52 +0000] [6398] [INFO] Worker exiting (pid: 6398)
+[2025-08-20 05:22:52 +0000] [6396] [INFO] Worker exiting (pid: 6396)
+[2025-08-20 05:22:52 +0000] [6400] [INFO] Worker exiting (pid: 6400)
+[2025-08-20 05:22:52 +0000] [6401] [INFO] Worker exiting (pid: 6401)
+[2025-08-20 05:22:52 +0000] [6399] [INFO] Worker exiting (pid: 6399)
+[2025-08-20 05:22:52 +0000] [6402] [INFO] Worker exiting (pid: 6402)
+[2025-08-20 05:22:52 +0000] [6383] [INFO] Handling signal: term
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6398) was sent SIGTERM!
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6399) was sent SIGTERM!
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 225, in run
+    handler()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 258, in handle_term
+    raise StopIteration
+StopIteration
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1798, in isEnabledFor
+    return self._cache[level]
+           ~~~~~~~~~~~^^^^^^^
+KeyError: 40
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1798, in isEnabledFor
+    return self._cache[level]
+           ~~~~~~~~~~~^^^^^^^
+KeyError: 40
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+RuntimeError: reentrant call inside <_io.BufferedWriter name='<stderr>'>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 243, in handle_chld
+    self.reap_workers()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 555, in reap_workers
+    self.log.error(msg)
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/glogging.py", line 271, in error
+    self.error_log.error(msg, *args, **kwargs)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1568, in error
+    self._log(ERROR, msg, args, **kwargs)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1684, in _log
+    self.handle(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1700, in handle
+    self.callHandlers(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1762, in callHandlers
+    hdlr.handle(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1028, in handle
+    self.emit(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1168, in emit
+    self.handleError(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1081, in handleError
+    sys.stderr.write('--- Logging error ---\n')
+RuntimeError: reentrant call inside <_io.BufferedWriter name='<stderr>'>
+Call stack:
+  File "/home/skylabs/frappe-bench-new/env/bin/gunicorn", line 7, in <module>
+    sys.exit(run())
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 66, in run
+    WSGIApplication("%(prog)s [OPTIONS] [APP_MODULE]", prog=prog).run()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/app/base.py", line 235, in run
+    super().run()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/app/base.py", line 71, in run
+    Arbiter(self).run()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 228, in run
+    self.halt()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 343, in halt
+    self.stop()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 397, in stop
+    time.sleep(0.1)
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 243, in handle_chld
+    self.reap_workers()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 555, in reap_workers
+    self.log.error(msg)
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/glogging.py", line 271, in error
+    self.error_log.error(msg, *args, **kwargs)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1567, in error
+    if self.isEnabledFor(ERROR):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1800, in isEnabledFor
+    _acquireLock()
+  File "/usr/lib/python3.12/logging/__init__.py", line 241, in _acquireLock
+    _lock.acquire()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 243, in handle_chld
+    self.reap_workers()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 555, in reap_workers
+    self.log.error(msg)
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/glogging.py", line 271, in error
+    self.error_log.error(msg, *args, **kwargs)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1567, in error
+    if self.isEnabledFor(ERROR):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1802, in isEnabledFor
+    if self.manager.disable >= level:
+  File "/usr/lib/python3.12/logging/__init__.py", line 1369, in disable
+    @property
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 243, in handle_chld
+    self.reap_workers()
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 555, in reap_workers
+    self.log.error(msg)
+  File "/home/skylabs/frappe-bench-new/env/lib/python3.12/site-packages/gunicorn/glogging.py", line 271, in error
+    self.error_log.error(msg, *args, **kwargs)
+Message: 'Worker (pid:6399) was sent SIGTERM!'
+Arguments: ()
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6400) was sent SIGTERM!
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6402) was sent SIGTERM!
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6403) was sent SIGTERM!
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6404) was sent SIGTERM!
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6397) was sent SIGTERM!
+[2025-08-20 05:22:53 +0000] [6383] [ERROR] Worker (pid:6401) was sent SIGTERM!
+[2025-08-20 05:23:23 +0000] [6383] [INFO] Shutting down: Master
+[2025-08-20 05:23:26 +0000] [6983] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 05:23:26 +0000] [6983] [INFO] Listening at: http://127.0.0.1:8001 (6983)
+[2025-08-20 05:23:26 +0000] [6983] [INFO] Using worker: sync
+[2025-08-20 05:23:26 +0000] [6984] [INFO] Booting worker with pid: 6984
+[2025-08-20 05:23:26 +0000] [6985] [INFO] Booting worker with pid: 6985
+[2025-08-20 05:23:26 +0000] [6986] [INFO] Booting worker with pid: 6986
+[2025-08-20 05:23:26 +0000] [6987] [INFO] Booting worker with pid: 6987
+[2025-08-20 05:23:26 +0000] [6988] [INFO] Booting worker with pid: 6988
+[2025-08-20 05:23:26 +0000] [6989] [INFO] Booting worker with pid: 6989
+[2025-08-20 05:23:26 +0000] [6990] [INFO] Booting worker with pid: 6990
+[2025-08-20 05:23:26 +0000] [6991] [INFO] Booting worker with pid: 6991
+[2025-08-20 05:23:26 +0000] [6992] [INFO] Booting worker with pid: 6992
+[2025-08-20 05:29:29 +0000] [6983] [INFO] Handling signal: term
+[2025-08-20 05:29:29 +0000] [6984] [INFO] Worker exiting (pid: 6984)
+[2025-08-20 05:29:29 +0000] [6985] [INFO] Worker exiting (pid: 6985)
+[2025-08-20 05:29:29 +0000] [6986] [INFO] Worker exiting (pid: 6986)
+[2025-08-20 05:29:29 +0000] [6987] [INFO] Worker exiting (pid: 6987)
+[2025-08-20 05:29:29 +0000] [6988] [INFO] Worker exiting (pid: 6988)
+[2025-08-20 05:29:29 +0000] [6989] [INFO] Worker exiting (pid: 6989)
+[2025-08-20 05:29:29 +0000] [6991] [INFO] Worker exiting (pid: 6991)
+[2025-08-20 05:29:29 +0000] [6990] [INFO] Worker exiting (pid: 6990)
+[2025-08-20 05:29:29 +0000] [6992] [INFO] Worker exiting (pid: 6992)
+[2025-08-20 05:29:29 +0000] [6983] [INFO] Shutting down: Master
+[2025-08-20 05:29:31 +0000] [7099] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 05:29:31 +0000] [7099] [INFO] Listening at: http://127.0.0.1:8001 (7099)
+[2025-08-20 05:29:31 +0000] [7099] [INFO] Using worker: sync
+[2025-08-20 05:29:31 +0000] [7107] [INFO] Booting worker with pid: 7107
+[2025-08-20 05:29:31 +0000] [7108] [INFO] Booting worker with pid: 7108
+[2025-08-20 05:29:31 +0000] [7109] [INFO] Booting worker with pid: 7109
+[2025-08-20 05:29:31 +0000] [7110] [INFO] Booting worker with pid: 7110
+[2025-08-20 05:29:31 +0000] [7114] [INFO] Booting worker with pid: 7114
+[2025-08-20 05:29:31 +0000] [7115] [INFO] Booting worker with pid: 7115
+[2025-08-20 05:29:31 +0000] [7116] [INFO] Booting worker with pid: 7116
+[2025-08-20 05:29:31 +0000] [7117] [INFO] Booting worker with pid: 7117
+[2025-08-20 05:29:31 +0000] [7118] [INFO] Booting worker with pid: 7118
+[2025-08-20 05:53:33 +0000] [7099] [INFO] Handling signal: term
+[2025-08-20 05:53:34 +0000] [7108] [INFO] Worker exiting (pid: 7108)
+[2025-08-20 05:53:34 +0000] [7117] [INFO] Worker exiting (pid: 7117)
+[2025-08-20 05:53:34 +0000] [7116] [INFO] Worker exiting (pid: 7116)
+[2025-08-20 05:53:34 +0000] [7109] [INFO] Worker exiting (pid: 7109)
+[2025-08-20 05:53:34 +0000] [7115] [INFO] Worker exiting (pid: 7115)
+[2025-08-20 05:53:34 +0000] [7110] [INFO] Worker exiting (pid: 7110)
+[2025-08-20 05:53:34 +0000] [7107] [INFO] Worker exiting (pid: 7107)
+[2025-08-20 05:53:34 +0000] [7114] [INFO] Worker exiting (pid: 7114)
+[2025-08-20 05:53:34 +0000] [7118] [INFO] Worker exiting (pid: 7118)
+[2025-08-20 05:53:35 +0000] [7099] [INFO] Shutting down: Master
+[2025-08-20 05:53:38 +0000] [8142] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 05:53:38 +0000] [8142] [INFO] Listening at: http://127.0.0.1:8001 (8142)
+[2025-08-20 05:53:38 +0000] [8142] [INFO] Using worker: sync
+[2025-08-20 05:53:38 +0000] [8155] [INFO] Booting worker with pid: 8155
+[2025-08-20 05:53:38 +0000] [8156] [INFO] Booting worker with pid: 8156
+[2025-08-20 05:53:38 +0000] [8157] [INFO] Booting worker with pid: 8157
+[2025-08-20 05:53:38 +0000] [8158] [INFO] Booting worker with pid: 8158
+[2025-08-20 05:53:38 +0000] [8159] [INFO] Booting worker with pid: 8159
+[2025-08-20 05:53:38 +0000] [8160] [INFO] Booting worker with pid: 8160
+[2025-08-20 05:53:39 +0000] [8161] [INFO] Booting worker with pid: 8161
+[2025-08-20 05:53:39 +0000] [8162] [INFO] Booting worker with pid: 8162
+[2025-08-20 05:53:39 +0000] [8163] [INFO] Booting worker with pid: 8163
+[2025-08-20 05:56:12 +0000] [8142] [INFO] Handling signal: term
+[2025-08-20 05:56:12 +0000] [8157] [INFO] Worker exiting (pid: 8157)
+[2025-08-20 05:56:12 +0000] [8156] [INFO] Worker exiting (pid: 8156)
+[2025-08-20 05:56:12 +0000] [8155] [INFO] Worker exiting (pid: 8155)
+[2025-08-20 05:56:12 +0000] [8158] [INFO] Worker exiting (pid: 8158)
+[2025-08-20 05:56:12 +0000] [8159] [INFO] Worker exiting (pid: 8159)
+[2025-08-20 05:56:12 +0000] [8160] [INFO] Worker exiting (pid: 8160)
+[2025-08-20 05:56:12 +0000] [8161] [INFO] Worker exiting (pid: 8161)
+[2025-08-20 05:56:12 +0000] [8162] [INFO] Worker exiting (pid: 8162)
+[2025-08-20 05:56:12 +0000] [8163] [INFO] Worker exiting (pid: 8163)
+[2025-08-20 05:56:12 +0000] [8142] [INFO] Shutting down: Master
+[2025-08-20 05:56:14 +0000] [8314] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 05:56:14 +0000] [8314] [INFO] Listening at: http://127.0.0.1:8001 (8314)
+[2025-08-20 05:56:14 +0000] [8314] [INFO] Using worker: sync
+[2025-08-20 05:56:14 +0000] [8322] [INFO] Booting worker with pid: 8322
+[2025-08-20 05:56:14 +0000] [8323] [INFO] Booting worker with pid: 8323
+[2025-08-20 05:56:14 +0000] [8324] [INFO] Booting worker with pid: 8324
+[2025-08-20 05:56:14 +0000] [8325] [INFO] Booting worker with pid: 8325
+[2025-08-20 05:56:14 +0000] [8329] [INFO] Booting worker with pid: 8329
+[2025-08-20 05:56:14 +0000] [8330] [INFO] Booting worker with pid: 8330
+[2025-08-20 05:56:14 +0000] [8331] [INFO] Booting worker with pid: 8331
+[2025-08-20 05:56:14 +0000] [8332] [INFO] Booting worker with pid: 8332
+[2025-08-20 05:56:15 +0000] [8333] [INFO] Booting worker with pid: 8333
+[2025-08-20 05:58:19 +0000] [8314] [INFO] Handling signal: term
+[2025-08-20 05:58:19 +0000] [8322] [INFO] Worker exiting (pid: 8322)
+[2025-08-20 05:58:19 +0000] [8324] [INFO] Worker exiting (pid: 8324)
+[2025-08-20 05:58:19 +0000] [8323] [INFO] Worker exiting (pid: 8323)
+[2025-08-20 05:58:19 +0000] [8325] [INFO] Worker exiting (pid: 8325)
+[2025-08-20 05:58:19 +0000] [8329] [INFO] Worker exiting (pid: 8329)
+[2025-08-20 05:58:19 +0000] [8330] [INFO] Worker exiting (pid: 8330)
+[2025-08-20 05:58:19 +0000] [8331] [INFO] Worker exiting (pid: 8331)
+[2025-08-20 05:58:19 +0000] [8332] [INFO] Worker exiting (pid: 8332)
+[2025-08-20 05:58:19 +0000] [8333] [INFO] Worker exiting (pid: 8333)
+[2025-08-20 05:58:19 +0000] [8314] [INFO] Shutting down: Master
+[2025-08-20 05:58:21 +0000] [8459] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 05:58:21 +0000] [8459] [INFO] Listening at: http://127.0.0.1:8001 (8459)
+[2025-08-20 05:58:21 +0000] [8459] [INFO] Using worker: sync
+[2025-08-20 05:58:21 +0000] [8467] [INFO] Booting worker with pid: 8467
+[2025-08-20 05:58:21 +0000] [8468] [INFO] Booting worker with pid: 8468
+[2025-08-20 05:58:21 +0000] [8469] [INFO] Booting worker with pid: 8469
+[2025-08-20 05:58:21 +0000] [8470] [INFO] Booting worker with pid: 8470
+[2025-08-20 05:58:21 +0000] [8471] [INFO] Booting worker with pid: 8471
+[2025-08-20 05:58:21 +0000] [8472] [INFO] Booting worker with pid: 8472
+[2025-08-20 05:58:21 +0000] [8476] [INFO] Booting worker with pid: 8476
+[2025-08-20 05:58:21 +0000] [8477] [INFO] Booting worker with pid: 8477
+[2025-08-20 05:58:21 +0000] [8478] [INFO] Booting worker with pid: 8478
+[2025-08-20 06:03:20 +0000] [8459] [INFO] Handling signal: term
+[2025-08-20 06:03:20 +0000] [8468] [INFO] Worker exiting (pid: 8468)
+[2025-08-20 06:03:20 +0000] [8467] [INFO] Worker exiting (pid: 8467)
+[2025-08-20 06:03:20 +0000] [8469] [INFO] Worker exiting (pid: 8469)
+[2025-08-20 06:03:20 +0000] [8471] [INFO] Worker exiting (pid: 8471)
+[2025-08-20 06:03:20 +0000] [8470] [INFO] Worker exiting (pid: 8470)
+[2025-08-20 06:03:20 +0000] [8472] [INFO] Worker exiting (pid: 8472)
+[2025-08-20 06:03:20 +0000] [8476] [INFO] Worker exiting (pid: 8476)
+[2025-08-20 06:03:20 +0000] [8478] [INFO] Worker exiting (pid: 8478)
+[2025-08-20 06:03:20 +0000] [8477] [INFO] Worker exiting (pid: 8477)
+[2025-08-20 06:03:21 +0000] [8459] [INFO] Shutting down: Master
+[2025-08-20 06:03:22 +0000] [8756] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 06:03:22 +0000] [8756] [INFO] Listening at: http://127.0.0.1:8001 (8756)
+[2025-08-20 06:03:22 +0000] [8756] [INFO] Using worker: sync
+[2025-08-20 06:03:22 +0000] [8764] [INFO] Booting worker with pid: 8764
+[2025-08-20 06:03:22 +0000] [8765] [INFO] Booting worker with pid: 8765
+[2025-08-20 06:03:22 +0000] [8766] [INFO] Booting worker with pid: 8766
+[2025-08-20 06:03:22 +0000] [8767] [INFO] Booting worker with pid: 8767
+[2025-08-20 06:03:22 +0000] [8768] [INFO] Booting worker with pid: 8768
+[2025-08-20 06:03:22 +0000] [8769] [INFO] Booting worker with pid: 8769
+[2025-08-20 06:03:22 +0000] [8773] [INFO] Booting worker with pid: 8773
+[2025-08-20 06:03:22 +0000] [8774] [INFO] Booting worker with pid: 8774
+[2025-08-20 06:03:22 +0000] [8775] [INFO] Booting worker with pid: 8775
+[2025-08-20 06:10:59 +0000] [8756] [INFO] Handling signal: term
+[2025-08-20 06:10:59 +0000] [8764] [INFO] Worker exiting (pid: 8764)
+[2025-08-20 06:10:59 +0000] [8765] [INFO] Worker exiting (pid: 8765)
+[2025-08-20 06:10:59 +0000] [8766] [INFO] Worker exiting (pid: 8766)
+[2025-08-20 06:10:59 +0000] [8767] [INFO] Worker exiting (pid: 8767)
+[2025-08-20 06:10:59 +0000] [8768] [INFO] Worker exiting (pid: 8768)
+[2025-08-20 06:10:59 +0000] [8769] [INFO] Worker exiting (pid: 8769)
+[2025-08-20 06:10:59 +0000] [8773] [INFO] Worker exiting (pid: 8773)
+[2025-08-20 06:10:59 +0000] [8774] [INFO] Worker exiting (pid: 8774)
+[2025-08-20 06:10:59 +0000] [8775] [INFO] Worker exiting (pid: 8775)
+[2025-08-20 06:10:59 +0000] [8756] [INFO] Shutting down: Master
+[2025-08-20 06:11:02 +0000] [9177] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 06:11:02 +0000] [9177] [INFO] Listening at: http://127.0.0.1:8001 (9177)
+[2025-08-20 06:11:02 +0000] [9177] [INFO] Using worker: sync
+[2025-08-20 06:11:02 +0000] [9185] [INFO] Booting worker with pid: 9185
+[2025-08-20 06:11:02 +0000] [9188] [INFO] Booting worker with pid: 9188
+[2025-08-20 06:11:03 +0000] [9190] [INFO] Booting worker with pid: 9190
+[2025-08-20 06:11:03 +0000] [9191] [INFO] Booting worker with pid: 9191
+[2025-08-20 06:11:03 +0000] [9192] [INFO] Booting worker with pid: 9192
+[2025-08-20 06:11:03 +0000] [9193] [INFO] Booting worker with pid: 9193
+[2025-08-20 06:11:03 +0000] [9194] [INFO] Booting worker with pid: 9194
+[2025-08-20 06:11:03 +0000] [9195] [INFO] Booting worker with pid: 9195
+[2025-08-20 06:11:03 +0000] [9199] [INFO] Booting worker with pid: 9199
+[2025-08-20 06:13:45 +0000] [9177] [INFO] Handling signal: term
+[2025-08-20 06:13:45 +0000] [9185] [INFO] Worker exiting (pid: 9185)
+[2025-08-20 06:13:45 +0000] [9188] [INFO] Worker exiting (pid: 9188)
+[2025-08-20 06:13:45 +0000] [9190] [INFO] Worker exiting (pid: 9190)
+[2025-08-20 06:13:45 +0000] [9191] [INFO] Worker exiting (pid: 9191)
+[2025-08-20 06:13:45 +0000] [9192] [INFO] Worker exiting (pid: 9192)
+[2025-08-20 06:13:45 +0000] [9193] [INFO] Worker exiting (pid: 9193)
+[2025-08-20 06:13:45 +0000] [9194] [INFO] Worker exiting (pid: 9194)
+[2025-08-20 06:13:45 +0000] [9195] [INFO] Worker exiting (pid: 9195)
+[2025-08-20 06:13:45 +0000] [9199] [INFO] Worker exiting (pid: 9199)
+[2025-08-20 06:13:45 +0000] [9177] [INFO] Shutting down: Master
+[2025-08-20 06:13:47 +0000] [9328] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 06:13:47 +0000] [9328] [INFO] Listening at: http://127.0.0.1:8001 (9328)
+[2025-08-20 06:13:47 +0000] [9328] [INFO] Using worker: sync
+[2025-08-20 06:13:47 +0000] [9336] [INFO] Booting worker with pid: 9336
+[2025-08-20 06:13:47 +0000] [9337] [INFO] Booting worker with pid: 9337
+[2025-08-20 06:13:47 +0000] [9341] [INFO] Booting worker with pid: 9341
+[2025-08-20 06:13:47 +0000] [9342] [INFO] Booting worker with pid: 9342
+[2025-08-20 06:13:47 +0000] [9343] [INFO] Booting worker with pid: 9343
+[2025-08-20 06:13:47 +0000] [9344] [INFO] Booting worker with pid: 9344
+[2025-08-20 06:13:47 +0000] [9345] [INFO] Booting worker with pid: 9345
+[2025-08-20 06:13:47 +0000] [9346] [INFO] Booting worker with pid: 9346
+[2025-08-20 06:13:48 +0000] [9347] [INFO] Booting worker with pid: 9347
+[2025-08-20 06:15:20 +0000] [9328] [INFO] Handling signal: term
+[2025-08-20 06:15:20 +0000] [9336] [INFO] Worker exiting (pid: 9336)
+[2025-08-20 06:15:20 +0000] [9337] [INFO] Worker exiting (pid: 9337)
+[2025-08-20 06:15:20 +0000] [9341] [INFO] Worker exiting (pid: 9341)
+[2025-08-20 06:15:20 +0000] [9345] [INFO] Worker exiting (pid: 9345)
+[2025-08-20 06:15:20 +0000] [9342] [INFO] Worker exiting (pid: 9342)
+[2025-08-20 06:15:20 +0000] [9343] [INFO] Worker exiting (pid: 9343)
+[2025-08-20 06:15:20 +0000] [9344] [INFO] Worker exiting (pid: 9344)
+[2025-08-20 06:15:20 +0000] [9346] [INFO] Worker exiting (pid: 9346)
+[2025-08-20 06:15:20 +0000] [9347] [INFO] Worker exiting (pid: 9347)
+[2025-08-20 06:15:20 +0000] [9328] [INFO] Shutting down: Master
+[2025-08-20 06:15:22 +0000] [9768] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 06:15:22 +0000] [9768] [INFO] Listening at: http://127.0.0.1:8001 (9768)
+[2025-08-20 06:15:22 +0000] [9768] [INFO] Using worker: sync
+[2025-08-20 06:15:22 +0000] [9776] [INFO] Booting worker with pid: 9776
+[2025-08-20 06:15:22 +0000] [9777] [INFO] Booting worker with pid: 9777
+[2025-08-20 06:15:22 +0000] [9778] [INFO] Booting worker with pid: 9778
+[2025-08-20 06:15:23 +0000] [9779] [INFO] Booting worker with pid: 9779
+[2025-08-20 06:15:23 +0000] [9780] [INFO] Booting worker with pid: 9780
+[2025-08-20 06:15:23 +0000] [9781] [INFO] Booting worker with pid: 9781
+[2025-08-20 06:15:23 +0000] [9785] [INFO] Booting worker with pid: 9785
+[2025-08-20 06:15:23 +0000] [9786] [INFO] Booting worker with pid: 9786
+[2025-08-20 06:15:23 +0000] [9787] [INFO] Booting worker with pid: 9787
+[2025-08-20 06:15:48 +0000] [9768] [INFO] Handling signal: term
+[2025-08-20 06:15:48 +0000] [9786] [INFO] Worker exiting (pid: 9786)
+[2025-08-20 06:15:48 +0000] [9777] [INFO] Worker exiting (pid: 9777)
+[2025-08-20 06:15:48 +0000] [9776] [INFO] Worker exiting (pid: 9776)
+[2025-08-20 06:15:48 +0000] [9785] [INFO] Worker exiting (pid: 9785)
+[2025-08-20 06:15:48 +0000] [9787] [INFO] Worker exiting (pid: 9787)
+[2025-08-20 06:15:48 +0000] [9778] [INFO] Worker exiting (pid: 9778)
+[2025-08-20 06:15:48 +0000] [9779] [INFO] Worker exiting (pid: 9779)
+[2025-08-20 06:15:48 +0000] [9780] [INFO] Worker exiting (pid: 9780)
+[2025-08-20 06:15:48 +0000] [9781] [INFO] Worker exiting (pid: 9781)
+[2025-08-20 06:15:48 +0000] [9768] [INFO] Shutting down: Master
+[2025-08-20 06:15:50 +0000] [9925] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 06:15:50 +0000] [9925] [INFO] Listening at: http://127.0.0.1:8001 (9925)
+[2025-08-20 06:15:50 +0000] [9925] [INFO] Using worker: sync
+[2025-08-20 06:15:50 +0000] [9933] [INFO] Booting worker with pid: 9933
+[2025-08-20 06:15:50 +0000] [9934] [INFO] Booting worker with pid: 9934
+[2025-08-20 06:15:50 +0000] [9935] [INFO] Booting worker with pid: 9935
+[2025-08-20 06:15:51 +0000] [9939] [INFO] Booting worker with pid: 9939
+[2025-08-20 06:15:51 +0000] [9940] [INFO] Booting worker with pid: 9940
+[2025-08-20 06:15:51 +0000] [9941] [INFO] Booting worker with pid: 9941
+[2025-08-20 06:15:51 +0000] [9942] [INFO] Booting worker with pid: 9942
+[2025-08-20 06:15:51 +0000] [9946] [INFO] Booting worker with pid: 9946
+[2025-08-20 06:15:51 +0000] [9947] [INFO] Booting worker with pid: 9947
+[2025-08-20 06:18:25 +0000] [9925] [INFO] Handling signal: term
+[2025-08-20 06:18:25 +0000] [9934] [INFO] Worker exiting (pid: 9934)
+[2025-08-20 06:18:25 +0000] [9933] [INFO] Worker exiting (pid: 9933)
+[2025-08-20 06:18:25 +0000] [9935] [INFO] Worker exiting (pid: 9935)
+[2025-08-20 06:18:25 +0000] [9939] [INFO] Worker exiting (pid: 9939)
+[2025-08-20 06:18:25 +0000] [9947] [INFO] Worker exiting (pid: 9947)
+[2025-08-20 06:18:25 +0000] [9942] [INFO] Worker exiting (pid: 9942)
+[2025-08-20 06:18:25 +0000] [9946] [INFO] Worker exiting (pid: 9946)
+[2025-08-20 06:18:25 +0000] [9940] [INFO] Worker exiting (pid: 9940)
+[2025-08-20 06:18:25 +0000] [9941] [INFO] Worker exiting (pid: 9941)
+[2025-08-20 06:18:25 +0000] [9925] [INFO] Shutting down: Master
+[2025-08-20 06:18:27 +0000] [10050] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 06:18:27 +0000] [10050] [INFO] Listening at: http://127.0.0.1:8001 (10050)
+[2025-08-20 06:18:27 +0000] [10050] [INFO] Using worker: sync
+[2025-08-20 06:18:27 +0000] [10058] [INFO] Booting worker with pid: 10058
+[2025-08-20 06:18:27 +0000] [10059] [INFO] Booting worker with pid: 10059
+[2025-08-20 06:18:27 +0000] [10060] [INFO] Booting worker with pid: 10060
+[2025-08-20 06:18:27 +0000] [10061] [INFO] Booting worker with pid: 10061
+[2025-08-20 06:18:27 +0000] [10065] [INFO] Booting worker with pid: 10065
+[2025-08-20 06:18:27 +0000] [10066] [INFO] Booting worker with pid: 10066
+[2025-08-20 06:18:27 +0000] [10067] [INFO] Booting worker with pid: 10067
+[2025-08-20 06:18:27 +0000] [10068] [INFO] Booting worker with pid: 10068
+[2025-08-20 06:18:27 +0000] [10069] [INFO] Booting worker with pid: 10069
+[2025-08-20 06:39:38 +0000] [10050] [INFO] Handling signal: term
+[2025-08-20 06:39:38 +0000] [10058] [INFO] Worker exiting (pid: 10058)
+[2025-08-20 06:39:38 +0000] [10061] [INFO] Worker exiting (pid: 10061)
+[2025-08-20 06:39:38 +0000] [10065] [INFO] Worker exiting (pid: 10065)
+[2025-08-20 06:39:38 +0000] [10069] [INFO] Worker exiting (pid: 10069)
+[2025-08-20 06:39:38 +0000] [10060] [INFO] Worker exiting (pid: 10060)
+[2025-08-20 06:39:38 +0000] [10067] [INFO] Worker exiting (pid: 10067)
+[2025-08-20 06:39:38 +0000] [10068] [INFO] Worker exiting (pid: 10068)
+[2025-08-20 06:39:38 +0000] [10059] [INFO] Worker exiting (pid: 10059)
+[2025-08-20 06:39:38 +0000] [10066] [INFO] Worker exiting (pid: 10066)
+[2025-08-20 06:39:38 +0000] [10050] [INFO] Shutting down: Master
+[2025-08-20 06:39:40 +0000] [10930] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 06:39:40 +0000] [10930] [INFO] Listening at: http://127.0.0.1:8001 (10930)
+[2025-08-20 06:39:40 +0000] [10930] [INFO] Using worker: sync
+[2025-08-20 06:39:40 +0000] [10938] [INFO] Booting worker with pid: 10938
+[2025-08-20 06:39:40 +0000] [10939] [INFO] Booting worker with pid: 10939
+[2025-08-20 06:39:40 +0000] [10940] [INFO] Booting worker with pid: 10940
+[2025-08-20 06:39:40 +0000] [10944] [INFO] Booting worker with pid: 10944
+[2025-08-20 06:39:40 +0000] [10945] [INFO] Booting worker with pid: 10945
+[2025-08-20 06:39:40 +0000] [10946] [INFO] Booting worker with pid: 10946
+[2025-08-20 06:39:40 +0000] [10947] [INFO] Booting worker with pid: 10947
+[2025-08-20 06:39:40 +0000] [10948] [INFO] Booting worker with pid: 10948
+[2025-08-20 06:39:40 +0000] [10949] [INFO] Booting worker with pid: 10949
+[2025-08-20 07:08:42 +0000] [10930] [INFO] Handling signal: term
+[2025-08-20 07:08:42 +0000] [10944] [INFO] Worker exiting (pid: 10944)
+[2025-08-20 07:08:42 +0000] [10945] [INFO] Worker exiting (pid: 10945)
+[2025-08-20 07:08:42 +0000] [10939] [INFO] Worker exiting (pid: 10939)
+[2025-08-20 07:08:42 +0000] [10938] [INFO] Worker exiting (pid: 10938)
+[2025-08-20 07:08:42 +0000] [10940] [INFO] Worker exiting (pid: 10940)
+[2025-08-20 07:08:42 +0000] [10947] [INFO] Worker exiting (pid: 10947)
+[2025-08-20 07:08:42 +0000] [10949] [INFO] Worker exiting (pid: 10949)
+[2025-08-20 07:08:42 +0000] [10946] [INFO] Worker exiting (pid: 10946)
+[2025-08-20 07:08:42 +0000] [10948] [INFO] Worker exiting (pid: 10948)
+[2025-08-20 07:08:43 +0000] [10930] [INFO] Shutting down: Master
+[2025-08-20 07:08:45 +0000] [11438] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:08:45 +0000] [11438] [INFO] Listening at: http://127.0.0.1:8001 (11438)
+[2025-08-20 07:08:45 +0000] [11438] [INFO] Using worker: sync
+[2025-08-20 07:08:45 +0000] [11449] [INFO] Booting worker with pid: 11449
+[2025-08-20 07:08:45 +0000] [11450] [INFO] Booting worker with pid: 11450
+[2025-08-20 07:08:45 +0000] [11454] [INFO] Booting worker with pid: 11454
+[2025-08-20 07:08:45 +0000] [11455] [INFO] Booting worker with pid: 11455
+[2025-08-20 07:08:45 +0000] [11456] [INFO] Booting worker with pid: 11456
+[2025-08-20 07:08:45 +0000] [11457] [INFO] Booting worker with pid: 11457
+[2025-08-20 07:08:45 +0000] [11464] [INFO] Booting worker with pid: 11464
+[2025-08-20 07:08:45 +0000] [11465] [INFO] Booting worker with pid: 11465
+[2025-08-20 07:08:45 +0000] [11466] [INFO] Booting worker with pid: 11466
+[2025-08-20 07:11:35 +0000] [11438] [INFO] Handling signal: term
+[2025-08-20 07:11:35 +0000] [11450] [INFO] Worker exiting (pid: 11450)
+[2025-08-20 07:11:35 +0000] [11449] [INFO] Worker exiting (pid: 11449)
+[2025-08-20 07:11:35 +0000] [11454] [INFO] Worker exiting (pid: 11454)
+[2025-08-20 07:11:35 +0000] [11455] [INFO] Worker exiting (pid: 11455)
+[2025-08-20 07:11:35 +0000] [11456] [INFO] Worker exiting (pid: 11456)
+[2025-08-20 07:11:35 +0000] [11457] [INFO] Worker exiting (pid: 11457)
+[2025-08-20 07:11:35 +0000] [11464] [INFO] Worker exiting (pid: 11464)
+[2025-08-20 07:11:35 +0000] [11465] [INFO] Worker exiting (pid: 11465)
+[2025-08-20 07:11:35 +0000] [11466] [INFO] Worker exiting (pid: 11466)
+[2025-08-20 07:11:35 +0000] [11438] [INFO] Shutting down: Master
+[2025-08-20 07:11:37 +0000] [11534] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:11:37 +0000] [11534] [INFO] Listening at: http://127.0.0.1:8001 (11534)
+[2025-08-20 07:11:37 +0000] [11534] [INFO] Using worker: sync
+[2025-08-20 07:11:37 +0000] [11542] [INFO] Booting worker with pid: 11542
+[2025-08-20 07:11:37 +0000] [11543] [INFO] Booting worker with pid: 11543
+[2025-08-20 07:11:37 +0000] [11544] [INFO] Booting worker with pid: 11544
+[2025-08-20 07:11:37 +0000] [11545] [INFO] Booting worker with pid: 11545
+[2025-08-20 07:11:37 +0000] [11549] [INFO] Booting worker with pid: 11549
+[2025-08-20 07:11:38 +0000] [11550] [INFO] Booting worker with pid: 11550
+[2025-08-20 07:11:38 +0000] [11551] [INFO] Booting worker with pid: 11551
+[2025-08-20 07:11:38 +0000] [11552] [INFO] Booting worker with pid: 11552
+[2025-08-20 07:11:38 +0000] [11553] [INFO] Booting worker with pid: 11553
+[2025-08-20 07:18:12 +0000] [11534] [INFO] Handling signal: term
+[2025-08-20 07:18:12 +0000] [11543] [INFO] Worker exiting (pid: 11543)
+[2025-08-20 07:18:12 +0000] [11542] [INFO] Worker exiting (pid: 11542)
+[2025-08-20 07:18:12 +0000] [11544] [INFO] Worker exiting (pid: 11544)
+[2025-08-20 07:18:12 +0000] [11545] [INFO] Worker exiting (pid: 11545)
+[2025-08-20 07:18:12 +0000] [11549] [INFO] Worker exiting (pid: 11549)
+[2025-08-20 07:18:12 +0000] [11550] [INFO] Worker exiting (pid: 11550)
+[2025-08-20 07:18:12 +0000] [11551] [INFO] Worker exiting (pid: 11551)
+[2025-08-20 07:18:12 +0000] [11552] [INFO] Worker exiting (pid: 11552)
+[2025-08-20 07:18:12 +0000] [11553] [INFO] Worker exiting (pid: 11553)
+[2025-08-20 07:18:13 +0000] [11534] [INFO] Shutting down: Master
+[2025-08-20 07:18:15 +0000] [11681] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:18:15 +0000] [11681] [INFO] Listening at: http://127.0.0.1:8001 (11681)
+[2025-08-20 07:18:15 +0000] [11681] [INFO] Using worker: sync
+[2025-08-20 07:18:15 +0000] [11689] [INFO] Booting worker with pid: 11689
+[2025-08-20 07:18:15 +0000] [11690] [INFO] Booting worker with pid: 11690
+[2025-08-20 07:18:15 +0000] [11691] [INFO] Booting worker with pid: 11691
+[2025-08-20 07:18:15 +0000] [11692] [INFO] Booting worker with pid: 11692
+[2025-08-20 07:18:15 +0000] [11696] [INFO] Booting worker with pid: 11696
+[2025-08-20 07:18:15 +0000] [11697] [INFO] Booting worker with pid: 11697
+[2025-08-20 07:18:15 +0000] [11698] [INFO] Booting worker with pid: 11698
+[2025-08-20 07:18:15 +0000] [11699] [INFO] Booting worker with pid: 11699
+[2025-08-20 07:18:15 +0000] [11700] [INFO] Booting worker with pid: 11700
+[2025-08-20 07:23:50 +0000] [11681] [INFO] Handling signal: term
+[2025-08-20 07:23:50 +0000] [11689] [INFO] Worker exiting (pid: 11689)
+[2025-08-20 07:23:50 +0000] [11691] [INFO] Worker exiting (pid: 11691)
+[2025-08-20 07:23:50 +0000] [11696] [INFO] Worker exiting (pid: 11696)
+[2025-08-20 07:23:50 +0000] [11690] [INFO] Worker exiting (pid: 11690)
+[2025-08-20 07:23:50 +0000] [11692] [INFO] Worker exiting (pid: 11692)
+[2025-08-20 07:23:50 +0000] [11697] [INFO] Worker exiting (pid: 11697)
+[2025-08-20 07:23:50 +0000] [11700] [INFO] Worker exiting (pid: 11700)
+[2025-08-20 07:23:50 +0000] [11698] [INFO] Worker exiting (pid: 11698)
+[2025-08-20 07:23:50 +0000] [11699] [INFO] Worker exiting (pid: 11699)
+[2025-08-20 07:23:50 +0000] [11681] [INFO] Shutting down: Master
+[2025-08-20 07:23:52 +0000] [11854] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:23:52 +0000] [11854] [INFO] Listening at: http://127.0.0.1:8001 (11854)
+[2025-08-20 07:23:52 +0000] [11854] [INFO] Using worker: sync
+[2025-08-20 07:23:52 +0000] [11862] [INFO] Booting worker with pid: 11862
+[2025-08-20 07:23:52 +0000] [11863] [INFO] Booting worker with pid: 11863
+[2025-08-20 07:23:52 +0000] [11864] [INFO] Booting worker with pid: 11864
+[2025-08-20 07:23:52 +0000] [11865] [INFO] Booting worker with pid: 11865
+[2025-08-20 07:23:52 +0000] [11866] [INFO] Booting worker with pid: 11866
+[2025-08-20 07:23:52 +0000] [11870] [INFO] Booting worker with pid: 11870
+[2025-08-20 07:23:52 +0000] [11871] [INFO] Booting worker with pid: 11871
+[2025-08-20 07:23:52 +0000] [11872] [INFO] Booting worker with pid: 11872
+[2025-08-20 07:23:52 +0000] [11873] [INFO] Booting worker with pid: 11873
+[2025-08-20 07:36:20 +0000] [11854] [INFO] Handling signal: term
+[2025-08-20 07:36:20 +0000] [11864] [INFO] Worker exiting (pid: 11864)
+[2025-08-20 07:36:20 +0000] [11871] [INFO] Worker exiting (pid: 11871)
+[2025-08-20 07:36:20 +0000] [11872] [INFO] Worker exiting (pid: 11872)
+[2025-08-20 07:36:20 +0000] [11862] [INFO] Worker exiting (pid: 11862)
+[2025-08-20 07:36:20 +0000] [11866] [INFO] Worker exiting (pid: 11866)
+[2025-08-20 07:36:20 +0000] [11863] [INFO] Worker exiting (pid: 11863)
+[2025-08-20 07:36:20 +0000] [11865] [INFO] Worker exiting (pid: 11865)
+[2025-08-20 07:36:20 +0000] [11873] [INFO] Worker exiting (pid: 11873)
+[2025-08-20 07:36:20 +0000] [11870] [INFO] Worker exiting (pid: 11870)
+[2025-08-20 07:36:23 +0000] [11854] [INFO] Shutting down: Master
+[2025-08-20 07:36:26 +0000] [12500] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:36:26 +0000] [12500] [INFO] Listening at: http://127.0.0.1:8001 (12500)
+[2025-08-20 07:36:26 +0000] [12500] [INFO] Using worker: sync
+[2025-08-20 07:36:26 +0000] [12512] [INFO] Booting worker with pid: 12512
+[2025-08-20 07:36:26 +0000] [12513] [INFO] Booting worker with pid: 12513
+[2025-08-20 07:36:26 +0000] [12514] [INFO] Booting worker with pid: 12514
+[2025-08-20 07:36:26 +0000] [12515] [INFO] Booting worker with pid: 12515
+[2025-08-20 07:36:26 +0000] [12516] [INFO] Booting worker with pid: 12516
+[2025-08-20 07:36:26 +0000] [12517] [INFO] Booting worker with pid: 12517
+[2025-08-20 07:36:26 +0000] [12518] [INFO] Booting worker with pid: 12518
+[2025-08-20 07:36:26 +0000] [12519] [INFO] Booting worker with pid: 12519
+[2025-08-20 07:36:26 +0000] [12520] [INFO] Booting worker with pid: 12520
+[2025-08-20 07:42:36 +0000] [12500] [INFO] Handling signal: term
+[2025-08-20 07:42:36 +0000] [12512] [INFO] Worker exiting (pid: 12512)
+[2025-08-20 07:42:36 +0000] [12514] [INFO] Worker exiting (pid: 12514)
+[2025-08-20 07:42:36 +0000] [12513] [INFO] Worker exiting (pid: 12513)
+[2025-08-20 07:42:36 +0000] [12517] [INFO] Worker exiting (pid: 12517)
+[2025-08-20 07:42:36 +0000] [12518] [INFO] Worker exiting (pid: 12518)
+[2025-08-20 07:42:36 +0000] [12515] [INFO] Worker exiting (pid: 12515)
+[2025-08-20 07:42:36 +0000] [12519] [INFO] Worker exiting (pid: 12519)
+[2025-08-20 07:42:36 +0000] [12516] [INFO] Worker exiting (pid: 12516)
+[2025-08-20 07:42:36 +0000] [12520] [INFO] Worker exiting (pid: 12520)
+[2025-08-20 07:42:37 +0000] [12500] [INFO] Shutting down: Master
+[2025-08-20 07:42:39 +0000] [12614] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:42:39 +0000] [12614] [INFO] Listening at: http://127.0.0.1:8001 (12614)
+[2025-08-20 07:42:39 +0000] [12614] [INFO] Using worker: sync
+[2025-08-20 07:42:39 +0000] [12622] [INFO] Booting worker with pid: 12622
+[2025-08-20 07:42:39 +0000] [12623] [INFO] Booting worker with pid: 12623
+[2025-08-20 07:42:39 +0000] [12624] [INFO] Booting worker with pid: 12624
+[2025-08-20 07:42:39 +0000] [12628] [INFO] Booting worker with pid: 12628
+[2025-08-20 07:42:39 +0000] [12629] [INFO] Booting worker with pid: 12629
+[2025-08-20 07:42:39 +0000] [12630] [INFO] Booting worker with pid: 12630
+[2025-08-20 07:42:39 +0000] [12631] [INFO] Booting worker with pid: 12631
+[2025-08-20 07:42:39 +0000] [12632] [INFO] Booting worker with pid: 12632
+[2025-08-20 07:42:39 +0000] [12633] [INFO] Booting worker with pid: 12633
+[2025-08-20 07:46:07 +0000] [12614] [INFO] Handling signal: term
+[2025-08-20 07:46:07 +0000] [12628] [INFO] Worker exiting (pid: 12628)
+[2025-08-20 07:46:07 +0000] [12629] [INFO] Worker exiting (pid: 12629)
+[2025-08-20 07:46:07 +0000] [12623] [INFO] Worker exiting (pid: 12623)
+[2025-08-20 07:46:07 +0000] [12624] [INFO] Worker exiting (pid: 12624)
+[2025-08-20 07:46:07 +0000] [12630] [INFO] Worker exiting (pid: 12630)
+[2025-08-20 07:46:07 +0000] [12622] [INFO] Worker exiting (pid: 12622)
+[2025-08-20 07:46:07 +0000] [12632] [INFO] Worker exiting (pid: 12632)
+[2025-08-20 07:46:07 +0000] [12633] [INFO] Worker exiting (pid: 12633)
+[2025-08-20 07:46:07 +0000] [12631] [INFO] Worker exiting (pid: 12631)
+[2025-08-20 07:46:08 +0000] [12614] [INFO] Shutting down: Master
+[2025-08-20 07:46:12 +0000] [13051] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:46:12 +0000] [13051] [INFO] Listening at: http://127.0.0.1:8001 (13051)
+[2025-08-20 07:46:12 +0000] [13051] [INFO] Using worker: sync
+[2025-08-20 07:46:12 +0000] [13071] [INFO] Booting worker with pid: 13071
+[2025-08-20 07:46:12 +0000] [13072] [INFO] Booting worker with pid: 13072
+[2025-08-20 07:46:12 +0000] [13073] [INFO] Booting worker with pid: 13073
+[2025-08-20 07:46:12 +0000] [13074] [INFO] Booting worker with pid: 13074
+[2025-08-20 07:46:12 +0000] [13075] [INFO] Booting worker with pid: 13075
+[2025-08-20 07:46:12 +0000] [13076] [INFO] Booting worker with pid: 13076
+[2025-08-20 07:46:12 +0000] [13077] [INFO] Booting worker with pid: 13077
+[2025-08-20 07:46:12 +0000] [13078] [INFO] Booting worker with pid: 13078
+[2025-08-20 07:46:12 +0000] [13081] [INFO] Booting worker with pid: 13081
+[2025-08-20 07:48:00 +0000] [13051] [INFO] Handling signal: term
+[2025-08-20 07:48:00 +0000] [13073] [INFO] Worker exiting (pid: 13073)
+[2025-08-20 07:48:00 +0000] [13072] [INFO] Worker exiting (pid: 13072)
+[2025-08-20 07:48:00 +0000] [13071] [INFO] Worker exiting (pid: 13071)
+[2025-08-20 07:48:00 +0000] [13074] [INFO] Worker exiting (pid: 13074)
+[2025-08-20 07:48:00 +0000] [13076] [INFO] Worker exiting (pid: 13076)
+[2025-08-20 07:48:00 +0000] [13078] [INFO] Worker exiting (pid: 13078)
+[2025-08-20 07:48:00 +0000] [13081] [INFO] Worker exiting (pid: 13081)
+[2025-08-20 07:48:00 +0000] [13077] [INFO] Worker exiting (pid: 13077)
+[2025-08-20 07:48:00 +0000] [13075] [INFO] Worker exiting (pid: 13075)
+[2025-08-20 07:48:00 +0000] [13051] [INFO] Shutting down: Master
+[2025-08-20 07:48:06 +0000] [13336] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 07:48:06 +0000] [13336] [INFO] Listening at: http://127.0.0.1:8001 (13336)
+[2025-08-20 07:48:06 +0000] [13336] [INFO] Using worker: sync
+[2025-08-20 07:48:06 +0000] [13358] [INFO] Booting worker with pid: 13358
+[2025-08-20 07:48:06 +0000] [13359] [INFO] Booting worker with pid: 13359
+[2025-08-20 07:48:06 +0000] [13360] [INFO] Booting worker with pid: 13360
+[2025-08-20 07:48:06 +0000] [13361] [INFO] Booting worker with pid: 13361
+[2025-08-20 07:48:06 +0000] [13362] [INFO] Booting worker with pid: 13362
+[2025-08-20 07:48:06 +0000] [13363] [INFO] Booting worker with pid: 13363
+[2025-08-20 07:48:06 +0000] [13364] [INFO] Booting worker with pid: 13364
+[2025-08-20 07:48:06 +0000] [13365] [INFO] Booting worker with pid: 13365
+[2025-08-20 07:48:06 +0000] [13366] [INFO] Booting worker with pid: 13366
+[2025-08-20 09:57:58 +0000] [13336] [INFO] Handling signal: term
+[2025-08-20 09:57:59 +0000] [13362] [INFO] Worker exiting (pid: 13362)
+[2025-08-20 09:57:59 +0000] [13361] [INFO] Worker exiting (pid: 13361)
+[2025-08-20 09:57:58 +0000] [13359] [INFO] Worker exiting (pid: 13359)
+[2025-08-20 09:57:59 +0000] [13363] [INFO] Worker exiting (pid: 13363)
+[2025-08-20 09:57:59 +0000] [13365] [INFO] Worker exiting (pid: 13365)
+[2025-08-20 09:57:59 +0000] [13360] [INFO] Worker exiting (pid: 13360)
+[2025-08-20 09:57:59 +0000] [13364] [INFO] Worker exiting (pid: 13364)
+[2025-08-20 09:57:59 +0000] [13366] [INFO] Worker exiting (pid: 13366)
+[2025-08-20 09:57:59 +0000] [13358] [INFO] Worker exiting (pid: 13358)
+[2025-08-20 09:58:10 +0000] [13336] [INFO] Shutting down: Master
+[2025-08-20 09:58:15 +0000] [14980] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 09:58:15 +0000] [14980] [INFO] Listening at: http://127.0.0.1:8001 (14980)
+[2025-08-20 09:58:15 +0000] [14980] [INFO] Using worker: sync
+[2025-08-20 09:58:16 +0000] [14991] [INFO] Booting worker with pid: 14991
+[2025-08-20 09:58:16 +0000] [14993] [INFO] Booting worker with pid: 14993
+[2025-08-20 09:58:16 +0000] [14996] [INFO] Booting worker with pid: 14996
+[2025-08-20 09:58:16 +0000] [14997] [INFO] Booting worker with pid: 14997
+[2025-08-20 09:58:16 +0000] [14998] [INFO] Booting worker with pid: 14998
+[2025-08-20 09:58:16 +0000] [14999] [INFO] Booting worker with pid: 14999
+[2025-08-20 09:58:16 +0000] [15000] [INFO] Booting worker with pid: 15000
+[2025-08-20 09:58:16 +0000] [15001] [INFO] Booting worker with pid: 15001
+[2025-08-20 09:58:16 +0000] [15002] [INFO] Booting worker with pid: 15002
+[2025-08-20 10:01:30 +0000] [14980] [INFO] Handling signal: term
+[2025-08-20 10:01:30 +0000] [14993] [INFO] Worker exiting (pid: 14993)
+[2025-08-20 10:01:30 +0000] [14991] [INFO] Worker exiting (pid: 14991)
+[2025-08-20 10:01:30 +0000] [14996] [INFO] Worker exiting (pid: 14996)
+[2025-08-20 10:01:30 +0000] [14997] [INFO] Worker exiting (pid: 14997)
+[2025-08-20 10:01:30 +0000] [14998] [INFO] Worker exiting (pid: 14998)
+[2025-08-20 10:01:30 +0000] [14999] [INFO] Worker exiting (pid: 14999)
+[2025-08-20 10:01:30 +0000] [15000] [INFO] Worker exiting (pid: 15000)
+[2025-08-20 10:01:30 +0000] [15001] [INFO] Worker exiting (pid: 15001)
+[2025-08-20 10:01:30 +0000] [15002] [INFO] Worker exiting (pid: 15002)
+[2025-08-20 10:01:31 +0000] [14980] [INFO] Shutting down: Master
+[2025-08-20 10:01:32 +0000] [15084] [INFO] Starting gunicorn 23.0.0
+[2025-08-20 10:01:32 +0000] [15084] [INFO] Listening at: http://127.0.0.1:8001 (15084)
+[2025-08-20 10:01:32 +0000] [15084] [INFO] Using worker: sync
+[2025-08-20 10:01:32 +0000] [15092] [INFO] Booting worker with pid: 15092
+[2025-08-20 10:01:33 +0000] [15093] [INFO] Booting worker with pid: 15093
+[2025-08-20 10:01:33 +0000] [15094] [INFO] Booting worker with pid: 15094
+[2025-08-20 10:01:33 +0000] [15095] [INFO] Booting worker with pid: 15095
+[2025-08-20 10:01:33 +0000] [15099] [INFO] Booting worker with pid: 15099
+[2025-08-20 10:01:33 +0000] [15100] [INFO] Booting worker with pid: 15100
+[2025-08-20 10:01:33 +0000] [15101] [INFO] Booting worker with pid: 15101
+[2025-08-20 10:01:33 +0000] [15102] [INFO] Booting worker with pid: 15102
+[2025-08-20 10:01:33 +0000] [15103] [INFO] Booting worker with pid: 15103
+[2025-08-22 11:08:42 +0000] [15084] [INFO] Handling signal: term
+[2025-08-22 11:08:43 +0000] [15101] [INFO] Worker exiting (pid: 15101)
+[2025-08-22 11:08:43 +0000] [15093] [INFO] Worker exiting (pid: 15093)
+[2025-08-22 11:08:43 +0000] [15099] [INFO] Worker exiting (pid: 15099)
+[2025-08-22 11:08:43 +0000] [15102] [INFO] Worker exiting (pid: 15102)
+[2025-08-22 11:08:43 +0000] [15094] [INFO] Worker exiting (pid: 15094)
+[2025-08-22 11:08:43 +0000] [15103] [INFO] Worker exiting (pid: 15103)
+[2025-08-22 11:08:43 +0000] [15095] [INFO] Worker exiting (pid: 15095)
+[2025-08-22 11:08:43 +0000] [15100] [INFO] Worker exiting (pid: 15100)
+[2025-08-22 11:08:43 +0000] [15092] [INFO] Worker exiting (pid: 15092)
+[2025-08-22 11:08:49 +0000] [15084] [INFO] Shutting down: Master
+[2025-08-22 11:08:53 +0000] [24801] [INFO] Starting gunicorn 23.0.0
+[2025-08-22 11:08:53 +0000] [24801] [INFO] Listening at: http://127.0.0.1:8001 (24801)
+[2025-08-22 11:08:53 +0000] [24801] [INFO] Using worker: sync
+[2025-08-22 11:08:53 +0000] [24812] [INFO] Booting worker with pid: 24812
+[2025-08-22 11:08:53 +0000] [24813] [INFO] Booting worker with pid: 24813
+[2025-08-22 11:08:53 +0000] [24814] [INFO] Booting worker with pid: 24814
+[2025-08-22 11:08:53 +0000] [24815] [INFO] Booting worker with pid: 24815
+[2025-08-22 11:08:53 +0000] [24816] [INFO] Booting worker with pid: 24816
+[2025-08-22 11:08:53 +0000] [24817] [INFO] Booting worker with pid: 24817
+[2025-08-22 11:08:53 +0000] [24821] [INFO] Booting worker with pid: 24821
+[2025-08-22 11:08:53 +0000] [24822] [INFO] Booting worker with pid: 24822
+[2025-08-22 11:08:53 +0000] [24823] [INFO] Booting worker with pid: 24823
+[2025-08-22 11:53:05 +0000] [406] [INFO] Starting gunicorn 23.0.0
+[2025-08-22 11:53:05 +0000] [406] [INFO] Listening at: http://127.0.0.1:8001 (406)
+[2025-08-22 11:53:05 +0000] [406] [INFO] Using worker: sync
+[2025-08-22 11:53:05 +0000] [647] [INFO] Booting worker with pid: 647
+[2025-08-22 11:53:05 +0000] [649] [INFO] Booting worker with pid: 649
+[2025-08-22 11:53:05 +0000] [650] [INFO] Booting worker with pid: 650
+[2025-08-22 11:53:05 +0000] [652] [INFO] Booting worker with pid: 652
+[2025-08-22 11:53:05 +0000] [654] [INFO] Booting worker with pid: 654
+[2025-08-22 11:53:05 +0000] [657] [INFO] Booting worker with pid: 657
+[2025-08-22 11:53:05 +0000] [660] [INFO] Booting worker with pid: 660
+[2025-08-22 11:53:05 +0000] [663] [INFO] Booting worker with pid: 663
+[2025-08-22 11:53:05 +0000] [664] [INFO] Booting worker with pid: 664
+[2025-08-25 09:30:52 +0000] [500] [INFO] Starting gunicorn 23.0.0
+[2025-08-25 09:30:52 +0000] [500] [INFO] Listening at: http://127.0.0.1:8001 (500)
+[2025-08-25 09:30:52 +0000] [500] [INFO] Using worker: sync
+[2025-08-25 09:30:52 +0000] [826] [INFO] Booting worker with pid: 826
+[2025-08-25 09:30:52 +0000] [827] [INFO] Booting worker with pid: 827
+[2025-08-25 09:30:52 +0000] [828] [INFO] Booting worker with pid: 828
+[2025-08-25 09:30:52 +0000] [829] [INFO] Booting worker with pid: 829
+[2025-08-25 09:30:52 +0000] [830] [INFO] Booting worker with pid: 830
+[2025-08-25 09:30:52 +0000] [831] [INFO] Booting worker with pid: 831
+[2025-08-25 09:30:52 +0000] [832] [INFO] Booting worker with pid: 832
+[2025-08-25 09:30:52 +0000] [834] [INFO] Booting worker with pid: 834
+[2025-08-25 09:30:52 +0000] [835] [INFO] Booting worker with pid: 835
+[2025-08-25 10:27:04 +0000] [478] [INFO] Starting gunicorn 23.0.0
+[2025-08-25 10:27:04 +0000] [478] [INFO] Listening at: http://127.0.0.1:8001 (478)
+[2025-08-25 10:27:04 +0000] [478] [INFO] Using worker: sync
+[2025-08-25 10:27:04 +0000] [728] [INFO] Booting worker with pid: 728
+[2025-08-25 10:27:04 +0000] [729] [INFO] Booting worker with pid: 729
+[2025-08-25 10:27:04 +0000] [730] [INFO] Booting worker with pid: 730
+[2025-08-25 10:27:05 +0000] [731] [INFO] Booting worker with pid: 731
+[2025-08-25 10:27:05 +0000] [732] [INFO] Booting worker with pid: 732
+[2025-08-25 10:27:05 +0000] [733] [INFO] Booting worker with pid: 733
+[2025-08-25 10:27:05 +0000] [734] [INFO] Booting worker with pid: 734
+[2025-08-25 10:27:05 +0000] [735] [INFO] Booting worker with pid: 735
+[2025-08-25 10:27:05 +0000] [736] [INFO] Booting worker with pid: 736
+[2025-08-26 05:39:15 +0000] [478] [INFO] Handling signal: term
+[2025-08-26 05:39:16 +0000] [735] [INFO] Worker exiting (pid: 735)
+[2025-08-26 05:39:16 +0000] [730] [INFO] Worker exiting (pid: 730)
+[2025-08-26 05:39:16 +0000] [728] [INFO] Worker exiting (pid: 728)
+[2025-08-26 05:39:16 +0000] [736] [INFO] Worker exiting (pid: 736)
+[2025-08-26 05:39:16 +0000] [733] [INFO] Worker exiting (pid: 733)
+[2025-08-26 05:39:16 +0000] [732] [INFO] Worker exiting (pid: 732)
+[2025-08-26 05:39:16 +0000] [729] [INFO] Worker exiting (pid: 729)
+[2025-08-26 05:39:16 +0000] [734] [INFO] Worker exiting (pid: 734)
+[2025-08-26 05:39:16 +0000] [731] [INFO] Worker exiting (pid: 731)
+[2025-08-26 05:39:18 +0000] [478] [INFO] Shutting down: Master
+[2025-08-26 05:39:20 +0000] [8665] [INFO] Starting gunicorn 23.0.0
+[2025-08-26 05:39:20 +0000] [8665] [INFO] Listening at: http://127.0.0.1:8001 (8665)
+[2025-08-26 05:39:20 +0000] [8665] [INFO] Using worker: sync
+[2025-08-26 05:39:20 +0000] [8694] [INFO] Booting worker with pid: 8694
+[2025-08-26 05:39:20 +0000] [8695] [INFO] Booting worker with pid: 8695
+[2025-08-26 05:39:20 +0000] [8696] [INFO] Booting worker with pid: 8696
+[2025-08-26 05:39:20 +0000] [8698] [INFO] Booting worker with pid: 8698
+[2025-08-26 05:39:20 +0000] [8697] [INFO] Booting worker with pid: 8697
+[2025-08-26 05:39:20 +0000] [8699] [INFO] Booting worker with pid: 8699
+[2025-08-26 05:39:21 +0000] [8700] [INFO] Booting worker with pid: 8700
+[2025-08-26 05:39:21 +0000] [8701] [INFO] Booting worker with pid: 8701
+[2025-08-26 05:39:21 +0000] [8702] [INFO] Booting worker with pid: 8702
+[2025-08-26 05:54:01 +0000] [8665] [INFO] Handling signal: term
+[2025-08-26 05:54:01 +0000] [8694] [INFO] Worker exiting (pid: 8694)
+[2025-08-26 05:54:01 +0000] [8695] [INFO] Worker exiting (pid: 8695)
+[2025-08-26 05:54:01 +0000] [8697] [INFO] Worker exiting (pid: 8697)
+[2025-08-26 05:54:01 +0000] [8696] [INFO] Worker exiting (pid: 8696)
+[2025-08-26 05:54:01 +0000] [8698] [INFO] Worker exiting (pid: 8698)
+[2025-08-26 05:54:01 +0000] [8699] [INFO] Worker exiting (pid: 8699)
+[2025-08-26 05:54:01 +0000] [8700] [INFO] Worker exiting (pid: 8700)
+[2025-08-26 05:54:01 +0000] [8701] [INFO] Worker exiting (pid: 8701)
+[2025-08-26 05:54:01 +0000] [8702] [INFO] Worker exiting (pid: 8702)
+[2025-08-26 05:54:01 +0000] [8665] [INFO] Shutting down: Master
+[2025-08-26 05:54:02 +0000] [11754] [INFO] Starting gunicorn 23.0.0
+[2025-08-26 05:54:02 +0000] [11754] [INFO] Listening at: http://127.0.0.1:8001 (11754)
+[2025-08-26 05:54:02 +0000] [11754] [INFO] Using worker: sync
+[2025-08-26 05:54:02 +0000] [11769] [INFO] Booting worker with pid: 11769
+[2025-08-26 05:54:02 +0000] [11785] [INFO] Booting worker with pid: 11785
+[2025-08-26 05:54:02 +0000] [11789] [INFO] Booting worker with pid: 11789
+[2025-08-26 05:54:02 +0000] [11790] [INFO] Booting worker with pid: 11790
+[2025-08-26 05:54:02 +0000] [11791] [INFO] Booting worker with pid: 11791
+[2025-08-26 05:54:02 +0000] [11792] [INFO] Booting worker with pid: 11792
+[2025-08-26 05:54:02 +0000] [11793] [INFO] Booting worker with pid: 11793
+[2025-08-26 05:54:03 +0000] [11794] [INFO] Booting worker with pid: 11794
+[2025-08-26 05:54:03 +0000] [11795] [INFO] Booting worker with pid: 11795
+[2025-08-26 06:10:31 +0000] [11754] [INFO] Handling signal: term
+[2025-08-26 06:10:31 +0000] [11769] [INFO] Worker exiting (pid: 11769)
+[2025-08-26 06:10:31 +0000] [11790] [INFO] Worker exiting (pid: 11790)
+[2025-08-26 06:10:31 +0000] [11785] [INFO] Worker exiting (pid: 11785)
+[2025-08-26 06:10:31 +0000] [11793] [INFO] Worker exiting (pid: 11793)
+[2025-08-26 06:10:31 +0000] [11789] [INFO] Worker exiting (pid: 11789)
+[2025-08-26 06:10:31 +0000] [11794] [INFO] Worker exiting (pid: 11794)
+[2025-08-26 06:10:31 +0000] [11791] [INFO] Worker exiting (pid: 11791)
+[2025-08-26 06:10:31 +0000] [11795] [INFO] Worker exiting (pid: 11795)
+[2025-08-26 06:10:31 +0000] [11792] [INFO] Worker exiting (pid: 11792)
+[2025-08-26 06:10:32 +0000] [11754] [INFO] Shutting down: Master
+[2025-08-26 06:10:36 +0000] [16856] [INFO] Starting gunicorn 23.0.0
+[2025-08-26 06:10:36 +0000] [16856] [INFO] Listening at: http://127.0.0.1:8001 (16856)
+[2025-08-26 06:10:36 +0000] [16856] [INFO] Using worker: sync
+[2025-08-26 06:10:36 +0000] [16879] [INFO] Booting worker with pid: 16879
+[2025-08-26 06:10:36 +0000] [16880] [INFO] Booting worker with pid: 16880
+[2025-08-26 06:10:36 +0000] [16881] [INFO] Booting worker with pid: 16881
+[2025-08-26 06:10:36 +0000] [16885] [INFO] Booting worker with pid: 16885
+[2025-08-26 06:10:36 +0000] [16886] [INFO] Booting worker with pid: 16886
+[2025-08-26 06:10:36 +0000] [16887] [INFO] Booting worker with pid: 16887
+[2025-08-26 06:10:36 +0000] [16888] [INFO] Booting worker with pid: 16888
+[2025-08-26 06:10:36 +0000] [16889] [INFO] Booting worker with pid: 16889
+[2025-08-26 06:10:36 +0000] [16890] [INFO] Booting worker with pid: 16890
+[2025-08-27 06:18:16 +0000] [16856] [INFO] Handling signal: term
+[2025-08-27 06:18:16 +0000] [16890] [INFO] Worker exiting (pid: 16890)
+[2025-08-27 06:18:16 +0000] [16889] [INFO] Worker exiting (pid: 16889)
+[2025-08-27 06:18:16 +0000] [16880] [INFO] Worker exiting (pid: 16880)
+[2025-08-27 06:18:16 +0000] [16879] [INFO] Worker exiting (pid: 16879)
+[2025-08-27 06:18:16 +0000] [16885] [INFO] Worker exiting (pid: 16885)
+[2025-08-27 06:18:16 +0000] [16888] [INFO] Worker exiting (pid: 16888)
+[2025-08-27 06:18:16 +0000] [16881] [INFO] Worker exiting (pid: 16881)
+[2025-08-27 06:18:16 +0000] [16887] [INFO] Worker exiting (pid: 16887)
+[2025-08-27 06:18:16 +0000] [16886] [INFO] Worker exiting (pid: 16886)
+[2025-08-27 06:18:26 +0000] [16856] [INFO] Shutting down: Master
+[2025-08-27 06:18:31 +0000] [37286] [INFO] Starting gunicorn 23.0.0
+[2025-08-27 06:18:31 +0000] [37286] [INFO] Listening at: http://127.0.0.1:8001 (37286)
+[2025-08-27 06:18:31 +0000] [37286] [INFO] Using worker: sync
+[2025-08-27 06:18:31 +0000] [37330] [INFO] Booting worker with pid: 37330
+[2025-08-27 06:18:31 +0000] [37331] [INFO] Booting worker with pid: 37331
+[2025-08-27 06:18:31 +0000] [37334] [INFO] Booting worker with pid: 37334
+[2025-08-27 06:18:31 +0000] [37337] [INFO] Booting worker with pid: 37337
+[2025-08-27 06:18:31 +0000] [37340] [INFO] Booting worker with pid: 37340
+[2025-08-27 06:18:31 +0000] [37341] [INFO] Booting worker with pid: 37341
+[2025-08-27 06:18:31 +0000] [37342] [INFO] Booting worker with pid: 37342
+[2025-08-27 06:18:31 +0000] [37343] [INFO] Booting worker with pid: 37343
+[2025-08-27 06:18:31 +0000] [37344] [INFO] Booting worker with pid: 37344
+[2025-08-27 06:23:41 +0000] [37286] [INFO] Handling signal: term
+[2025-08-27 06:23:41 +0000] [37344] [INFO] Worker exiting (pid: 37344)
+[2025-08-27 06:23:41 +0000] [37330] [INFO] Worker exiting (pid: 37330)
+[2025-08-27 06:23:41 +0000] [37331] [INFO] Worker exiting (pid: 37331)
+[2025-08-27 06:23:41 +0000] [37334] [INFO] Worker exiting (pid: 37334)
+[2025-08-27 06:23:41 +0000] [37337] [INFO] Worker exiting (pid: 37337)
+[2025-08-27 06:23:41 +0000] [37340] [INFO] Worker exiting (pid: 37340)
+[2025-08-27 06:23:41 +0000] [37341] [INFO] Worker exiting (pid: 37341)
+[2025-08-27 06:23:41 +0000] [37342] [INFO] Worker exiting (pid: 37342)
+[2025-08-27 06:23:41 +0000] [37343] [INFO] Worker exiting (pid: 37343)
+[2025-08-27 06:23:42 +0000] [37286] [INFO] Shutting down: Master
+[2025-08-27 06:23:43 +0000] [38229] [INFO] Starting gunicorn 23.0.0
+[2025-08-27 06:23:43 +0000] [38229] [INFO] Listening at: http://127.0.0.1:8001 (38229)
+[2025-08-27 06:23:43 +0000] [38229] [INFO] Using worker: sync
+[2025-08-27 06:23:43 +0000] [38252] [INFO] Booting worker with pid: 38252
+[2025-08-27 06:23:43 +0000] [38253] [INFO] Booting worker with pid: 38253
+[2025-08-27 06:23:44 +0000] [38254] [INFO] Booting worker with pid: 38254
+[2025-08-27 06:23:44 +0000] [38255] [INFO] Booting worker with pid: 38255
+[2025-08-27 06:23:44 +0000] [38256] [INFO] Booting worker with pid: 38256
+[2025-08-27 06:23:44 +0000] [38260] [INFO] Booting worker with pid: 38260
+[2025-08-27 06:23:44 +0000] [38261] [INFO] Booting worker with pid: 38261
+[2025-08-27 06:23:44 +0000] [38262] [INFO] Booting worker with pid: 38262
+[2025-08-27 06:23:44 +0000] [38263] [INFO] Booting worker with pid: 38263
+[2025-08-27 06:58:43 +0000] [38229] [INFO] Handling signal: term
+[2025-08-27 06:58:43 +0000] [38262] [INFO] Worker exiting (pid: 38262)
+[2025-08-27 06:58:43 +0000] [38256] [INFO] Worker exiting (pid: 38256)
+[2025-08-27 06:58:43 +0000] [38260] [INFO] Worker exiting (pid: 38260)
+[2025-08-27 06:58:43 +0000] [38253] [INFO] Worker exiting (pid: 38253)
+[2025-08-27 06:58:43 +0000] [38252] [INFO] Worker exiting (pid: 38252)
+[2025-08-27 06:58:43 +0000] [38254] [INFO] Worker exiting (pid: 38254)
+[2025-08-27 06:58:43 +0000] [38255] [INFO] Worker exiting (pid: 38255)
+[2025-08-27 06:58:43 +0000] [38263] [INFO] Worker exiting (pid: 38263)
+[2025-08-27 06:58:43 +0000] [38261] [INFO] Worker exiting (pid: 38261)
+[2025-08-27 06:58:44 +0000] [38229] [INFO] Shutting down: Master
+[2025-08-27 06:58:48 +0000] [43314] [INFO] Starting gunicorn 23.0.0
+[2025-08-27 06:58:48 +0000] [43314] [INFO] Listening at: http://127.0.0.1:8001 (43314)
+[2025-08-27 06:58:48 +0000] [43314] [INFO] Using worker: sync
+[2025-08-27 06:58:48 +0000] [43378] [INFO] Booting worker with pid: 43378
+[2025-08-27 06:58:48 +0000] [43379] [INFO] Booting worker with pid: 43379
+[2025-08-27 06:58:48 +0000] [43380] [INFO] Booting worker with pid: 43380
+[2025-08-27 06:58:48 +0000] [43381] [INFO] Booting worker with pid: 43381
+[2025-08-27 06:58:48 +0000] [43382] [INFO] Booting worker with pid: 43382
+[2025-08-27 06:58:48 +0000] [43383] [INFO] Booting worker with pid: 43383
+[2025-08-27 06:58:48 +0000] [43384] [INFO] Booting worker with pid: 43384
+[2025-08-27 06:58:48 +0000] [43385] [INFO] Booting worker with pid: 43385
+[2025-08-27 06:58:48 +0000] [43386] [INFO] Booting worker with pid: 43386
+[2025-08-27 12:47:16 +0000] [43314] [INFO] Handling signal: term
+[2025-08-27 12:47:16 +0000] [43385] [INFO] Worker exiting (pid: 43385)
+[2025-08-27 12:47:16 +0000] [43383] [INFO] Worker exiting (pid: 43383)
+[2025-08-27 12:47:16 +0000] [43381] [INFO] Worker exiting (pid: 43381)
+[2025-08-27 12:47:16 +0000] [43379] [INFO] Worker exiting (pid: 43379)
+[2025-08-27 12:47:16 +0000] [43386] [INFO] Worker exiting (pid: 43386)
+[2025-08-27 12:47:16 +0000] [43384] [INFO] Worker exiting (pid: 43384)
+[2025-08-27 12:47:16 +0000] [43378] [INFO] Worker exiting (pid: 43378)
+[2025-08-27 12:47:16 +0000] [43382] [INFO] Worker exiting (pid: 43382)
+[2025-08-27 12:47:16 +0000] [43380] [INFO] Worker exiting (pid: 43380)
+[2025-08-27 12:47:19 +0000] [43314] [INFO] Shutting down: Master
+[2025-08-27 12:47:22 +0000] [49029] [INFO] Starting gunicorn 23.0.0
+[2025-08-27 12:47:22 +0000] [49029] [INFO] Listening at: http://127.0.0.1:8001 (49029)
+[2025-08-27 12:47:22 +0000] [49029] [INFO] Using worker: sync
+[2025-08-27 12:47:22 +0000] [49040] [INFO] Booting worker with pid: 49040
+[2025-08-27 12:47:22 +0000] [49041] [INFO] Booting worker with pid: 49041
+[2025-08-27 12:47:22 +0000] [49042] [INFO] Booting worker with pid: 49042
+[2025-08-27 12:47:22 +0000] [49043] [INFO] Booting worker with pid: 49043
+[2025-08-27 12:47:22 +0000] [49044] [INFO] Booting worker with pid: 49044
+[2025-08-27 12:47:22 +0000] [49045] [INFO] Booting worker with pid: 49045
+[2025-08-27 12:47:22 +0000] [49046] [INFO] Booting worker with pid: 49046
+[2025-08-27 12:47:22 +0000] [49050] [INFO] Booting worker with pid: 49050
+[2025-08-27 12:47:22 +0000] [49051] [INFO] Booting worker with pid: 49051
+[2025-08-27 14:57:45 +0000] [49029] [INFO] Handling signal: term
+[2025-08-27 14:57:45 +0000] [49041] [INFO] Worker exiting (pid: 49041)
+[2025-08-27 14:57:45 +0000] [49040] [INFO] Worker exiting (pid: 49040)
+[2025-08-27 14:57:45 +0000] [49050] [INFO] Worker exiting (pid: 49050)
+[2025-08-27 14:57:45 +0000] [49046] [INFO] Worker exiting (pid: 49046)
+[2025-08-27 14:57:45 +0000] [49051] [INFO] Worker exiting (pid: 49051)
+[2025-08-27 14:57:45 +0000] [49044] [INFO] Worker exiting (pid: 49044)
+[2025-08-27 14:57:45 +0000] [49043] [INFO] Worker exiting (pid: 49043)
+[2025-08-27 14:57:45 +0000] [49042] [INFO] Worker exiting (pid: 49042)
+[2025-08-27 14:57:45 +0000] [49045] [INFO] Worker exiting (pid: 49045)
+[2025-08-27 14:57:53 +0000] [49029] [INFO] Shutting down: Master
+[2025-08-27 14:57:55 +0000] [55300] [INFO] Starting gunicorn 23.0.0
+[2025-08-27 14:57:55 +0000] [55300] [INFO] Listening at: http://127.0.0.1:8001 (55300)
+[2025-08-27 14:57:55 +0000] [55300] [INFO] Using worker: sync
+[2025-08-27 14:57:55 +0000] [55326] [INFO] Booting worker with pid: 55326
+[2025-08-27 14:57:55 +0000] [55327] [INFO] Booting worker with pid: 55327
+[2025-08-27 14:57:55 +0000] [55328] [INFO] Booting worker with pid: 55328
+[2025-08-27 14:57:55 +0000] [55329] [INFO] Booting worker with pid: 55329
+[2025-08-27 14:57:55 +0000] [55330] [INFO] Booting worker with pid: 55330
+[2025-08-27 14:57:55 +0000] [55331] [INFO] Booting worker with pid: 55331
+[2025-08-27 14:57:55 +0000] [55332] [INFO] Booting worker with pid: 55332
+[2025-08-27 14:57:55 +0000] [55333] [INFO] Booting worker with pid: 55333
+[2025-08-27 14:57:55 +0000] [55334] [INFO] Booting worker with pid: 55334
+[2025-08-27 16:34:32 +0000] [55300] [INFO] Handling signal: term
+[2025-08-27 16:34:32 +0000] [55330] [INFO] Worker exiting (pid: 55330)
+[2025-08-27 16:34:32 +0000] [55328] [INFO] Worker exiting (pid: 55328)
+[2025-08-27 16:34:32 +0000] [55327] [INFO] Worker exiting (pid: 55327)
+[2025-08-27 16:34:32 +0000] [55334] [INFO] Worker exiting (pid: 55334)
+[2025-08-27 16:34:32 +0000] [55332] [INFO] Worker exiting (pid: 55332)
+[2025-08-27 16:34:32 +0000] [55331] [INFO] Worker exiting (pid: 55331)
+[2025-08-27 16:34:32 +0000] [55329] [INFO] Worker exiting (pid: 55329)
+[2025-08-27 16:34:32 +0000] [55333] [INFO] Worker exiting (pid: 55333)
+[2025-08-27 16:34:32 +0000] [55326] [INFO] Worker exiting (pid: 55326)
+[2025-08-27 16:34:35 +0000] [55300] [INFO] Shutting down: Master
+[2025-08-27 16:34:38 +0000] [57951] [INFO] Starting gunicorn 23.0.0
+[2025-08-27 16:34:38 +0000] [57951] [INFO] Listening at: http://127.0.0.1:8001 (57951)
+[2025-08-27 16:34:38 +0000] [57951] [INFO] Using worker: sync
+[2025-08-27 16:34:38 +0000] [57971] [INFO] Booting worker with pid: 57971
+[2025-08-27 16:34:38 +0000] [57972] [INFO] Booting worker with pid: 57972
+[2025-08-27 16:34:38 +0000] [57973] [INFO] Booting worker with pid: 57973
+[2025-08-27 16:34:38 +0000] [57974] [INFO] Booting worker with pid: 57974
+[2025-08-27 16:34:38 +0000] [57975] [INFO] Booting worker with pid: 57975
+[2025-08-27 16:34:38 +0000] [57976] [INFO] Booting worker with pid: 57976
+[2025-08-27 16:34:38 +0000] [57977] [INFO] Booting worker with pid: 57977
+[2025-08-27 16:34:38 +0000] [57978] [INFO] Booting worker with pid: 57978
+[2025-08-27 16:34:39 +0000] [57980] [INFO] Booting worker with pid: 57980
+[2025-09-01 04:12:31 +0000] [436] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 04:12:31 +0000] [436] [INFO] Listening at: http://127.0.0.1:8001 (436)
+[2025-09-01 04:12:31 +0000] [436] [INFO] Using worker: sync
+[2025-09-01 04:12:31 +0000] [868] [INFO] Booting worker with pid: 868
+[2025-09-01 04:12:31 +0000] [873] [INFO] Booting worker with pid: 873
+[2025-09-01 04:12:31 +0000] [876] [INFO] Booting worker with pid: 876
+[2025-09-01 04:12:31 +0000] [879] [INFO] Booting worker with pid: 879
+[2025-09-01 04:12:31 +0000] [886] [INFO] Booting worker with pid: 886
+[2025-09-01 04:12:31 +0000] [892] [INFO] Booting worker with pid: 892
+[2025-09-01 04:12:31 +0000] [894] [INFO] Booting worker with pid: 894
+[2025-09-01 04:12:31 +0000] [897] [INFO] Booting worker with pid: 897
+[2025-09-01 04:12:31 +0000] [898] [INFO] Booting worker with pid: 898
+[2025-09-14 06:09:13 +0000] [441] [INFO] Starting gunicorn 23.0.0
+[2025-09-14 06:09:13 +0000] [441] [INFO] Listening at: http://127.0.0.1:8001 (441)
+[2025-09-14 06:09:13 +0000] [441] [INFO] Using worker: sync
+[2025-09-14 06:09:13 +0000] [743] [INFO] Booting worker with pid: 743
+[2025-09-14 06:09:14 +0000] [747] [INFO] Booting worker with pid: 747
+[2025-09-14 06:09:14 +0000] [749] [INFO] Booting worker with pid: 749
+[2025-09-14 06:09:14 +0000] [750] [INFO] Booting worker with pid: 750
+[2025-09-14 06:09:14 +0000] [753] [INFO] Booting worker with pid: 753
+[2025-09-14 06:09:14 +0000] [755] [INFO] Booting worker with pid: 755
+[2025-09-14 06:09:14 +0000] [757] [INFO] Booting worker with pid: 757
+[2025-09-14 06:09:14 +0000] [759] [INFO] Booting worker with pid: 759
+[2025-09-14 06:09:14 +0000] [760] [INFO] Booting worker with pid: 760
+[2025-09-30 06:16:30 +0000] [427] [INFO] Starting gunicorn 23.0.0
+[2025-09-30 06:16:30 +0000] [427] [INFO] Listening at: http://127.0.0.1:8001 (427)
+[2025-09-30 06:16:30 +0000] [427] [INFO] Using worker: sync
+[2025-09-30 06:16:30 +0000] [832] [INFO] Booting worker with pid: 832
+[2025-09-30 06:16:30 +0000] [834] [INFO] Booting worker with pid: 834
+[2025-09-30 06:16:30 +0000] [836] [INFO] Booting worker with pid: 836
+[2025-09-30 06:16:30 +0000] [841] [INFO] Booting worker with pid: 841
+[2025-09-30 06:16:30 +0000] [842] [INFO] Booting worker with pid: 842
+[2025-09-30 06:16:30 +0000] [844] [INFO] Booting worker with pid: 844
+[2025-09-30 06:16:30 +0000] [846] [INFO] Booting worker with pid: 846
+[2025-09-30 06:16:30 +0000] [847] [INFO] Booting worker with pid: 847
+[2025-09-30 06:16:30 +0000] [848] [INFO] Booting worker with pid: 848
+[2025-10-01 05:54:19 +0000] [539] [INFO] Starting gunicorn 23.0.0
+[2025-10-01 05:54:19 +0000] [539] [INFO] Listening at: http://127.0.0.1:8001 (539)
+[2025-10-01 05:54:19 +0000] [539] [INFO] Using worker: sync
+[2025-10-01 05:54:19 +0000] [892] [INFO] Booting worker with pid: 892
+[2025-10-01 05:54:19 +0000] [893] [INFO] Booting worker with pid: 893
+[2025-10-01 05:54:19 +0000] [896] [INFO] Booting worker with pid: 896
+[2025-10-01 05:54:19 +0000] [900] [INFO] Booting worker with pid: 900
+[2025-10-01 05:54:19 +0000] [903] [INFO] Booting worker with pid: 903
+[2025-10-01 05:54:19 +0000] [905] [INFO] Booting worker with pid: 905
+[2025-10-01 05:54:19 +0000] [907] [INFO] Booting worker with pid: 907
+[2025-10-01 05:54:19 +0000] [908] [INFO] Booting worker with pid: 908
+[2025-10-01 05:54:19 +0000] [909] [INFO] Booting worker with pid: 909
+[2025-10-03 07:34:03 +0000] [422] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 07:34:03 +0000] [422] [INFO] Listening at: http://127.0.0.1:8001 (422)
+[2025-10-03 07:34:03 +0000] [422] [INFO] Using worker: sync
+[2025-10-03 07:34:03 +0000] [835] [INFO] Booting worker with pid: 835
+[2025-10-03 07:34:03 +0000] [836] [INFO] Booting worker with pid: 836
+[2025-10-03 07:34:03 +0000] [837] [INFO] Booting worker with pid: 837
+[2025-10-03 07:34:03 +0000] [838] [INFO] Booting worker with pid: 838
+[2025-10-03 07:34:03 +0000] [840] [INFO] Booting worker with pid: 840
+[2025-10-03 07:34:03 +0000] [842] [INFO] Booting worker with pid: 842
+[2025-10-03 07:34:03 +0000] [844] [INFO] Booting worker with pid: 844
+[2025-10-03 07:34:03 +0000] [848] [INFO] Booting worker with pid: 848
+[2025-10-03 07:34:04 +0000] [850] [INFO] Booting worker with pid: 850
+[2025-10-03 08:38:18 +0000] [422] [INFO] Handling signal: term
+[2025-10-03 08:38:19 +0000] [844] [INFO] Worker exiting (pid: 844)
+[2025-10-03 08:38:19 +0000] [840] [INFO] Worker exiting (pid: 840)
+[2025-10-03 08:38:19 +0000] [836] [INFO] Worker exiting (pid: 836)
+[2025-10-03 08:38:19 +0000] [850] [INFO] Worker exiting (pid: 850)
+[2025-10-03 08:38:19 +0000] [848] [INFO] Worker exiting (pid: 848)
+[2025-10-03 08:38:19 +0000] [837] [INFO] Worker exiting (pid: 837)
+[2025-10-03 08:38:19 +0000] [835] [INFO] Worker exiting (pid: 835)
+[2025-10-03 08:38:19 +0000] [838] [INFO] Worker exiting (pid: 838)
+[2025-10-03 08:38:20 +0000] [842] [INFO] Worker exiting (pid: 842)
+[2025-10-03 08:38:26 +0000] [422] [INFO] Shutting down: Master
+[2025-10-03 08:38:32 +0000] [3368] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 08:38:32 +0000] [3368] [INFO] Listening at: http://127.0.0.1:8001 (3368)
+[2025-10-03 08:38:32 +0000] [3368] [INFO] Using worker: sync
+[2025-10-03 08:38:32 +0000] [3381] [INFO] Booting worker with pid: 3381
+[2025-10-03 08:38:32 +0000] [3382] [INFO] Booting worker with pid: 3382
+[2025-10-03 08:38:32 +0000] [3383] [INFO] Booting worker with pid: 3383
+[2025-10-03 08:38:32 +0000] [3384] [INFO] Booting worker with pid: 3384
+[2025-10-03 08:38:33 +0000] [3385] [INFO] Booting worker with pid: 3385
+[2025-10-03 08:38:33 +0000] [3386] [INFO] Booting worker with pid: 3386
+[2025-10-03 08:38:33 +0000] [3387] [INFO] Booting worker with pid: 3387
+[2025-10-03 08:38:33 +0000] [3388] [INFO] Booting worker with pid: 3388
+[2025-10-03 08:38:33 +0000] [3389] [INFO] Booting worker with pid: 3389
+[2025-10-03 09:39:57 +0000] [3368] [INFO] Handling signal: term
+[2025-10-03 09:39:57 +0000] [3382] [INFO] Worker exiting (pid: 3382)
+[2025-10-03 09:39:57 +0000] [3381] [INFO] Worker exiting (pid: 3381)
+[2025-10-03 09:39:57 +0000] [3385] [INFO] Worker exiting (pid: 3385)
+[2025-10-03 09:39:57 +0000] [3386] [INFO] Worker exiting (pid: 3386)
+[2025-10-03 09:39:57 +0000] [3387] [INFO] Worker exiting (pid: 3387)
+[2025-10-03 09:39:57 +0000] [3388] [INFO] Worker exiting (pid: 3388)
+[2025-10-03 09:39:57 +0000] [3389] [INFO] Worker exiting (pid: 3389)
+[2025-10-03 09:39:57 +0000] [3384] [INFO] Worker exiting (pid: 3384)
+[2025-10-03 09:39:57 +0000] [3383] [INFO] Worker exiting (pid: 3383)
+[2025-10-03 09:39:58 +0000] [3368] [INFO] Shutting down: Master
+[2025-10-03 09:39:59 +0000] [5466] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 09:39:59 +0000] [5466] [INFO] Listening at: http://127.0.0.1:8001 (5466)
+[2025-10-03 09:39:59 +0000] [5466] [INFO] Using worker: sync
+[2025-10-03 09:39:59 +0000] [5475] [INFO] Booting worker with pid: 5475
+[2025-10-03 09:39:59 +0000] [5476] [INFO] Booting worker with pid: 5476
+[2025-10-03 09:39:59 +0000] [5483] [INFO] Booting worker with pid: 5483
+[2025-10-03 09:39:59 +0000] [5484] [INFO] Booting worker with pid: 5484
+[2025-10-03 09:39:59 +0000] [5485] [INFO] Booting worker with pid: 5485
+[2025-10-03 09:39:59 +0000] [5486] [INFO] Booting worker with pid: 5486
+[2025-10-03 09:39:59 +0000] [5487] [INFO] Booting worker with pid: 5487
+[2025-10-03 09:39:59 +0000] [5488] [INFO] Booting worker with pid: 5488
+[2025-10-03 09:39:59 +0000] [5489] [INFO] Booting worker with pid: 5489
+[2025-10-03 09:43:49 +0000] [5466] [INFO] Handling signal: term
+[2025-10-03 09:43:49 +0000] [5484] [INFO] Worker exiting (pid: 5484)
+[2025-10-03 09:43:49 +0000] [5483] [INFO] Worker exiting (pid: 5483)
+[2025-10-03 09:43:49 +0000] [5476] [INFO] Worker exiting (pid: 5476)
+[2025-10-03 09:43:49 +0000] [5475] [INFO] Worker exiting (pid: 5475)
+[2025-10-03 09:43:49 +0000] [5486] [INFO] Worker exiting (pid: 5486)
+[2025-10-03 09:43:49 +0000] [5485] [INFO] Worker exiting (pid: 5485)
+[2025-10-03 09:43:49 +0000] [5488] [INFO] Worker exiting (pid: 5488)
+[2025-10-03 09:43:49 +0000] [5487] [INFO] Worker exiting (pid: 5487)
+[2025-10-03 09:43:49 +0000] [5489] [INFO] Worker exiting (pid: 5489)
+[2025-10-03 09:43:50 +0000] [5466] [INFO] Shutting down: Master
+[2025-10-03 09:43:51 +0000] [5925] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 09:43:51 +0000] [5925] [INFO] Listening at: http://127.0.0.1:8001 (5925)
+[2025-10-03 09:43:51 +0000] [5925] [INFO] Using worker: sync
+[2025-10-03 09:43:51 +0000] [5936] [INFO] Booting worker with pid: 5936
+[2025-10-03 09:43:51 +0000] [5937] [INFO] Booting worker with pid: 5937
+[2025-10-03 09:43:51 +0000] [5938] [INFO] Booting worker with pid: 5938
+[2025-10-03 09:43:51 +0000] [5939] [INFO] Booting worker with pid: 5939
+[2025-10-03 09:43:51 +0000] [5943] [INFO] Booting worker with pid: 5943
+[2025-10-03 09:43:51 +0000] [5944] [INFO] Booting worker with pid: 5944
+[2025-10-03 09:43:51 +0000] [5945] [INFO] Booting worker with pid: 5945
+[2025-10-03 09:43:51 +0000] [5946] [INFO] Booting worker with pid: 5946
+[2025-10-03 09:43:51 +0000] [5947] [INFO] Booting worker with pid: 5947
+[2025-10-03 09:45:26 +0000] [5925] [INFO] Handling signal: term
+[2025-10-03 09:45:26 +0000] [5936] [INFO] Worker exiting (pid: 5936)
+[2025-10-03 09:45:26 +0000] [5937] [INFO] Worker exiting (pid: 5937)
+[2025-10-03 09:45:26 +0000] [5938] [INFO] Worker exiting (pid: 5938)
+[2025-10-03 09:45:26 +0000] [5939] [INFO] Worker exiting (pid: 5939)
+[2025-10-03 09:45:26 +0000] [5943] [INFO] Worker exiting (pid: 5943)
+[2025-10-03 09:45:26 +0000] [5944] [INFO] Worker exiting (pid: 5944)
+[2025-10-03 09:45:26 +0000] [5945] [INFO] Worker exiting (pid: 5945)
+[2025-10-03 09:45:26 +0000] [5946] [INFO] Worker exiting (pid: 5946)
+[2025-10-03 09:45:26 +0000] [5947] [INFO] Worker exiting (pid: 5947)
+[2025-10-03 09:45:26 +0000] [5925] [INFO] Shutting down: Master
+[2025-10-03 09:45:28 +0000] [6164] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 09:45:28 +0000] [6164] [INFO] Listening at: http://127.0.0.1:8001 (6164)
+[2025-10-03 09:45:28 +0000] [6164] [INFO] Using worker: sync
+[2025-10-03 09:45:28 +0000] [6172] [INFO] Booting worker with pid: 6172
+[2025-10-03 09:45:28 +0000] [6173] [INFO] Booting worker with pid: 6173
+[2025-10-03 09:45:28 +0000] [6174] [INFO] Booting worker with pid: 6174
+[2025-10-03 09:45:28 +0000] [6175] [INFO] Booting worker with pid: 6175
+[2025-10-03 09:45:28 +0000] [6176] [INFO] Booting worker with pid: 6176
+[2025-10-03 09:45:28 +0000] [6177] [INFO] Booting worker with pid: 6177
+[2025-10-03 09:45:28 +0000] [6178] [INFO] Booting worker with pid: 6178
+[2025-10-03 09:45:28 +0000] [6179] [INFO] Booting worker with pid: 6179
+[2025-10-03 09:45:28 +0000] [6180] [INFO] Booting worker with pid: 6180
+[2025-10-03 09:49:50 +0000] [6164] [INFO] Handling signal: term
+[2025-10-03 09:49:50 +0000] [6172] [INFO] Worker exiting (pid: 6172)
+[2025-10-03 09:49:50 +0000] [6173] [INFO] Worker exiting (pid: 6173)
+[2025-10-03 09:49:50 +0000] [6177] [INFO] Worker exiting (pid: 6177)
+[2025-10-03 09:49:50 +0000] [6178] [INFO] Worker exiting (pid: 6178)
+[2025-10-03 09:49:50 +0000] [6174] [INFO] Worker exiting (pid: 6174)
+[2025-10-03 09:49:50 +0000] [6175] [INFO] Worker exiting (pid: 6175)
+[2025-10-03 09:49:50 +0000] [6180] [INFO] Worker exiting (pid: 6180)
+[2025-10-03 09:49:50 +0000] [6179] [INFO] Worker exiting (pid: 6179)
+[2025-10-03 09:49:50 +0000] [6176] [INFO] Worker exiting (pid: 6176)
+[2025-10-03 09:49:50 +0000] [6164] [INFO] Shutting down: Master
+[2025-10-03 09:49:52 +0000] [6407] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 09:49:52 +0000] [6407] [INFO] Listening at: http://127.0.0.1:8001 (6407)
+[2025-10-03 09:49:52 +0000] [6407] [INFO] Using worker: sync
+[2025-10-03 09:49:52 +0000] [6415] [INFO] Booting worker with pid: 6415
+[2025-10-03 09:49:52 +0000] [6416] [INFO] Booting worker with pid: 6416
+[2025-10-03 09:49:52 +0000] [6417] [INFO] Booting worker with pid: 6417
+[2025-10-03 09:49:52 +0000] [6418] [INFO] Booting worker with pid: 6418
+[2025-10-03 09:49:52 +0000] [6419] [INFO] Booting worker with pid: 6419
+[2025-10-03 09:49:52 +0000] [6420] [INFO] Booting worker with pid: 6420
+[2025-10-03 09:49:52 +0000] [6424] [INFO] Booting worker with pid: 6424
+[2025-10-03 09:49:52 +0000] [6425] [INFO] Booting worker with pid: 6425
+[2025-10-03 09:49:53 +0000] [6426] [INFO] Booting worker with pid: 6426
+[2025-10-03 10:08:11 +0000] [6407] [INFO] Handling signal: term
+[2025-10-03 10:08:11 +0000] [6420] [INFO] Worker exiting (pid: 6420)
+[2025-10-03 10:08:11 +0000] [6426] [INFO] Worker exiting (pid: 6426)
+[2025-10-03 10:08:11 +0000] [6416] [INFO] Worker exiting (pid: 6416)
+[2025-10-03 10:08:11 +0000] [6424] [INFO] Worker exiting (pid: 6424)
+[2025-10-03 10:08:11 +0000] [6415] [INFO] Worker exiting (pid: 6415)
+[2025-10-03 10:08:11 +0000] [6417] [INFO] Worker exiting (pid: 6417)
+[2025-10-03 10:08:11 +0000] [6418] [INFO] Worker exiting (pid: 6418)
+[2025-10-03 10:08:11 +0000] [6419] [INFO] Worker exiting (pid: 6419)
+[2025-10-03 10:08:11 +0000] [6425] [INFO] Worker exiting (pid: 6425)
+[2025-10-03 10:08:11 +0000] [6407] [INFO] Shutting down: Master
+[2025-10-03 10:08:13 +0000] [7362] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 10:08:13 +0000] [7362] [INFO] Listening at: http://127.0.0.1:8001 (7362)
+[2025-10-03 10:08:13 +0000] [7362] [INFO] Using worker: sync
+[2025-10-03 10:08:13 +0000] [7381] [INFO] Booting worker with pid: 7381
+[2025-10-03 10:08:13 +0000] [7383] [INFO] Booting worker with pid: 7383
+[2025-10-03 10:08:13 +0000] [7384] [INFO] Booting worker with pid: 7384
+[2025-10-03 10:08:13 +0000] [7387] [INFO] Booting worker with pid: 7387
+[2025-10-03 10:08:13 +0000] [7388] [INFO] Booting worker with pid: 7388
+[2025-10-03 10:08:13 +0000] [7389] [INFO] Booting worker with pid: 7389
+[2025-10-03 10:08:13 +0000] [7390] [INFO] Booting worker with pid: 7390
+[2025-10-03 10:08:14 +0000] [7391] [INFO] Booting worker with pid: 7391
+[2025-10-03 10:08:14 +0000] [7392] [INFO] Booting worker with pid: 7392
+[2025-10-03 12:33:23 +0000] [7362] [INFO] Handling signal: term
+[2025-10-03 12:33:24 +0000] [7389] [INFO] Worker exiting (pid: 7389)
+[2025-10-03 12:33:24 +0000] [7387] [INFO] Worker exiting (pid: 7387)
+[2025-10-03 12:33:24 +0000] [7391] [INFO] Worker exiting (pid: 7391)
+[2025-10-03 12:33:25 +0000] [7390] [INFO] Worker exiting (pid: 7390)
+[2025-10-03 12:33:24 +0000] [7388] [INFO] Worker exiting (pid: 7388)
+[2025-10-03 12:33:24 +0000] [7381] [INFO] Worker exiting (pid: 7381)
+[2025-10-03 12:33:24 +0000] [7392] [INFO] Worker exiting (pid: 7392)
+[2025-10-03 12:33:26 +0000] [7384] [INFO] Worker exiting (pid: 7384)
+[2025-10-03 12:33:26 +0000] [7383] [INFO] Worker exiting (pid: 7383)
+[2025-10-03 12:33:54 +0000] [7362] [INFO] Shutting down: Master
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7384) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7390) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7383) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7391) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7392) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7389) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7387) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7388) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:33:54 +0000] [7362] [ERROR] Worker (pid:7381) was sent SIGKILL! Perhaps out of memory?
+[2025-10-03 12:34:14 +0000] [13995] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 12:34:14 +0000] [13995] [INFO] Listening at: http://127.0.0.1:8001 (13995)
+[2025-10-03 12:34:14 +0000] [13995] [INFO] Using worker: sync
+[2025-10-03 12:34:14 +0000] [14051] [INFO] Booting worker with pid: 14051
+[2025-10-03 12:34:14 +0000] [14052] [INFO] Booting worker with pid: 14052
+[2025-10-03 12:34:14 +0000] [14053] [INFO] Booting worker with pid: 14053
+[2025-10-03 12:34:14 +0000] [14054] [INFO] Booting worker with pid: 14054
+[2025-10-03 12:34:15 +0000] [14055] [INFO] Booting worker with pid: 14055
+[2025-10-03 12:34:15 +0000] [14056] [INFO] Booting worker with pid: 14056
+[2025-10-03 12:34:15 +0000] [14057] [INFO] Booting worker with pid: 14057
+[2025-10-03 12:34:16 +0000] [14058] [INFO] Booting worker with pid: 14058
+[2025-10-03 12:34:17 +0000] [14059] [INFO] Booting worker with pid: 14059

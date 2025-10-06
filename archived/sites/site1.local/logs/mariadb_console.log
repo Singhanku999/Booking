@@ -1,0 +1,8 @@
+_HiStOrY_V2_
+select\040name\040from\040tabDocType\040where\040name="Payment\040Gateway";
+SELECT\040name,\040module\040FROM\040tabDocType\040WHERE\040name='Payment\040Gateway';
+DELETE\040FROM\040tabDocType\040WHERE\040name='Payment\040Gateway';
+exit;
+DELETE\040FROM\040`tabInstalled\040App`\040WHERE\040`app_name`\040=\040'tally_bridge';
+SHOW\040DATABASES;
+USE\040site1_local;

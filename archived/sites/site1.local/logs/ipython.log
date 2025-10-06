@@ -1,0 +1,45 @@
+2025-08-20 06:24:08,823 INFO ipython === bench console session ===
+2025-08-20 06:24:08,824 INFO ipython frappe.get_all("Module Def", filters={"module_name": ["in", ["Healthcare", "Education"]]})
+2025-08-20 06:24:08,824 INFO ipython === session end ===
+2025-08-20 06:28:13,569 INFO ipython === bench console session ===
+2025-08-20 06:28:13,569 INFO ipython frappe.get_all("Domain Settings", fields=["*"])
+2025-08-20 06:28:13,569 INFO ipython frappe.get_all("Domain", fields=["name"])
+2025-08-20 06:28:13,569 INFO ipython === session end ===
+2025-08-20 06:38:14,516 INFO ipython === bench console session ===
+2025-08-20 06:38:14,517 INFO ipython import frappe
+2025-08-20 06:38:14,517 INFO ipython # Set active domains
+2025-08-20 06:38:14,517 INFO ipython frappe.db.set_value("Domain Settings", None, "active_domains", ["Healthcare", "Education"])
+2025-08-20 06:38:14,517 INFO ipython frappe.db.commit()
+2025-08-20 06:38:14,517 INFO ipython === session end ===
+2025-08-20 07:07:14,207 INFO ipython === bench console session ===
+2025-08-20 07:07:14,207 INFO ipython import frappe
+2025-08-20 07:07:14,207 INFO ipython domains = frappe.get_all("Domain", fields=["name"])
+2025-08-20 07:07:14,208 INFO ipython print(domains)
+2025-08-20 07:07:14,208 INFO ipython === session end ===
+2025-08-20 07:07:44,046 INFO ipython === bench console session ===
+2025-08-20 07:07:44,046 INFO ipython import frappe
+2025-08-20 07:07:44,046 INFO ipython frappe.db.set_single_value("Domain Settings", "active_domains", "\n".join(["Healthcare"]))
+2025-08-20 07:07:44,046 INFO ipython frappe.db.commit()
+2025-08-20 07:07:44,046 INFO ipython === session end ===
+2025-08-20 07:10:37,342 INFO ipython === bench console session ===
+2025-08-20 07:10:37,342 INFO ipython frappe.db.set_single_value("Domain Settings", "active_domains", "Healthcare")
+2025-08-20 07:10:37,342 INFO ipython frappe.db.commit()
+2025-08-20 07:10:37,342 INFO ipython === session end ===
+2025-08-20 07:13:50,493 INFO ipython === bench console session ===
+2025-08-20 07:13:50,493 INFO ipython modules = frappe.get_all("Module Def", fields=["name"])
+2025-08-20 07:13:50,494 INFO ipython print(modules)
+2025-08-20 07:13:50,494 INFO ipython === session end ===
+2025-08-22 12:15:43,393 INFO ipython === bench console session ===
+2025-08-22 12:15:43,396 INFO ipython result = get_tally_company_list()
+2025-08-22 12:15:43,396 INFO ipython from Erpnext.Tally import get_tally_company_list
+2025-08-22 12:15:43,396 INFO ipython from Tally.py import get_tally_company_list
+2025-08-22 12:15:43,396 INFO ipython === session end ===
+2025-08-27 06:48:19,586 INFO ipython === bench console session ===
+2025-08-27 06:48:19,588 INFO ipython fields = frappe.get_all("DocField", filters={"options": "Payment Gateway"}, fields=["parent", "fieldname"])
+2025-08-27 06:48:19,589 INFO ipython print(fields)
+2025-08-27 06:48:19,589 INFO ipython === session end ===
+2025-08-27 06:52:32,061 INFO ipython === bench console session ===
+2025-08-27 06:52:32,062 INFO ipython field = frappe.get_doc("DocField", {"parent":"Payment Gateway Account", "fieldname":"payment_gateway"})
+2025-08-27 06:52:32,062 INFO ipython field.options = "Data"
+2025-08-27 06:52:32,062 INFO ipython field.save(ignore_permissions=True)
+2025-08-27 06:52:32,062 INFO ipython === session end ===

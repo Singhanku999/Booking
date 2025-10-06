@@ -1,0 +1,6 @@
+[Unit]
+After=network.target
+Wants=frappe-bench-new-frappe-default-worker@1.service frappe-bench-new-frappe-short-worker@1.service frappe-bench-new-frappe-long-worker@1.service
+
+[Install]
+WantedBy=multi-user.target

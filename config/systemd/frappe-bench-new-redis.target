@@ -1,0 +1,6 @@
+[Unit]
+After=network.target
+Wants=frappe-bench-new-redis-cache.service frappe-bench-new-redis-queue.service
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,12 @@
+[Unit]
+Description="frappe-bench-new-frappe-short-worker %I"
+PartOf=frappe-bench-new-workers.target
+
+[Service]
+User=skylabs
+Group=skylabs
+Restart=always
+ExecStart=/home/skylabs/.local/bin/bench worker --queue short
+StandardOutput=file:/home/skylabs/frappe-bench-new/logs/worker.log
+StandardError=file:/home/skylabs/frappe-bench-new/logs/worker.error.log
+WorkingDirectory=/home/skylabs/frappe-bench-new

@@ -1,0 +1,1085 @@
+2025-08-19 06:01:31,226 DEBUG cd frappe-bench-new && python3 -m venv env
+2025-08-19 06:01:35,281 DEBUG cd frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-19 06:01:37,534 DEBUG cd frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet wheel
+2025-08-19 06:01:40,260 LOG Getting frappe
+2025-08-19 06:01:40,261 DEBUG cd frappe-bench-new/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-08-19 06:01:45,912 LOG Installing frappe
+2025-08-19 06:01:45,913 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/frappe 
+2025-08-19 06:02:33,556 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files
+2025-08-19 06:03:06,791 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe:
+2025-08-19 06:03:07,010 WARNING cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe: executed with exit code 2
+2025-08-19 06:03:07,011 WARNING restarting supervisor group `frappe:` failed. Use `bench restart` to retry.
+2025-08-19 06:03:07,011 DEBUG cd frappe-bench-new && bench build
+2025-08-19 06:03:07,247 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 06:03:38,945 LOG setting up backups
+2025-08-19 06:03:39,339 LOG backups were set up
+2025-08-19 06:03:39,342 INFO Bench frappe-bench-new initialized
+2025-08-19 06:04:21,592 INFO /home/skylabs/.local/bin/bench new-site site1.localhost
+2025-08-19 06:06:00,779 INFO /home/skylabs/.local/bin/bench get-app erpnext --branch version-15
+2025-08-19 06:06:02,595 LOG Getting erpnext
+2025-08-19 06:06:02,595 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-08-19 06:06:07,443 LOG Installing erpnext
+2025-08-19 06:06:07,443 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/erpnext 
+2025-08-19 06:06:13,290 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && yarn install --check-files
+2025-08-19 06:06:13,761 DEBUG bench build --app erpnext
+2025-08-19 06:06:13,880 INFO /home/skylabs/.local/bin/bench build --app erpnext
+2025-08-19 06:06:17,626 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe:
+2025-08-19 06:06:17,839 WARNING cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe: executed with exit code 2
+2025-08-19 06:06:17,839 WARNING restarting supervisor group `frappe:` failed. Use `bench restart` to retry.
+2025-08-19 06:06:26,240 INFO /home/skylabs/.local/bin/bench --site site1.localhost install-app erpnext
+2025-08-19 06:07:57,705 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:07:58,097 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 06:07:58,135 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 06:07:58,200 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:07:58,289 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 06:09:23,430 INFO /home/skylabs/.local/bin/bench set-config -g host_name 172.17.49.50
+2025-08-19 06:10:59,633 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:11:00,027 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 06:11:00,038 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:11:00,065 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 06:11:00,066 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 06:11:36,184 INFO /home/skylabs/.local/bin/bench restart
+2025-08-19 06:11:37,159 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe:
+2025-08-19 06:11:37,521 WARNING cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe: executed with exit code 2
+2025-08-19 06:11:37,521 WARNING /home/skylabs/.local/bin/bench restart executed with exit code 1
+2025-08-19 06:12:14,240 INFO /home/skylabs/.local/bin/bench setup supervisor
+2025-08-19 06:12:14,438 LOG Updated supervisord.conf: 'chmod' changed from '0700                       ; sockef file mode (default 0700)' to '0760'
+2025-08-19 06:12:14,438 LOG Updated supervisord.conf: 'chown' changed from '' to 'skylabs:skylabs'
+2025-08-19 06:12:51,946 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:12:51,948 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:12:51,964 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:13:03,871 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:13:03,886 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:13:04,023 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:13:09,183 INFO /home/skylabs/.local/bin/bench restart
+2025-08-19 06:13:09,548 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-19 06:13:11,145 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-19 06:13:11,610 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:13:11,621 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:13:11,625 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:13:16,901 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:16:03,765 INFO /home/skylabs/.local/bin/bench restart
+2025-08-19 06:16:04,099 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-19 06:16:05,684 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-19 06:16:07,133 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:16:07,175 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:16:07,176 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:17:36,342 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:18:12,149 INFO /home/skylabs/.local/bin/bench clear-cache
+2025-08-19 06:18:44,008 INFO /home/skylabs/.local/bin/bench --site site1.localhost clear-cache
+2025-08-19 06:19:03,163 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:19:03,201 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:19:03,231 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:20:55,941 INFO /home/skylabs/.local/bin/bench resatrt
+2025-08-19 06:21:01,170 INFO /home/skylabs/.local/bin/bench restart
+2025-08-19 06:21:01,505 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-19 06:21:03,105 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-19 06:21:03,505 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:21:03,509 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:21:03,516 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:21:08,855 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:23:04,815 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:23:04,821 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:23:33,939 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:25:32,054 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:26:28,945 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:27:15,405 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:27:15,411 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:27:15,467 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:27:26,887 INFO /home/skylabs/.local/bin/bench clear-cache
+2025-08-19 06:27:42,190 INFO /home/skylabs/.local/bin/bench --site site1.localhost
+2025-08-19 06:27:59,110 INFO /home/skylabs/.local/bin/bench --site site1.locahost clear-cache
+2025-08-19 06:29:25,968 INFO /home/skylabs/.local/bin/bench new-site site1.local
+2025-08-19 06:30:49,869 INFO /home/skylabs/.local/bin/bench use site1.local
+2025-08-19 06:30:55,096 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:33:03,132 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:34:13,654 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:35:23,545 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 06:44:19,739 INFO /home/skylabs/.local/bin/bench stop
+2025-08-19 06:51:34,877 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:51:34,877 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:51:34,877 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:51:51,688 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 06:51:52,203 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 06:51:52,219 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 06:59:39,672 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:00:41,412 INFO /home/skylabs/.local/bin/bench setup redis
+2025-08-19 07:00:55,489 INFO /home/skylabs/.local/bin/bench setup socketio
+2025-08-19 07:01:05,726 INFO /home/skylabs/.local/bin/bench setup supervisor
+2025-08-19 07:01:06,129 LOG Updated supervisord.conf: 'chmod' changed from '0700                       ; sockef file mode (default 0700)' to '0760'
+2025-08-19 07:01:06,129 LOG Updated supervisord.conf: 'chown' changed from '' to 'skylabs:skylabs'
+2025-08-19 07:01:18,784 INFO /home/skylabs/.local/bin/bench setup systemd
+2025-08-19 07:01:33,193 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:06:54,669 INFO /home/skylabs/.local/bin/bench setup redis
+2025-08-19 07:09:11,891 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 07:09:11,891 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 07:09:12,969 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:09:52,537 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:09:52,538 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 07:09:53,271 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 07:10:28,952 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:11:26,955 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 07:11:26,955 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 07:11:26,955 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:12:05,126 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:18:02,846 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:20:27,935 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:23:24,147 INFO /home/skylabs/.local/bin/bench setup redis
+2025-08-19 07:23:40,789 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:26:59,449 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:26:59,854 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 07:26:59,857 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 07:26:59,925 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:26:59,936 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 07:28:25,419 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:28:25,833 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 07:28:25,848 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:28:25,952 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 07:28:25,970 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 07:30:12,048 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:30:12,441 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:30:12,458 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 07:30:12,465 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 07:30:12,540 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 07:31:06,361 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:31:06,691 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 07:31:06,703 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:31:06,719 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 07:31:06,768 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 07:45:14,346 INFO /home/skylabs/.local/bin/bench restart
+2025-08-19 07:45:18,800 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-19 07:45:24,970 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-19 07:45:29,888 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:45:29,900 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 07:45:29,901 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 07:46:59,423 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 07:46:59,825 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 07:46:59,855 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 07:46:59,941 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 07:46:59,953 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 09:22:40,611 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 09:22:41,221 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 09:22:41,253 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 09:22:41,295 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 09:22:41,388 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 09:23:22,663 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 09:23:23,090 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 09:23:23,124 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 09:23:23,135 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 09:23:23,174 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 09:26:00,894 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 09:26:02,967 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 09:26:02,982 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 09:26:25,937 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 09:26:25,999 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 09:27:32,376 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 09:27:32,701 INFO /home/skylabs/.local/bin/bench worker
+2025-08-19 09:27:32,717 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 09:27:32,730 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 09:27:32,773 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 09:32:31,344 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 09:33:28,305 INFO /home/skylabs/.local/bin/bench setup requirements
+2025-08-19 09:33:28,310 DEBUG /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-19 09:33:30,031 LOG Installing frappe
+2025-08-19 09:33:30,032 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/frappe 
+2025-08-19 09:33:35,039 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files
+2025-08-19 09:33:39,645 LOG Installing erpnext
+2025-08-19 09:33:39,645 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/erpnext 
+2025-08-19 09:33:41,377 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && yarn install --check-files
+2025-08-19 09:33:55,442 INFO /home/skylabs/.local/bin/bench setup node
+2025-08-19 09:33:55,452 WARNING /home/skylabs/.local/bin/bench setup node executed with exit code 2
+2025-08-19 09:36:16,818 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 09:37:00,601 INFO /home/skylabs/.local/bin/bench restart
+2025-08-19 09:37:01,478 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-19 09:37:03,968 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-19 09:37:05,910 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 09:37:05,926 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 09:37:05,930 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 09:37:11,657 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 09:38:54,931 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 09:39:35,309 INFO /home/skylabs/.local/bin/bench restart
+2025-08-19 09:39:35,651 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-19 09:39:38,243 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-19 09:39:39,684 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 09:39:39,728 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 09:39:39,730 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 09:39:59,022 INFO /home/skylabs/.local/bin/bench setup requirements
+2025-08-19 09:39:59,027 DEBUG /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-19 09:40:00,029 LOG Installing frappe
+2025-08-19 09:40:00,031 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/frappe 
+2025-08-19 09:40:02,827 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files
+2025-08-19 09:40:26,044 WARNING cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files executed with exit code 128
+2025-08-19 09:40:26,045 WARNING /home/skylabs/.local/bin/bench setup requirements executed with exit code 1
+2025-08-19 09:46:55,963 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 09:51:59,568 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 10:02:25,263 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-19 10:02:25,264 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-19 10:02:25,264 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-19 10:23:01,998 INFO /home/skylabs/.local/bin/bench site1.local
+2025-08-19 10:23:30,810 INFO /home/skylabs/.local/bin/bench use site1.local
+2025-08-19 10:23:35,044 INFO /home/skylabs/.local/bin/bench start
+2025-08-19 10:23:35,635 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-19 10:23:35,643 INFO /home/skylabs/.local/bin/bench watch
+2025-08-19 11:01:18,577 INFO /home/skylabs/.local/bin/bench setup requirement
+2025-08-19 11:01:18,593 WARNING /home/skylabs/.local/bin/bench setup requirement executed with exit code 2
+2025-08-19 11:01:26,603 INFO /home/skylabs/.local/bin/bench setup requirements
+2025-08-19 11:01:26,607 DEBUG /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-19 11:01:28,373 LOG Installing frappe
+2025-08-19 11:01:28,374 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/frappe 
+2025-08-19 11:01:32,796 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files
+2025-08-19 11:01:33,378 WARNING cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files executed with exit code 1
+2025-08-19 11:01:33,378 WARNING /home/skylabs/.local/bin/bench setup requirements executed with exit code 1
+2025-08-19 12:00:02,668 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-19 12:14:31,776 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 12:17:51,939 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 12:20:23,185 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 12:23:09,596 INFO /home/skylabs/.local/bin/bench build --verbose
+2025-08-19 12:29:56,801 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 12:30:49,464 INFO /home/skylabs/.local/bin/bench build
+2025-08-19 12:33:42,356 INFO /home/skylabs/.local/bin/bench init frappe-bench --frappe-branch version-14
+2025-08-19 12:33:42,448 DEBUG cd frappe-bench && python3 -m venv env
+2025-08-19 12:33:45,642 DEBUG cd frappe-bench && /home/skylabs/frappe-bench-new/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-19 12:33:47,143 DEBUG cd frappe-bench && /home/skylabs/frappe-bench-new/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-08-19 12:33:49,071 LOG Getting frappe
+2025-08-19 12:33:49,072 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-14 --depth 1 --origin upstream
+2025-08-19 12:33:53,139 LOG Installing frappe
+2025-08-19 12:33:53,141 DEBUG cd /home/skylabs/frappe-bench-new/frappe-bench && /home/skylabs/frappe-bench-new/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/frappe-bench/apps/frappe 
+2025-08-19 12:33:56,437 WARNING cd /home/skylabs/frappe-bench-new/frappe-bench && /home/skylabs/frappe-bench-new/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/frappe-bench/apps/frappe  executed with exit code 1
+2025-08-19 12:33:57,448 ERROR There was a problem while creating frappe-bench
+2025-08-19 12:35:05,788 WARNING /home/skylabs/.local/bin/bench init frappe-bench --frappe-branch version-14 executed with exit code 1
+2025-08-20 04:48:39,442 INFO /home/skylabs/.local/bin/bench use site1.localhost
+2025-08-20 04:48:45,261 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 04:48:45,674 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 04:48:45,697 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-20 04:48:45,759 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 04:48:45,764 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 04:49:43,266 INFO /home/skylabs/.local/bin/bench version
+2025-08-20 04:50:00,634 INFO /home/skylabs/.local/bin/bench get-app frappe_socketio
+2025-08-20 04:50:01,998 WARNING /home/skylabs/.local/bin/bench get-app frappe_socketio executed with exit code 1
+2025-08-20 04:52:19,041 INFO /home/skylabs/.local/bin/bench setup requirements --node
+2025-08-20 04:52:19,294 DEBUG cd ./apps/frappe && yarn install --check-files
+2025-08-20 04:52:20,112 WARNING cd ./apps/frappe && yarn install --check-files executed with exit code 1
+2025-08-20 04:52:20,112 WARNING /home/skylabs/.local/bin/bench setup requirements --node executed with exit code 1
+2025-08-20 04:56:15,575 INFO /home/skylabs/.local/bin/bench build
+2025-08-20 04:59:27,190 INFO /home/skylabs/.local/bin/bench build
+2025-08-20 05:00:55,047 INFO /home/skylabs/.local/bin/bench update --reset
+2025-08-20 05:01:04,668 LOG pulling frappe
+2025-08-20 05:01:04,668 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && git fetch --depth=1 --no-tags upstream version-15
+2025-08-20 05:01:05,968 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && git reset --hard upstream/version-15
+2025-08-20 05:01:09,359 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && git reflog expire --all
+2025-08-20 05:01:09,364 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && git gc --prune=all
+2025-08-20 05:01:09,902 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && find . -name "*.pyc" -delete
+2025-08-20 05:01:10,658 LOG pulling erpnext
+2025-08-20 05:01:10,658 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && git fetch --depth=1 --no-tags upstream version-15
+2025-08-20 05:01:12,300 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && git reset --hard upstream/version-15
+2025-08-20 05:01:16,375 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && git reflog expire --all
+2025-08-20 05:01:16,379 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && git gc --prune=all
+2025-08-20 05:01:16,951 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && find . -name "*.pyc" -delete
+2025-08-20 05:01:18,227 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-20 05:01:19,563 LOG Installing frappe
+2025-08-20 05:01:19,565 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/frappe 
+2025-08-20 05:01:26,542 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files
+2025-08-20 05:01:55,130 LOG Installing erpnext
+2025-08-20 05:01:55,130 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/erpnext 
+2025-08-20 05:01:57,138 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && yarn install --check-files
+2025-08-20 05:05:18,566 INFO /home/skylabs/.local/bin/bench setup requirements
+2025-08-20 05:05:18,571 DEBUG /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-20 05:05:19,262 LOG Installing frappe
+2025-08-20 05:05:19,264 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/frappe 
+2025-08-20 05:05:21,336 DEBUG cd /home/skylabs/frappe-bench-new/apps/frappe && yarn install --check-files
+2025-08-20 05:05:25,047 LOG Installing erpnext
+2025-08-20 05:05:25,048 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/erpnext 
+2025-08-20 05:05:26,749 DEBUG cd /home/skylabs/frappe-bench-new/apps/erpnext && yarn install --check-files
+2025-08-20 05:05:40,961 INFO /home/skylabs/.local/bin/bench setup socketio
+2025-08-20 05:05:52,778 INFO /home/skylabs/.local/bin/bench build
+2025-08-20 05:06:28,404 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 05:06:34,160 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 05:06:38,483 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 05:06:40,652 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 05:06:40,661 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:06:40,663 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 05:06:47,021 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:06:47,671 INFO /home/skylabs/.local/bin/bench serve --port 8001
+2025-08-20 05:06:47,680 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:06:47,681 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:06:47,720 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:07:48,562 INFO /home/skylabs/.local/bin/bench start --port 8002
+2025-08-20 05:07:48,574 WARNING /home/skylabs/.local/bin/bench start --port 8002 executed with exit code 2
+2025-08-20 05:09:01,243 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:09:01,526 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:09:01,531 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:09:01,537 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:09:01,540 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:13:09,869 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:13:10,157 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:13:10,163 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:13:10,165 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:13:10,170 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:15:13,232 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-20 05:15:32,180 INFO /home/skylabs/.local/bin/bench --site site1.local install-app erpnext
+2025-08-20 05:17:04,240 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:17:04,534 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:17:04,534 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:17:04,541 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:17:04,543 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:18:32,211 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:18:32,500 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:18:32,502 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:18:32,512 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:18:32,512 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:21:16,621 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8000
+2025-08-20 05:23:07,396 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:23:07,687 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:23:07,691 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:23:07,692 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:23:07,702 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:27:46,711 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:27:46,994 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:27:47,000 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:27:47,001 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:27:47,004 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:29:28,632 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 05:29:29,050 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 05:29:31,583 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 05:29:33,529 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:29:33,545 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 05:29:33,551 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 05:44:52,775 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:44:53,358 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:44:53,420 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:44:53,443 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:44:53,464 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:46:10,231 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:49:29,892 INFO /home/skylabs/.local/bin/bench --site site1.local install-app healthcare
+2025-08-20 05:51:22,696 INFO /home/skylabs/.local/bin/bench get-app education --branch version-14
+2025-08-20 05:51:23,386 LOG Getting education
+2025-08-20 05:51:23,386 DEBUG cd ./apps && git clone https://github.com/frappe/education.git --branch version-14 --depth 1 --origin upstream
+2025-08-20 05:51:24,471 WARNING cd ./apps && git clone https://github.com/frappe/education.git --branch version-14 --depth 1 --origin upstream executed with exit code 128
+2025-08-20 05:51:24,472 WARNING /home/skylabs/.local/bin/bench get-app education --branch version-14 executed with exit code 1
+2025-08-20 05:52:30,977 INFO /home/skylabs/.local/bin/bench get-app education
+2025-08-20 05:52:31,533 LOG Getting education
+2025-08-20 05:52:31,533 DEBUG cd ./apps && git clone https://github.com/frappe/education.git  --depth 1 --origin upstream
+2025-08-20 05:52:37,506 LOG Installing education
+2025-08-20 05:52:37,506 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/education 
+2025-08-20 05:52:43,376 DEBUG cd /home/skylabs/frappe-bench-new/apps/education && yarn install --check-files
+2025-08-20 05:53:13,852 DEBUG bench build --app education
+2025-08-20 05:53:13,970 INFO /home/skylabs/.local/bin/bench build --app education
+2025-08-20 05:53:33,468 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 05:53:37,371 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 05:53:41,041 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 05:53:41,049 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:53:41,061 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 05:54:06,963 INFO /home/skylabs/.local/bin/bench get-app education --branch version-14
+2025-08-20 05:55:31,151 INFO /home/skylabs/.local/bin/bench --site site1.local install-app education
+2025-08-20 05:56:04,741 INFO /home/skylabs/.local/bin/bench get-app healthcare
+2025-08-20 05:56:05,504 LOG Getting healthcare
+2025-08-20 05:56:05,505 DEBUG cd ./apps && git clone https://github.com/frappe/healthcare.git  --depth 1 --origin upstream
+2025-08-20 05:56:07,981 LOG Installing healthcare
+2025-08-20 05:56:07,981 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/healthcare 
+2025-08-20 05:56:10,112 DEBUG bench build --app healthcare
+2025-08-20 05:56:10,229 INFO /home/skylabs/.local/bin/bench build --app healthcare
+2025-08-20 05:56:12,462 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 05:56:14,870 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 05:56:17,656 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 05:56:17,661 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 05:56:17,663 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:56:46,702 INFO /home/skylabs/.local/bin/bench --site site1.local install-app healthcare
+2025-08-20 05:58:01,585 INFO /home/skylabs/.local/bin/bench get-app healthcare --branch version-14
+2025-08-20 05:58:05,582 INFO App moved from apps/healthcare to archived/apps/healthcare-2025-08-20
+2025-08-20 05:58:05,585 LOG Getting healthcare
+2025-08-20 05:58:05,585 DEBUG cd ./apps && git clone https://github.com/frappe/healthcare.git --branch version-14 --depth 1 --origin upstream
+2025-08-20 05:58:08,936 LOG Installing healthcare
+2025-08-20 05:58:08,936 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/healthcare 
+2025-08-20 05:58:16,732 DEBUG bench build --app healthcare
+2025-08-20 05:58:16,849 INFO /home/skylabs/.local/bin/bench build --app healthcare
+2025-08-20 05:58:18,968 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 05:58:21,501 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 05:58:22,856 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 05:58:22,874 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 05:58:22,874 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:58:34,142 INFO /home/skylabs/.local/bin/bench --site site1.local install-app healthcare
+2025-08-20 05:59:07,625 INFO /home/skylabs/.local/bin/bench start
+2025-08-20 05:59:07,995 INFO /home/skylabs/.local/bin/bench watch
+2025-08-20 05:59:07,998 INFO /home/skylabs/.local/bin/bench worker
+2025-08-20 05:59:08,045 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 05:59:08,052 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 05:59:54,412 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 06:00:04,118 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-20 06:01:52,424 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-20 06:02:15,541 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 06:03:15,465 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-20 06:03:20,266 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 06:03:20,617 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 06:03:22,264 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 06:03:22,892 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 06:03:22,896 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 06:03:22,898 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 06:03:32,536 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 06:05:47,692 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-20 06:06:50,187 INFO /home/skylabs/.local/bin/bench --site site1.local remove-app healthcare --force
+2025-08-20 06:06:50,192 WARNING /home/skylabs/.local/bin/bench --site site1.local remove-app healthcare --force executed with exit code 2
+2025-08-20 06:08:20,752 INFO /home/skylabs/.local/bin/bench --site site1.local remove-app healthcare --force
+2025-08-20 06:08:20,754 WARNING /home/skylabs/.local/bin/bench --site site1.local remove-app healthcare --force executed with exit code 2
+2025-08-20 06:08:36,985 INFO /home/skylabs/.local/bin/bench remove-app healthcare --site site1.local --force
+2025-08-20 06:08:36,991 WARNING /home/skylabs/.local/bin/bench remove-app healthcare --site site1.local --force executed with exit code 2
+2025-08-20 06:10:03,996 INFO /home/skylabs/.local/bin/bench --site site1.local uninstall-app healthcare --force
+2025-08-20 06:10:56,366 INFO /home/skylabs/.local/bin/bench remove-app healthcare
+2025-08-20 06:10:56,490 INFO /home/skylabs/.local/bin/bench --site all list-apps --format json
+2025-08-20 06:10:57,186 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-20 06:10:57,827 INFO /home/skylabs/.local/bin/bench --site site1.localhost list-apps
+2025-08-20 06:10:58,344 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip uninstall -y healthcare
+2025-08-20 06:10:59,061 INFO App moved from apps/healthcare to archived/apps/healthcare-2025-08-20_1
+2025-08-20 06:10:59,392 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 06:11:02,958 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 06:11:03,651 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 06:11:03,651 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 06:11:03,667 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 06:12:01,349 INFO /home/skylabs/.local/bin/bench --site site1.local uninstall-app Education --force
+2025-08-20 06:13:38,984 INFO /home/skylabs/.local/bin/bench get-app healthcare https://github.com/frappe/healthcare --branch version-15
+2025-08-20 06:13:38,991 LOG Getting healthcare
+2025-08-20 06:13:38,991 DEBUG cd ./apps && git clone https://github.com/frappe/healthcare --branch version-15 --depth 1 --origin upstream
+2025-08-20 06:13:40,383 LOG Installing healthcare
+2025-08-20 06:13:40,383 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/healthcare 
+2025-08-20 06:13:42,296 DEBUG bench build --app healthcare
+2025-08-20 06:13:42,417 INFO /home/skylabs/.local/bin/bench build --app healthcare
+2025-08-20 06:13:45,032 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 06:13:47,610 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 06:13:48,192 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 06:13:48,204 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 06:13:48,209 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 06:15:08,407 INFO /home/skylabs/.local/bin/bench get-app healthcare https://github.com/frappe/healthcare --branch version-15
+2025-08-20 06:15:10,619 INFO App moved from apps/healthcare to archived/apps/healthcare-2025-08-20_2
+2025-08-20 06:15:10,622 LOG Getting healthcare
+2025-08-20 06:15:10,622 DEBUG cd ./apps && git clone https://github.com/frappe/healthcare --branch version-15 --depth 1 --origin upstream
+2025-08-20 06:15:13,239 LOG Installing healthcare
+2025-08-20 06:15:13,239 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/healthcare 
+2025-08-20 06:15:14,905 DEBUG bench build --app healthcare
+2025-08-20 06:15:15,021 INFO /home/skylabs/.local/bin/bench build --app healthcare
+2025-08-20 06:15:20,500 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 06:15:23,079 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 06:15:23,595 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 06:15:23,608 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 06:15:23,627 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 06:15:38,384 INFO /home/skylabs/.local/bin/bench get-app education https://github.com/frappe/education --branch version-15
+2025-08-20 06:15:40,450 INFO App moved from apps/education to archived/apps/education-2025-08-20
+2025-08-20 06:15:40,453 LOG Getting education
+2025-08-20 06:15:40,453 DEBUG cd ./apps && git clone https://github.com/frappe/education --branch version-15 --depth 1 --origin upstream
+2025-08-20 06:15:41,818 LOG Installing education
+2025-08-20 06:15:41,818 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/education 
+2025-08-20 06:15:46,166 DEBUG bench build --app education
+2025-08-20 06:15:46,388 INFO /home/skylabs/.local/bin/bench build --app education
+2025-08-20 06:15:48,517 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 06:15:50,957 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 06:15:51,401 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 06:15:51,404 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 06:15:51,405 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 06:16:14,449 INFO /home/skylabs/.local/bin/bench --site site1.local install-app healthcare
+2025-08-20 06:17:09,305 INFO /home/skylabs/.local/bin/bench --site site1.local install-app education
+2025-08-20 06:17:25,900 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 06:18:07,415 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-20 06:18:24,626 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 06:18:25,037 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 06:18:27,656 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 06:18:29,214 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 06:18:29,244 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 06:18:29,244 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 06:18:41,023 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 06:20:41,913 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-20 06:21:56,445 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-20 06:24:12,632 INFO /home/skylabs/.local/bin/bench --site site1.local set-config developer_mode 1
+2025-08-20 06:24:27,927 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-20 06:28:17,182 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-20 06:28:30,638 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-20 06:28:49,130 INFO /home/skylabs/.local/bin/bench --site site1.local restart
+2025-08-20 06:28:49,135 WARNING /home/skylabs/.local/bin/bench --site site1.local restart executed with exit code 2
+2025-08-20 06:29:10,878 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 06:37:18,371 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-20 06:37:31,111 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-20 06:38:22,529 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-20 06:38:38,582 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-20 06:38:51,587 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-20 06:39:35,199 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 06:39:38,099 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 06:39:40,175 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 06:39:41,766 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 06:39:41,792 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 06:39:41,798 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 06:40:38,349 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 07:06:26,349 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-20 07:07:29,951 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-20 07:08:01,695 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-20 07:08:16,071 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-20 07:08:38,933 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 07:08:42,235 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:08:44,930 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:08:45,754 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:08:45,763 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:08:45,773 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:09:53,381 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-20 07:10:48,699 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-20 07:11:07,486 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-20 07:11:34,963 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 07:11:35,324 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:11:37,881 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:11:39,345 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:11:39,347 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:11:39,373 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:12:54,548 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-20 07:14:04,474 INFO /home/skylabs/.local/bin/bench --site site1.local reinstall
+2025-08-20 07:17:25,218 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-20 07:17:43,632 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-20 07:17:54,349 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-20 07:18:12,314 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 07:18:12,653 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:18:15,262 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:18:15,776 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:18:15,793 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:18:15,813 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:21:19,645 INFO /home/skylabs/.local/bin/bench --site site1.localhost list-apps
+2025-08-20 07:22:04,913 INFO /home/skylabs/.local/bin/bench --site site1.localhost install-app healthcare
+2025-08-20 07:22:39,484 INFO /home/skylabs/.local/bin/bench --site site1.localhost install-app education
+2025-08-20 07:23:07,033 INFO /home/skylabs/.local/bin/bench --site site1.localhost clear-cache
+2025-08-20 07:23:33,913 INFO /home/skylabs/.local/bin/bench --site site1.localhost migrate
+2025-08-20 07:23:49,754 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 07:23:50,065 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:23:52,585 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:23:53,083 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:23:53,091 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:23:53,107 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:32:20,262 INFO /home/skylabs/.local/bin/bench get-app hrms
+2025-08-20 07:32:21,083 LOG Getting hrms
+2025-08-20 07:32:21,084 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git  --depth 1 --origin upstream
+2025-08-20 07:32:38,192 LOG Installing hrms
+2025-08-20 07:32:38,192 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/hrms 
+2025-08-20 07:32:40,322 DEBUG cd /home/skylabs/frappe-bench-new/apps/hrms && yarn install --check-files
+2025-08-20 07:35:16,163 DEBUG bench build --app hrms
+2025-08-20 07:35:16,390 INFO /home/skylabs/.local/bin/bench build --app hrms
+2025-08-20 07:36:19,959 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:36:25,511 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:36:26,963 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:36:26,967 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:36:26,977 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:41:04,590 INFO /home/skylabs/.local/bin/bench --site site1.localhost install-app hrms
+2025-08-20 07:42:18,097 INFO /home/skylabs/.local/bin/bench --site site1.localhost migrate
+2025-08-20 07:42:36,196 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 07:42:36,633 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:42:39,202 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:42:40,773 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:42:40,780 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:42:40,783 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:43:56,535 INFO /home/skylabs/.local/bin/bench get-app hrms --branch version-15 https://github.com/frappe/hrms.git
+2025-08-20 07:43:59,747 INFO App moved from apps/hrms to archived/apps/hrms-2025-08-20
+2025-08-20 07:43:59,751 LOG Getting hrms
+2025-08-20 07:43:59,751 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git --branch version-15 --depth 1 --origin upstream
+2025-08-20 07:44:04,834 LOG Installing hrms
+2025-08-20 07:44:04,835 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/hrms 
+2025-08-20 07:44:09,687 DEBUG cd /home/skylabs/frappe-bench-new/apps/hrms && yarn install --check-files
+2025-08-20 07:45:15,333 DEBUG bench build --app hrms
+2025-08-20 07:45:15,488 INFO /home/skylabs/.local/bin/bench build --app hrms
+2025-08-20 07:46:07,531 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:46:11,191 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:46:12,106 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:46:12,107 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:46:12,107 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:46:23,232 INFO /home/skylabs/.local/bin/bench build
+2025-08-20 07:47:59,877 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 07:48:00,586 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 07:48:03,015 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 07:48:03,823 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 07:48:03,886 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 07:48:03,944 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 07:48:33,960 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-20 09:12:34,318 INFO /home/skylabs/.local/bin/bench --site site1.localhost migrate
+2025-08-20 09:18:59,633 INFO /home/skylabs/.local/bin/bench --site site1.locakhost clear-cache
+2025-08-20 09:19:20,293 INFO /home/skylabs/.local/bin/bench --site site1.localhost clear-cache
+2025-08-20 09:22:33,851 INFO /home/skylabs/.local/bin/bench --site site1.localhost reload-doc erpnext accounts
+2025-08-20 09:23:16,487 INFO /home/skylabs/.local/bin/bench --site site1.localhost reload-doc erpnext accounts Payment Gateway
+2025-08-20 09:23:44,743 INFO /home/skylabs/.local/bin/bench list-apps
+2025-08-20 09:51:53,802 INFO /home/skylabs/.local/bin/bench --site site1.localhost reload-doc erpnext accounts Payment Gateway
+2025-08-20 09:53:04,418 INFO /home/skylabs/.local/bin/bench --site site1.localhost mariadb
+2025-08-20 09:53:56,913 INFO /home/skylabs/.local/bin/bench --site site1.localhost reload-doc erpnext accounts Payment Gateway Account
+2025-08-20 09:57:14,693 INFO /home/skylabs/.local/bin/bench --site site1.localhost migrate
+2025-08-20 09:57:38,978 INFO /home/skylabs/.local/bin/bench --site site1.localhost clear-cache
+2025-08-20 09:57:53,103 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 09:57:58,330 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 09:58:11,957 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 09:58:17,262 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 09:58:17,285 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 09:58:17,301 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 09:58:28,812 INFO /home/skylabs/.local/bin/bench --site site1.localhost reload-doc erpnext accounts Payment Gateway
+2025-08-20 10:00:48,014 INFO /home/skylabs/.local/bin/bench --site site1.localhost migrate
+2025-08-20 10:01:09,084 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-20 10:01:30,335 INFO /home/skylabs/.local/bin/bench restart
+2025-08-20 10:01:30,678 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-20 10:01:33,218 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-20 10:01:33,794 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-20 10:01:33,824 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-20 10:01:33,832 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-20 10:05:35,573 INFO /home/skylabs/.local/bin/bench --site site1.localhost reload-doc erpnext accounts --force
+2025-08-20 18:00:05,207 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-21 06:00:02,042 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-21 12:00:04,311 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-21 18:00:05,138 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-21 18:45:22,995 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-22 04:19:07,675 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-22 06:00:05,837 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-22 11:07:23,381 INFO /home/skylabs/.local/bin/bench new-app tally_bridge
+2025-08-22 11:07:23,421 LOG creating new app tally_bridge
+2025-08-22 11:08:16,374 LOG Installing tally_bridge
+2025-08-22 11:08:16,377 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/tally_bridge 
+2025-08-22 11:08:20,011 DEBUG bench build --app tally_bridge
+2025-08-22 11:08:20,127 INFO /home/skylabs/.local/bin/bench build --app tally_bridge
+2025-08-22 11:08:42,584 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-22 11:08:50,666 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-22 11:08:53,845 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-22 11:08:53,865 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-22 11:08:53,917 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-22 11:11:37,257 INFO /home/skylabs/.local/bin/bench --site site1.local install-app tally_bridge
+2025-08-22 11:52:58,328 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-22 11:52:58,328 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-22 11:52:58,331 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-22 12:00:06,388 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-22 12:11:12,204 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-22 12:16:02,160 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-22 18:00:07,882 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-23 06:00:03,075 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-23 12:00:03,010 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-23 18:00:02,747 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-24 06:00:05,290 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-25 09:30:43,001 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-25 09:30:43,002 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-25 09:30:43,003 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-25 10:26:58,349 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-25 10:26:58,349 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-25 10:26:58,350 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-25 12:00:04,978 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-26 04:58:42,065 INFO /home/skylabs/.local/bin/bench --version
+2025-08-26 04:59:43,382 INFO /home/skylabs/.local/bin/bench serve port -- 8002
+2025-08-26 05:00:23,747 INFO /home/skylabs/.local/bin/bench serve port -- 8002
+2025-08-26 05:00:41,339 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-26 05:38:56,420 INFO /home/skylabs/.local/bin/bench get-app payments
+2025-08-26 05:38:57,254 LOG Getting payments
+2025-08-26 05:38:57,254 DEBUG cd ./apps && git clone https://github.com/frappe/payments.git  --depth 1 --origin upstream
+2025-08-26 05:38:59,094 LOG Installing payments
+2025-08-26 05:38:59,095 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/payments 
+2025-08-26 05:39:07,075 DEBUG bench build --app payments
+2025-08-26 05:39:07,208 INFO /home/skylabs/.local/bin/bench build --app payments
+2025-08-26 05:39:15,640 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-26 05:39:20,032 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-26 05:39:24,207 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-26 05:39:24,213 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-26 05:39:24,249 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-26 05:39:38,554 INFO /home/skylabs/.local/bin/bench --site site1.local install-app payments
+2025-08-26 05:39:55,681 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-26 05:40:17,414 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-26 05:40:34,156 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-26 05:41:50,826 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-26 05:42:07,936 INFO /home/skylabs/.local/bin/bench --site site1.local doctor
+2025-08-26 05:42:45,663 INFO /home/skylabs/.local/bin/bench --site site1.local mariadb
+2025-08-26 05:43:25,742 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-26 05:43:35,527 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-26 05:43:54,821 INFO /home/skylabs/.local/bin/bench --site site1.local reload-doc integrations doctype payment_gateway
+2025-08-26 05:44:49,732 INFO /home/skylabs/.local/bin/bench version
+2025-08-26 05:45:19,062 INFO /home/skylabs/.local/bin/bench --site site1.local uninstall-app payments
+2025-08-26 05:46:18,875 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-26 05:46:29,864 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-26 05:46:39,724 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-26 05:48:46,619 INFO /home/skylabs/.local/bin/bench --site site1.local backup
+2025-08-26 05:49:15,375 INFO /home/skylabs/.local/bin/bench --site site1.local mariadb
+2025-08-26 05:49:49,566 INFO /home/skylabs/.local/bin/bench --site site1.local reload-doc erpnext/accounts/doctype/payment_gateway
+2025-08-26 05:50:26,929 INFO /home/skylabs/.local/bin/bench --site site1.local reload-doc erpnext accounts doctype payment_gateway
+2025-08-26 05:50:49,217 INFO /home/skylabs/.local/bin/bench --site site1.local reload-doc accounts payment_gateway
+2025-08-26 05:52:57,374 INFO /home/skylabs/.local/bin/bench --site site1.local reload-doc accounts payment_gateway
+2025-08-26 05:53:18,455 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-26 05:53:35,656 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-26 05:53:48,470 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-26 05:54:00,662 INFO /home/skylabs/.local/bin/bench restart
+2025-08-26 05:54:01,044 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-26 05:54:02,716 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-26 05:54:04,319 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-26 05:54:04,328 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-26 05:54:04,333 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-26 05:58:58,791 INFO /home/skylabs/.local/bin/bench --site site1.local reload-doc accounts payment_gateway
+2025-08-26 06:00:02,413 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-26 06:05:10,358 INFO /home/skylabs/.local/bin/bench --site site1.local install-app erpnext
+2025-08-26 06:09:30,562 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-26 06:10:04,554 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-26 06:10:15,791 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-26 06:10:26,607 INFO /home/skylabs/.local/bin/bench restart
+2025-08-26 06:10:30,991 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-26 06:10:34,338 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-26 06:10:35,561 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-26 06:10:35,563 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-26 06:10:35,573 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-26 06:11:17,391 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-26 12:00:02,767 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-27 04:56:20,272 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 06:00:01,615 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-27 06:17:41,118 INFO /home/skylabs/.local/bin/bench get-app payments
+2025-08-27 06:17:45,321 INFO App moved from apps/payments to archived/apps/payments-2025-08-27
+2025-08-27 06:17:45,325 LOG Getting payments
+2025-08-27 06:17:45,325 DEBUG cd ./apps && git clone https://github.com/frappe/payments.git --branch develop --depth 1 --origin upstream
+2025-08-27 06:17:47,586 LOG Installing payments
+2025-08-27 06:17:47,586 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/payments 
+2025-08-27 06:17:56,043 DEBUG bench build --app payments
+2025-08-27 06:17:56,174 INFO /home/skylabs/.local/bin/bench build --app payments
+2025-08-27 06:18:15,310 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-27 06:18:27,823 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-27 06:18:31,654 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-27 06:18:31,662 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-27 06:18:31,695 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-27 06:19:02,551 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 06:22:11,531 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-27 06:22:40,196 INFO /home/skylabs/.local/bin/bench --site site1.local install-app payments
+2025-08-27 06:23:02,430 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-27 06:23:23,262 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-27 06:23:41,216 INFO /home/skylabs/.local/bin/bench restart
+2025-08-27 06:23:41,554 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-27 06:23:44,168 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-27 06:23:44,878 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-27 06:23:44,899 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-27 06:23:44,912 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-27 06:24:01,160 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-27 06:24:40,875 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 06:46:05,317 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-27 06:48:31,072 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 06:50:52,022 INFO /home/skylabs/.local/bin/bench --site site1.local console
+2025-08-27 06:52:49,354 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-27 06:52:54,950 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 06:56:15,950 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 06:58:38,870 INFO /home/skylabs/.local/bin/bench restart
+2025-08-27 06:58:43,542 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-27 06:58:45,595 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-27 06:58:46,342 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-27 06:58:46,342 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-27 06:58:46,345 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-27 06:58:57,509 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 12:00:04,271 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-27 12:46:11,552 INFO /home/skylabs/.local/bin/bench new-app modern_desk
+2025-08-27 12:46:11,566 LOG creating new app modern_desk
+2025-08-27 12:47:01,209 LOG Installing modern_desk
+2025-08-27 12:47:01,210 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/modern_desk 
+2025-08-27 12:47:04,450 DEBUG bench build --app modern_desk
+2025-08-27 12:47:04,579 INFO /home/skylabs/.local/bin/bench build --app modern_desk
+2025-08-27 12:47:16,111 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-27 12:47:20,909 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-27 12:47:22,885 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-27 12:47:22,903 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-27 12:47:22,904 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-27 12:48:19,017 INFO /home/skylabs/.local/bin/bench --site site1.local install-app modern_desk
+2025-08-27 13:00:10,037 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-27 13:00:35,489 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-27 13:00:57,217 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 13:40:08,825 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 13:41:10,254 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 13:43:16,692 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-27 13:43:30,385 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-27 13:43:42,190 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 14:48:55,995 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-08-27 14:49:46,458 INFO /home/skylabs/.local/bin/bench --site site1.local build
+2025-08-27 14:53:47,741 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 14:55:10,386 INFO /home/skylabs/.local/bin/bench migrate
+2025-08-27 14:57:24,578 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-08-27 14:57:40,019 INFO /home/skylabs/.local/bin/bench restart
+2025-08-27 14:57:44,886 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-27 14:57:55,252 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-27 14:57:57,462 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-27 14:57:57,495 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-27 14:57:57,509 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-27 15:00:12,820 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 16:22:13,203 INFO /home/skylabs/.local/bin/bench --site site1.local uninstall-app modern_desk
+2025-08-27 16:31:56,600 INFO /home/skylabs/.local/bin/bench new-app custom_theme
+2025-08-27 16:31:56,621 LOG creating new app custom_theme
+2025-08-27 16:33:47,976 LOG Installing custom_theme
+2025-08-27 16:33:47,985 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/custom_theme 
+2025-08-27 16:33:59,950 DEBUG bench build --app custom_theme
+2025-08-27 16:34:00,296 INFO /home/skylabs/.local/bin/bench build --app custom_theme
+2025-08-27 16:34:32,494 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-08-27 16:34:37,087 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-08-27 16:34:38,306 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-27 16:34:38,312 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-08-27 16:34:38,323 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-08-27 16:36:26,134 INFO /home/skylabs/.local/bin/bench --site site1.local install-app custom_theme
+2025-08-27 16:39:05,751 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 16:42:18,501 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-27 16:42:40,320 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 16:45:31,772 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 16:50:07,510 INFO /home/skylabs/.local/bin/bench drop-site site1.localhost
+2025-08-27 16:53:04,657 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 17:07:42,676 INFO /home/skylabs/.local/bin/bench start
+2025-08-27 17:07:43,229 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 17:07:43,241 INFO /home/skylabs/.local/bin/bench worker
+2025-08-27 17:07:43,262 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-27 17:07:43,294 INFO /home/skylabs/.local/bin/bench watch
+2025-08-27 17:08:06,483 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-27 17:09:12,956 INFO /home/skylabs/.local/bin/bench list-sites
+2025-08-27 17:11:23,019 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-08-27 17:12:29,115 INFO /home/skylabs/.local/bin/bench --site site1.local uninstall-app tally_bridge
+2025-08-27 17:14:26,406 INFO /home/skylabs/.local/bin/bench --site site1.local mariadb
+2025-08-27 17:15:03,427 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-08-27 17:15:19,456 INFO /home/skylabs/.local/bin/bench --site site1.local clear-website-cache
+2025-08-27 17:15:32,382 INFO /home/skylabs/.local/bin/bench build
+2025-08-27 17:17:17,664 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-08-27 17:19:16,115 INFO /home/skylabs/.local/bin/bench --site site1.local mariadb
+2025-08-28 04:23:20,488 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-28 04:39:54,951 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-28 05:17:59,579 INFO /home/skylabs/.local/bin/bench build
+2025-08-28 05:28:49,708 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-28 06:00:02,984 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-28 12:00:03,237 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-29 06:00:04,878 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-29 12:00:04,050 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-29 12:54:58,072 INFO /home/skylabs/.local/bin/bench serve --port --8002
+2025-08-29 12:55:22,069 INFO /home/skylabs/.local/bin/bench serve port --8002
+2025-08-29 12:55:40,299 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-29 12:58:51,002 INFO /home/skylabs/.local/bin/bench start
+2025-08-29 12:58:51,497 INFO /home/skylabs/.local/bin/bench worker
+2025-08-29 12:58:51,497 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-08-29 12:58:51,498 INFO /home/skylabs/.local/bin/bench schedule
+2025-08-29 12:58:51,504 INFO /home/skylabs/.local/bin/bench watch
+2025-08-29 13:03:14,571 INFO /home/skylabs/.local/bin/bench build
+2025-08-29 13:04:41,287 INFO /home/skylabs/.local/bin/bench clear-cache
+2025-08-29 13:05:08,640 INFO /home/skylabs/.local/bin/bench use --site site1.local
+2025-08-29 18:00:02,395 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-08-31 12:00:03,202 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-09-01 04:12:18,936 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-09-01 04:12:18,943 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-09-01 04:12:18,947 INFO /home/skylabs/.local/bin/bench schedule
+2025-09-14 06:09:05,908 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-09-14 06:09:05,908 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-09-14 06:09:05,916 INFO /home/skylabs/.local/bin/bench schedule
+2025-09-30 06:16:14,567 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-09-30 06:16:14,568 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-09-30 06:16:14,569 INFO /home/skylabs/.local/bin/bench schedule
+2025-09-30 12:00:05,816 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-10-01 05:54:09,439 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-01 05:54:09,444 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-01 05:54:09,456 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-01 06:00:02,153 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-10-03 07:33:57,568 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 07:33:57,569 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-03 07:33:57,569 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:31:50,012 INFO /home/skylabs/.local/bin/bench --site site1.local drop-site
+2025-10-03 09:32:23,863 INFO /home/skylabs/.local/bin/bench drop-site site1.local
+2025-10-03 09:33:36,581 INFO /home/skylabs/.local/bin/bench new-site site1.local
+2025-10-03 09:34:54,216 INFO /home/skylabs/.local/bin/bench version
+2025-10-03 09:35:41,023 INFO /home/skylabs/.local/bin/bench --site site1.local uninstall-app erpnext
+2025-10-03 09:38:08,741 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-10-03 09:39:10,693 INFO /home/skylabs/.local/bin/bench new-app Bookings
+2025-10-03 09:39:10,705 LOG creating new app bookings
+2025-10-03 09:39:50,895 LOG Installing bookings
+2025-10-03 09:39:50,897 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/bookings 
+2025-10-03 09:39:53,268 DEBUG bench build --app bookings
+2025-10-03 09:39:53,386 INFO /home/skylabs/.local/bin/bench build --app bookings
+2025-10-03 09:39:57,414 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-10-03 09:39:59,706 WARNING cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web: executed with exit code 7
+2025-10-03 09:39:59,706 WARNING restarting supervisor group `frappe-bench-new-web:` failed. Use `bench restart` to retry.
+2025-10-03 09:39:59,707 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-10-03 09:40:00,845 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:00,862 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-03 09:40:00,892 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:07,425 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:08,260 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:12,989 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:13,035 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:17,822 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:18,874 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:23,552 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:24,585 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:29,272 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:31,030 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:34,204 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:36,664 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:41,103 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:42,801 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:46,698 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:48,434 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:52,369 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:54,027 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:40:58,138 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:40:59,626 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:03,768 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:05,216 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:07,764 INFO /home/skylabs/.local/bin/bench --site site1.local install-app Bookings
+2025-10-03 09:41:09,427 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:10,831 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:16,308 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:17,733 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:22,105 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:23,547 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:27,848 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:29,242 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:33,515 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:34,900 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:39,241 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:40,614 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:44,875 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:46,376 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:51,796 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:53,266 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:41:57,447 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:41:58,954 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:03,065 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:04,640 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:08,708 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:10,323 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:14,444 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:16,008 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:21,488 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:22,977 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:27,163 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:28,679 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:32,907 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:34,300 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:37,323 INFO /home/skylabs/.local/bin/bench --site site1.local install-app Bookings
+2025-10-03 09:42:38,518 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:39,965 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:44,134 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:45,607 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:49,791 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:51,115 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-10-03 09:42:51,267 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:42:56,710 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:42:58,240 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:02,375 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:03,977 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:08,104 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:09,799 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:11,848 INFO /home/skylabs/.local/bin/bench new-app Bookings
+2025-10-03 09:43:11,852 LOG creating new app bookings
+2025-10-03 09:43:13,773 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:15,434 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:19,363 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:21,038 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:24,958 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:26,630 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:31,835 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:33,487 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:37,433 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:39,068 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:41,515 LOG Installing bookings
+2025-10-03 09:43:41,517 DEBUG cd /home/skylabs/frappe-bench-new && /home/skylabs/frappe-bench-new/env/bin/python -m pip install --quiet --upgrade -e /home/skylabs/frappe-bench-new/apps/bookings 
+2025-10-03 09:43:43,119 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:45,778 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:47,332 DEBUG bench build --app bookings
+2025-10-03 09:43:47,449 INFO /home/skylabs/.local/bin/bench build --app bookings
+2025-10-03 09:43:48,351 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:49,688 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-10-03 09:43:50,864 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:51,427 WARNING cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web: executed with exit code 7
+2025-10-03 09:43:51,427 WARNING restarting supervisor group `frappe-bench-new-web:` failed. Use `bench restart` to retry.
+2025-10-03 09:43:51,427 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-10-03 09:43:52,874 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-03 09:43:52,884 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:52,895 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:43:57,734 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:43:58,786 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:04,669 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:05,781 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:10,312 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:11,455 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:16,117 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:17,111 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:21,827 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:22,842 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:27,492 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:27,874 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:32,488 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:33,508 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:39,559 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:40,529 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:45,134 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:46,223 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:50,789 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:52,015 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:56,399 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:44:57,151 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:44:59,973 INFO /home/skylabs/.local/bin/bench --site site1.local install-app bookings
+2025-10-03 09:45:01,799 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:02,783 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:07,382 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:09,179 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:13,771 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:14,782 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:16,347 INFO /home/skylabs/.local/bin/bench --site site1.local list-apps
+2025-10-03 09:45:19,423 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:20,468 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:25,087 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:25,687 INFO /home/skylabs/.local/bin/bench restart
+2025-10-03 09:45:26,024 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-10-03 09:45:26,135 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:28,570 WARNING cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web: executed with exit code 7
+2025-10-03 09:45:28,570 WARNING /home/skylabs/.local/bin/bench restart executed with exit code 1
+2025-10-03 09:45:29,987 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:31,929 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:35,616 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:36,858 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:42,563 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:42,952 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:47,918 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:48,440 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:53,164 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:54,194 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:45:58,917 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:45:59,945 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:46:04,568 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:46:05,586 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:46:09,465 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:46:11,194 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:46:16,420 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:46:17,407 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:46:22,053 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:46:23,060 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:46:27,742 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:46:28,762 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:46:32,966 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:49:50,031 INFO /home/skylabs/.local/bin/bench restart
+2025-10-03 09:49:50,367 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-10-03 09:49:52,934 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-10-03 09:49:54,427 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-03 09:49:54,441 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 09:49:54,448 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 09:50:21,175 INFO /home/skylabs/.local/bin/bench start
+2025-10-03 09:50:21,566 INFO /home/skylabs/.local/bin/bench worker
+2025-10-03 09:50:21,566 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-10-03 09:50:21,570 INFO /home/skylabs/.local/bin/bench watch
+2025-10-03 09:50:21,577 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-03 09:51:12,831 INFO /home/skylabs/.local/bin/bench --site bookings.local serve --port 8002
+2025-10-03 09:51:57,657 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-03 10:08:07,189 INFO /home/skylabs/.local/bin/bench restart
+2025-10-03 10:08:10,973 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-10-03 10:08:13,527 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-10-03 10:08:15,489 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 10:08:15,502 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-03 10:08:15,508 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 10:08:38,506 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-03 10:18:36,359 INFO /home/skylabs/.local/bin/bench --site bookings.local serve --port 8002
+2025-10-03 10:18:57,027 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-03 10:56:39,926 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-03 10:56:59,169 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-03 12:00:04,917 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-10-03 12:28:33,719 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-10-03 12:29:13,287 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-10-03 12:29:59,285 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-10-03 12:32:46,921 INFO /home/skylabs/.local/bin/bench --site site1.local clear-cache
+2025-10-03 12:32:51,696 INFO /home/skylabs/.local/bin/bench --site site1.local migrate
+2025-10-03 12:33:14,570 INFO /home/skylabs/.local/bin/bench restart
+2025-10-03 12:33:21,197 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-web:
+2025-10-03 12:33:59,782 DEBUG cd /home/skylabs/frappe-bench-new && sudo supervisorctl restart frappe-bench-new-workers:
+2025-10-03 12:34:23,486 INFO /home/skylabs/.local/bin/bench worker --queue short,default
+2025-10-03 12:34:23,611 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-03 12:34:25,021 INFO /home/skylabs/.local/bin/bench worker --queue long,default,short
+2025-10-03 12:34:56,777 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-03 12:36:54,752 INFO /home/skylabs/.local/bin/bench set-config -g server_script_enabled 1
+2025-10-03 12:37:13,424 INFO /home/skylabs/.local/bin/bench set-config -g server_script_enabled 1
+2025-10-03 12:37:18,199 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-04 05:14:28,218 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-04 06:00:03,356 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-10-04 12:00:14,156 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
+2025-10-06 05:35:54,783 INFO /home/skylabs/.local/bin/bench --site site1.local serve --port 8002
+2025-10-06 05:36:44,879 INFO /home/skylabs/.local/bin/bench start
+2025-10-06 05:36:48,834 INFO /home/skylabs/.local/bin/bench worker
+2025-10-06 05:36:48,888 INFO /home/skylabs/.local/bin/bench schedule
+2025-10-06 05:36:48,940 INFO /home/skylabs/.local/bin/bench serve --port 8002
+2025-10-06 05:36:49,090 INFO /home/skylabs/.local/bin/bench watch
+2025-10-06 06:00:04,396 INFO /home/skylabs/.local/bin/bench --verbose --site all backup
